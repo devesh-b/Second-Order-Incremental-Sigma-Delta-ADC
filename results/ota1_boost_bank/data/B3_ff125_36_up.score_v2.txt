@@ -1,0 +1,9 @@
+run ../../../../regr-local/bba/b3out/B3_ff125_36_up_a1: boost up edge at 105.2500 us, csv rows in window 127048; stress2 file ../../../../regr-local/bba/b3out/B3_ff125_36_up.stress2.txt; no S1 floor (plain SPEC 0.1 %)
+PASS S4 columns present : all 12
+PASS S1 bias currents, conversion-phase, time-weighted, slot-for-slot vs steady slots, edge+4 us on (20 periods/slot, 7 complete slots; 250 ns clock-aligned period grid and 3-slot reference: scorer choice) : i(vm1ibtp) max slot-for-slot dev 6.11e-05 at +4.24 us (band 1.0e-03 = 0.1 % SPEC row 103, no floor); i(vm1ibn) max slot-for-slot dev 4.47e-05 at +4.49 us (band 1.0e-03 = 0.1 % SPEC row 103, no floor); i(vm1ibp) max slot-for-slot dev 6.01e-05 at +4.24 us (band 1.0e-03 = 0.1 % SPEC row 103, no floor); i(vm1ivbl0) max slot-for-slot dev 6.02e-05 at +4.24 us (band 1.0e-03 = 0.1 % SPEC row 103, no floor)
+PASS S2 bank state of the new mode (boost), period-averaged at edge+4 us and over the last period (1 mV / 10 mV: scorer choice) : gbk 2.2311 / 2.2313 V, ivbpc 2.2311 / 2.2313 V, bkon 3.600 / 3.600 V, bkoff 0.000 / 0.000 V
+PASS S3 stress2 gate (SPEC row 101): ACCEPT, 0 OVER : verdict ACCEPT (0 OVER), 0 OVER lines; REPORT ONLY: vocm_rst peak 2.0914 V at 106.257 us, above 1.981 V 1643 ns, above 2.2 V 0 ns, above 2.5 V 0 ns (window from edge - 4 us)
+NOTE  S1 voltages REPORT ONLY (conversion-phase, slot-for-slot, mV): v(b1_ivbpc) max |dev| 1.94 mV; v(b1_ivbnc) max |dev| 3.90 mV; v(xota1.gbk) max |dev| 1.94 mV
+NOTE  currents, last conversion-phase period outside plain 0.1 % (informational): i(vm1ibtp) none; i(vm1ibn) none; i(vm1ibp) none; i(vm1ivbl0) none
+NOTE  ivbpc (period means, record only): old plateau 2.2840 V, new plateau 2.2313 V, LEVEL STEP -52.8 mV; OVERSHOOT toward vss beyond the new plateau +0.8 mV at edge+2.12 us
+TOGGLE_SCORE PASS

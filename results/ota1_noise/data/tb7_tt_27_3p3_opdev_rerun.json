@@ -1,0 +1,288 @@
+[
+ {
+  "copy": "bol",
+  "boost": false,
+  "kind": "ol",
+  "mut": null,
+  "lint": [],
+  "sink": {},
+  "vod_mV": 0.0,
+  "vocm_err_mV": 0.3089999999998927,
+  "beta1": 0.8411357881816891,
+  "Cp_vg_fF": 255.47474759923256,
+  "alpha": 2.041842861866487,
+  "gm_in_uS": 162.7078,
+  "gm_n_uS": 177.92249999999999,
+  "G": 2.5732850088083206,
+  "gam": {
+   "min1": 0.5807570750734664,
+   "min1_id_uA": 9.418146,
+   "mn1": 1.3133412443093528,
+   "mn1_id_uA": 24.09067,
+   "mpl1": 0.5869884145483624,
+   "mpl1_id_uA": 11.51289
+  },
+  "idd_uA": 61.57599999999999,
+  "sw": {
+   "sci1": {
+    "cgg": 4.199495e-15,
+    "cdd": 2.209558e-15,
+    "vth": 1.075716
+   },
+   "sci3": {
+    "cgg": 1.821634e-15,
+    "cdd": 5.316865e-23,
+    "vth": 1.075716
+   },
+   "sisl1": {
+    "cgg": 9.130515e-16,
+    "cdd": 4.606392e-23,
+    "vth": 1.082583
+   }
+  },
+  "mn_margin": 0.10145860000000001,
+  "mn_vdsat": 0.1997488,
+  "V_fa": 0.3012074,
+  "span": 2.2437524000000004,
+  "en_hand_nV": 22.896403808208095,
+  "gen_sum_ok": true,
+  "nan_gens": [
+   "m.xbol.xmrin.msky130_fd_pr__nfet_g5v0d10v5.id"
+  ],
+  "en_white_nV": 23.77932625549863,
+  "fc_kHz": 16.322985195173313,
+  "en_1k_nV": 96.76459469999999,
+  "en_100k_nV": 25.728620199999998,
+  "en_1M_nV": 23.7757441,
+  "en_10M_nV": 23.7729973,
+  "fc_ok": 1.0,
+  "m8_ok": true,
+  "op_ok": true,
+  "noise_op_fallback": true,
+  "noise_op_match": true,
+  "corner": "tt/27/3.3"
+ },
+ {
+  "copy": "bint",
+  "boost": false,
+  "kind": "int",
+  "mut": null,
+  "lint": [
+   "noise op != op"
+  ],
+  "sink": {},
+  "vod_mV": 0.0,
+  "vocm_err_mV": 0.3089999999998927,
+  "beta1": 0.8411335889854347,
+  "Cp_vg_fF": 255.48718108469862,
+  "alpha": 2.0415311345857226,
+  "gm_in_uS": 162.72899999999998,
+  "gm_n_uS": 177.9231,
+  "G": 2.5732850088083206,
+  "gam": {
+   "min1": 0.5807570750734664,
+   "min1_id_uA": 9.418146,
+   "mn1": 1.3133412443093528,
+   "mn1_id_uA": 24.09067,
+   "mpl1": 0.5869884145483624,
+   "mpl1_id_uA": 11.51289
+  },
+  "idd_uA": 61.576100000000004,
+  "sw": {
+   "sci1": {
+    "cgg": 4.199962e-15,
+    "cdd": 2.210394e-15,
+    "vth": 1.074778
+   },
+   "sci3": {
+    "cgg": 1.821632e-15,
+    "cdd": 5.738619e-23,
+    "vth": 1.074778
+   },
+   "sisl1": {
+    "cgg": 9.130508e-16,
+    "cdd": 2.731243e-23,
+    "vth": 1.081622
+   }
+  },
+  "mn_margin": 0.1014641,
+  "mn_vdsat": 0.1997488,
+  "V_fa": 0.3012129,
+  "span": 2.2437501,
+  "en_hand_nV": 22.896403808208092,
+  "gen_sum_ok": true,
+  "nan_gens": [
+   "m.xbint.xmrin.msky130_fd_pr__nfet_g5v0d10v5.id"
+  ],
+  "thermal_vg_uV": 196.0486872869197,
+  "flicker_vg_uV": 13.857525232500755,
+  "out_total_uV": 233.6582,
+  "contrib_pct": {
+   "sinks m_n": 39.84037726185844,
+   "loads m_pl/m_plc": 18.274803057778037,
+   "NMOS cascodes": 15.411908606850433,
+   "input pair": 15.156729028627145,
+   "switches (chopper/island)": 5.627300838478835,
+   "PMOS cascodes": 5.570717173542746,
+   "prot. cascode": 0.11807448739579313,
+   "CMFB integrator/clamps": 8.95454680068712e-05,
+   "bias/other": 5.448853336891479e-13,
+   "tail": 4.998342235963798e-15
+  },
+  "Ceff_fF": 755.5077604582614,
+  "thermal_hand_uV": 154.0929541279019,
+  "H1k": 0.12499003992589726,
+  "loop_ok": true,
+  "thermal_ok": false,
+  "thermal_info250": true,
+  "thermal_m8_uV": 167.81574026640294,
+  "m8_ok": true,
+  "op_ok": false,
+  "noise_op_fallback": true,
+  "noise_op_match": false,
+  "corner": "tt/27/3.3"
+ },
+ {
+  "copy": "fol",
+  "boost": true,
+  "kind": "ol",
+  "mut": null,
+  "lint": [],
+  "sink": {},
+  "vod_mV": 0.0,
+  "vocm_err_mV": 0.3930000000000877,
+  "beta1": 0.837623457873375,
+  "Cp_vg_fF": 275.41544759923255,
+  "alpha": 1.524806382098711,
+  "gm_in_uS": 319.86969999999997,
+  "gm_n_uS": 259.6942,
+  "G": 2.1526176769743683,
+  "gam": {
+   "min1": 0.6655269753548961,
+   "min1_id_uA": 18.79675,
+   "mn1": 1.3177744760733379,
+   "mn1_id_uA": 48.76958,
+   "mpl1": 0.585436562668017,
+   "mpl1_id_uA": 22.947329999999997
+  },
+  "idd_uA": 124.40199999999999,
+  "sw": {
+   "sci1": {
+    "cgg": 4.199495e-15,
+    "cdd": 2.209558e-15,
+    "vth": 1.075716
+   },
+   "sci3": {
+    "cgg": 1.821634e-15,
+    "cdd": 5.316865e-23,
+    "vth": 1.075716
+   },
+   "sisl1": {
+    "cgg": 9.130515e-16,
+    "cdd": 4.606392e-23,
+    "vth": 1.082583
+   }
+  },
+  "mn_margin": 0.1502679,
+  "mn_vdsat": 0.2750857,
+  "V_fa": 0.4253536,
+  "span": 2.0333236,
+  "en_hand_nV": 14.935923203352115,
+  "gen_sum_ok": true,
+  "nan_gens": [
+   "m.xfol.xmrin.msky130_fd_pr__nfet_g5v0d10v5.id"
+  ],
+  "en_white_nV": 15.785012179836063,
+  "fc_kHz": 29.171548163985182,
+  "en_1k_nV": 84.6942422,
+  "en_100k_nV": 18.054929100000003,
+  "en_1M_nV": 15.868598500000001,
+  "en_10M_nV": 15.642648,
+  "fc_ok": 1.0,
+  "m8_ok": true,
+  "op_ok": true,
+  "noise_op_fallback": true,
+  "noise_op_match": true,
+  "corner": "tt/27/3.3"
+ },
+ {
+  "copy": "fint",
+  "boost": true,
+  "kind": "int",
+  "mut": null,
+  "lint": [
+   "noise op != op"
+  ],
+  "sink": {},
+  "vod_mV": 0.0,
+  "vocm_err_mV": 0.3930000000000877,
+  "beta1": 0.8376213647063006,
+  "Cp_vg_fF": 275.42738108469865,
+  "alpha": 1.5246390982684908,
+  "gm_in_uS": 319.9001,
+  "gm_n_uS": 259.69460000000004,
+  "G": 2.1526176769743683,
+  "gam": {
+   "min1": 0.6655269753548961,
+   "min1_id_uA": 18.79675,
+   "mn1": 1.3177744760733379,
+   "mn1_id_uA": 48.76958,
+   "mpl1": 0.585436562668017,
+   "mpl1_id_uA": 22.947329999999997
+  },
+  "idd_uA": 124.40199999999999,
+  "sw": {
+   "sci1": {
+    "cgg": 4.199962e-15,
+    "cdd": 2.210394e-15,
+    "vth": 1.074778
+   },
+   "sci3": {
+    "cgg": 1.821632e-15,
+    "cdd": 5.738619e-23,
+    "vth": 1.074778
+   },
+   "sisl1": {
+    "cgg": 9.130508e-16,
+    "cdd": 2.731243e-23,
+    "vth": 1.081622
+   }
+  },
+  "mn_margin": 0.15027410000000002,
+  "mn_vdsat": 0.2750857,
+  "V_fa": 0.4253598,
+  "span": 2.033322,
+  "en_hand_nV": 14.935923203352115,
+  "gen_sum_ok": true,
+  "nan_gens": [
+   "m.xfint.xmrin.msky130_fd_pr__nfet_g5v0d10v5.id"
+  ],
+  "thermal_vg_uV": 187.0852818390935,
+  "flicker_vg_uV": 12.654879628284128,
+  "out_total_uV": 223.8634,
+  "contrib_pct": {
+   "sinks m_n": 35.57392757876597,
+   "input pair": 20.48708234993171,
+   "loads m_pl/m_plc": 14.80413521829813,
+   "NMOS cascodes": 13.025624837781931,
+   "switches (chopper/island)": 8.633467159637142,
+   "PMOS cascodes": 7.290266884034614,
+   "prot. cascode": 0.185398320554482,
+   "CMFB integrator/clamps": 9.76509952259563e-05,
+   "tail": 4.652988805095373e-13,
+   "bias/other": 3.100957523819134e-13
+  },
+  "Ceff_fF": 769.5968711547978,
+  "thermal_hand_uV": 139.3482408627827,
+  "H1k": 0.12498817192775748,
+  "loop_ok": true,
+  "thermal_ok": false,
+  "thermal_info250": true,
+  "thermal_m8_uV": 157.49108066019775,
+  "m8_ok": true,
+  "op_ok": false,
+  "noise_op_fallback": true,
+  "noise_op_match": false,
+  "corner": "tt/27/3.3"
+ }
+]

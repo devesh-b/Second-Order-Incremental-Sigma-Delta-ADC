@@ -1,0 +1,4 @@
+OPDEV max 8.692e-04  {'01v8[gm]': 0.00087, '10v5[gm]': 0.00035}
+OPDEV max nan  {'01v8[gm]': nan, '10v5[gm]': nan}
+OPDEV max 1.696e-03  {'01v8[gm]': 0.00082, '10v5[gm]': 0.0017}
+OPDEV max 8.921e-03  {'01v8[gm]': 0.0063, '10v5[gm]': 0.00235}

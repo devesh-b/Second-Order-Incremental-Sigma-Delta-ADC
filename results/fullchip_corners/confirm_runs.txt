@@ -1,0 +1,84 @@
+# 16 per-run files of results/fullchip_corners/confirm/, joined unchanged in name order; each section starts with a '===== <file name> =====' line.
+===== I6_ss_gd_boost.verdict.txt =====
+{'gate': 'd', 'copy': 'nom', 'corner': 'ss/-40.0/3.0', 'n': 16, 'healthy': True, 'pass_gate': True, 'problems': [], 'runtime_s': 3386.706491947174, 'verdict': None}
+
+===== I6_ss_gd_noswap_MF.verdict.txt =====
+{'gate': 'd', 'copy': 'noswap', 'corner': 'ss/-40.0/3.0', 'n': 16, 'healthy': True, 'pass_gate': False, 'problems': [], 'runtime_s': 3396.342965364456, 'verdict': None}
+
+===== I6_ss_ge_boost.verdict.txt =====
+{'gate': 'e', 'copy': 'nom', 'corner': 'ss/-40.0/3.0', 'n': 16, 'healthy': True, 'pass_gate': True, 'problems': [], 'runtime_s': 3957.5291674137115, 'verdict': None}
+
+===== I6_ss_ge_noreset_MF.verdict.txt =====
+{'gate': 'e', 'copy': 'noreset', 'corner': 'ss/-40.0/3.0', 'n': 16, 'healthy': False, 'pass_gate': False, 'problems': ['conv 0: bits not +-1', 'conv 1: bits not +-1', 'conv 3: bits not +-1', 'conv 4: bits not +-1', 'conv 5: bits not +-1', 'conv 6: bits not +-1', 'conv 7: bits not +-1'], 'runtime_s': 3958.615759372711, 'verdict': None}
+
+===== I6_tt_gd_boost.verdict.txt =====
+{'gate': 'd', 'copy': 'nom', 'corner': 'tt/27.0/3.3', 'n': 16, 'healthy': True, 'pass_gate': True, 'problems': [], 'runtime_s': 3121.675456047058, 'verdict': None}
+
+===== I6_tt_gd_noswap_MF.verdict.txt =====
+{'gate': 'd', 'copy': 'noswap', 'corner': 'tt/27.0/3.3', 'n': 16, 'healthy': True, 'pass_gate': False, 'problems': [], 'runtime_s': 3096.611264705658, 'verdict': None}
+
+===== I6_tt_ge_boost.verdict.txt =====
+{'gate': 'e', 'copy': 'nom', 'corner': 'tt/27.0/3.3', 'n': 16, 'healthy': True, 'pass_gate': True, 'problems': [], 'runtime_s': 3578.871460914612, 'verdict': None}
+
+===== I6_tt_ge_noreset_MF.verdict.txt =====
+{'gate': 'e', 'copy': 'noreset', 'corner': 'tt/27.0/3.3', 'n': 16, 'healthy': False, 'pass_gate': False, 'problems': ['conv 0: bits not +-1', 'conv 1: bits not +-1', 'conv 3: bits not +-1', 'conv 4: bits not +-1', 'conv 5: bits not +-1', 'conv 6: bits not +-1', 'conv 7: bits not +-1'], 'runtime_s': 3499.4989602565765, 'verdict': None}
+
+===== capfit_ff.txt =====
+I3_cap_ff_probe: v0 1.0428 V, dV at pulse end 30.53 mV, no-loss C = 6.55 pF; fit R 10.5 kOhm tau 51 ns -> C = 4.89 pF (initial slope C = I/(dV/dt) over 3..12 ns: 6.23 pF)
+===== capfit_ss.txt =====
+I3_cap_ss_probe: v0 1.2069 V, dV at pulse end 29.33 mV, no-loss C = 6.82 pF; fit R 9.7 kOhm tau 50 ns -> C = 5.16 pF (initial slope C = I/(dV/dt) over 3..12 ns: 6.86 pF)
+===== dipan_ff.txt =====
+t_ev 104.750 us, window end 115.000 us (10.25 us after the edge); ibn before edge: keeper 1.04285 V control 1.04284 V; final: keeper 0.91220 V control 0.91225 V
+A  extra dip (search window edge..edge+4 us) (keeper - control) min -32.28 mV at 0.056 us after the edge; difference > 0.1 % of final until (search to edge+3.5 us) 0.891 us
+B2 keeper  : last time outside 0.1 % of final before edge+3.5 us (excludes the clock event near edge+3.9 us seen in keeper and control alike): 3.476 us
+B  keeper  : undershoot below final min -5.42 mV at 3.910 us; max above final +135.51 mV at 0.003 us; outside 0.1 % of final until 3.980 us after the edge
+B2 control : last time outside 0.1 % of final before edge+3.5 us (excludes the clock event near edge+3.9 us seen in keeper and control alike): 3.478 us
+B  control : undershoot below final min -5.51 mV at 3.912 us; max above final +135.55 mV at 0.003 us; outside 0.1 % of final until 3.981 us after the edge
+u_hat keeper  [0.500507059552666, -0.3001089231450051]
+u_hat control [0.5005066923271932, -0.3000938285198229]
+u_hat diff (ppm of u)  ['+0.37', '-15.09']
+v(vocm): keeper range 1.4552..1.4988 V, control (same window) 1.4408 (spot)
+v(vocm_rst): keeper range 1.3077..1.5426 V, control (same window) 1.2046 (spot)
+===== dipan_ss.txt =====
+t_ev 104.750 us, window end 115.000 us (10.25 us after the edge); ibn before edge: keeper 1.20694 V control 1.20694 V; final: keeper 1.11560 V control 1.11558 V
+A  extra dip (search window edge..edge+4 us) (keeper - control) min -19.09 mV at 0.192 us after the edge; difference > 0.1 % of final until (search to edge+3.5 us) 3.403 us
+B2 keeper  : last time outside 0.1 % of final before edge+3.5 us (excludes the clock event near edge+3.9 us seen in keeper and control alike): 3.479 us
+B  keeper  : undershoot below final min -5.07 mV at 2.663 us; max above final +99.11 mV at 0.004 us; outside 0.1 % of final until 3.981 us after the edge
+B2 control : last time outside 0.1 % of final before edge+3.5 us (excludes the clock event near edge+3.9 us seen in keeper and control alike): 3.478 us
+B  control : undershoot below final min -4.64 mV at 2.662 us; max above final +99.26 mV at 0.004 us; outside 0.1 % of final until 3.979 us after the edge
+u_hat keeper  [0.5003241666032326, -0.300086193736473]
+u_hat control [0.5003242278011493, -0.3001162382242034]
+u_hat diff (ppm of u)  ['-0.06', '+30.04']
+v(vocm): keeper range 1.4682..1.4920 V, control (same window) 1.4567 (spot)
+v(vocm_rst): keeper range 1.3799..1.5576 V, control (same window) 1.3045 (spot)
+===== dipan_tt.txt =====
+t_ev 104.750 us, window end 115.000 us (10.25 us after the edge); ibn before edge: keeper 1.14033 V control 1.14033 V; final: keeper 1.03169 V control 1.03167 V
+A  extra dip (search window edge..edge+4 us) (keeper - control) min -30.31 mV at 0.089 us after the edge; difference > 0.1 % of final until (search to edge+3.5 us) 0.887 us
+B2 keeper  : last time outside 0.1 % of final before edge+3.5 us (excludes the clock event near edge+3.9 us seen in keeper and control alike): 3.477 us
+B  keeper  : undershoot below final min -5.86 mV at 3.908 us; max above final +115.23 mV at 0.003 us; outside 0.1 % of final until 3.979 us after the edge
+B2 control : last time outside 0.1 % of final before edge+3.5 us (excludes the clock event near edge+3.9 us seen in keeper and control alike): 3.478 us
+B  control : undershoot below final min -5.79 mV at 3.910 us; max above final +115.36 mV at 0.003 us; outside 0.1 % of final until 3.980 us after the edge
+u_hat keeper  [0.5004584120287874, -0.3000798991532415]
+u_hat control [0.5004623995844032, -0.3000349736418917]
+u_hat diff (ppm of u)  ['-3.99', '-44.93']
+v(vocm): keeper range 1.4651..1.4955 V, control (same window) 1.4484 (spot)
+v(vocm_rst): keeper range 1.3468..1.5698 V, control (same window) 1.2501 (spot)
+===== gates_ss.txt =====
+I6_ss_gd_boost: gate d copy nom ss/-40.0/3.0 healthy True pass_gate True pair_shift 2.08 uV pair0_err 2.434e-04 runtime 3387 s
+I6_ss_gd_noswap_MF: gate d copy noswap ss/-40.0/3.0 healthy True pass_gate False pair_shift 1.50 uV pair0_err -3.000e-01 runtime 3396 s
+I6_ss_ge_boost: gate e copy nom ss/-40.0/3.0 healthy True pass_gate True pass_e True pass_f True res_slot0_max 8.41e-05 recov_pos 0.17 neg 1.37 ppm k1_ok True k2_ok True ref_ok True ovl_flagged [False, False] runtime 3958 s
+I6_ss_ge_noreset_MF: gate e copy noreset ss/-40.0/3.0 healthy False pass_gate False pass_e False pass_f False res_slot0_max 1.38e+00 recov_pos 622015.30 neg -291721.08 ppm k1_ok False k2_ok False ref_ok False ovl_flagged [False, False] runtime 3959 s
+===== gates_tt.txt =====
+I6_tt_gd_boost: gate d copy nom tt/27.0/3.3 healthy True pass_gate True pair_shift 2.07 uV pair0_err 2.873e-04 runtime 3122 s
+I6_tt_gd_noswap_MF: gate d copy noswap tt/27.0/3.3 healthy True pass_gate False pair_shift 2.62 uV pair0_err -3.000e-01 runtime 3097 s
+I6_tt_ge_boost: gate e copy nom tt/27.0/3.3 healthy True pass_gate True pass_e True pass_f True res_slot0_max 5.46e-05 recov_pos 0.34 neg 0.76 ppm k1_ok True k2_ok True ref_ok True ovl_flagged [False, False] runtime 3579 s
+I6_tt_ge_noreset_MF: gate e copy noreset tt/27.0/3.3 healthy False pass_gate False pass_e False pass_f False res_slot0_max 1.52e+00 recov_pos 620279.85 neg -291438.24 ppm k1_ok False k2_ok False ref_ok False ovl_flagged [False, False] runtime 3499 s
+===== residue.txt =====
+I3_ssBase_blk_a1             ss/-40.0/3.0 boost False  max|x1s| 4.44e-05 max|x2s| 3.10e-06  slot0 of conv0 4.44e-05/2.94e-06  worst 4.44e-05  PASS (limit 1e-4)
+I3_ffBase_blk_a1             ff/125.0/3.6 boost False  max|x1s| 7.45e-06 max|x2s| 2.66e-05  slot0 of conv0 7.45e-06/2.66e-05  worst 2.66e-05  PASS (limit 1e-4)
+I4_ffBoost_blk_a1            ff/125.0/3.6 boost True  max|x1s| 1.09e-05 max|x2s| 2.82e-05  slot0 of conv0 8.96e-06/2.82e-05  worst 2.82e-05  PASS (limit 1e-4)
+I4_ttBase_blk_a1             tt/27.0/3.3  boost False  max|x1s| 8.65e-06 max|x2s| 4.95e-05  slot0 of conv0 7.54e-06/4.95e-05  worst 4.95e-05  PASS (limit 1e-4)
+I4_ttBoost_blk_a1            tt/27.0/3.3  boost True  max|x1s| 5.36e-06 max|x2s| 5.46e-05  slot0 of conv0 6.02e-07/5.46e-05  worst 5.46e-05  PASS (limit 1e-4)
+I4_ssBoost_blk_a1            ss/-40.0/3.0 boost True  max|x1s| 8.34e-05 max|x2s| 5.83e-06  slot0 of conv0 5.06e-05/5.56e-06  worst 8.34e-05  PASS (limit 1e-4)
+I3_ssBase_deadkeeper_MF_a1   ss/-40.0/3.0 boost False  max|x1s| 4.62e-05 max|x2s| 2.94e-06  slot0 of conv0 4.44e-05/2.94e-06  worst 4.62e-05  PASS (limit 1e-4)
+I1_ss_boost_1ms              ss/-40.0/3.0 boost True  max|x1s| 6.34e-05 max|x2s| 5.59e-06  slot0 of conv0 5.06e-05/5.44e-06  worst 6.34e-05  PASS (limit 1e-4)

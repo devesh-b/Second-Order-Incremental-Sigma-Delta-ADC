@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# Local simulation outputs
+regr-local/
+
+# Editor / OS
+*.swp
+*~
+.DS_Store
+
+# Local working folder, not part of the repository
+work/

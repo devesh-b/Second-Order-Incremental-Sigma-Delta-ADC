@@ -1,0 +1,9 @@
+C3C_e_noreset_rise | healthy False | problems 8 | race_ok 1 / 9 | isl_fell 1 / 9
+  x1r max 1.53  x2r max 1.55  RES_LIM 1e-04
+  release_fail [1, 2, 3, 4, 5, 6, 7, 8] release_only False rejected_by {'noreset': [1, 2, 3, 4, 5, 6, 7, 8]}
+  pass_e False pass_f False fn_ok False pass_gate False
+C3C_e_nom_rise | healthy True | problems 0 | race_ok 9 / 9 | isl_fell 9 / 9
+  x1r max 4.88e-09  x2r max 0.000101  RES_LIM 1e-04
+  release_fail None release_only None rejected_by None
+  pass_e True pass_f False fn_ok True pass_gate False
+  x1r-only residue pass_f would be True

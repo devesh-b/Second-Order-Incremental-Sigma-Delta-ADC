@@ -1,0 +1,392 @@
+==== apply_F1_Rz600_2026-12-23/logs/check_deck/GOOD_ss-40_3.0_boost.txt ====
+OK   no ideal Vocm source (real string tap)
+OK   no ideal buffer or ideal vocm_rst capacitor/driver (Ebi, Cvr, Vbm, Vbdd, Rbo)
+OK   OTA clamps: 4 mrso* devices per OTA on vocm_rst, CMFB refresh Sr1a* on vocm : 17
+OK   OTA instances take vocm_rst on the last port
+OK   b2 tie: 4 devices, drain on b2p/b2n, source vocm_rst, gates isl / rstb : 
+  Xsct_pn b2p isl vocm_rst 0 sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+  Xsct_pp b2p rstb vocm_rst vdd sky130_fd_pr__pfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+  Xsct_nn b2n isl vocm_rst 0 sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+  Xsct_np b2n rstb vocm_rst vdd sky130_fd_pr__pfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+OK   A8: Xsa8n gate isl, Xsa8p gate rstb, o1p <-> o1n
+OK   buffer instance: in vocm, out vocm_rst, ibn b1_ibn, hold = c6_env : Xvbuf vdd 0 vocm vocm_rst b1_ibn c6_env boost vocm_rst_buf
+OK   buffer cell present with hold-off Xh (gate hold) and real Rz / Cc
+OK   Rz = 6 series legs b-zn1..zn5-cz, res_xhigh_po_0p69 L 34.5 each (600 kOhm), no single-leg Xz : [('b', 'zn1', '34.5'), ('zn1', 'zn2', '34.5'), ('zn2', 'zn3', '34.5'), ('zn3', 'zn4', '34.5'), ('zn4', 'zn5', '34.5'), ('zn5', 'cz', '34.5')]
+OK   keeper F1: one Xbkp = pass PMOS drain ibn gate boost source ibk BULK ibn, w=1 l=0.5; one Xbkn; copy fingers Xtk / X7k / X7xk on ibk : Xbkp ibn boost ibk ibn sky130_fd_pr__pfet_g5v0d10v5 w=1 l=0.5 m=1 ad=0.29 as=0.29 pd=2.58 ps=2.58
+OK   buffer V5 sizes: mirror X3 / X4 w=5 l=8, pair X1 / X2 w=9.8 l=4.9 m=2
+OK   decap Xvrd 80 units on vocm_rst
+OK   clamp replica in both OTAs (Xmcd m 13 / 19, Xmcs m 8 / 12, Xmce gate rstb)
+OK   clamps mrst / mrsb on vclr (4), none left on ivbl0
+OK   C6 port env present; Xc6 line carries c6_env
+OK   C6 F1b detector (Xdtn, Xhold) and latch Xdsw gate = port ok, Xdrs gate = okc
+ALL OK
+
+==== apply_F1_Rz600_2026-12-23/logs/check_deck/GOOD_tt27_3.3_base.txt ====
+OK   no ideal Vocm source (real string tap)
+OK   no ideal buffer or ideal vocm_rst capacitor/driver (Ebi, Cvr, Vbm, Vbdd, Rbo)
+OK   OTA clamps: 4 mrso* devices per OTA on vocm_rst, CMFB refresh Sr1a* on vocm : 17
+OK   OTA instances take vocm_rst on the last port
+OK   b2 tie: 4 devices, drain on b2p/b2n, source vocm_rst, gates isl / rstb : 
+  Xsct_pn b2p isl vocm_rst 0 sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+  Xsct_pp b2p rstb vocm_rst vdd sky130_fd_pr__pfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+  Xsct_nn b2n isl vocm_rst 0 sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+  Xsct_np b2n rstb vocm_rst vdd sky130_fd_pr__pfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+OK   A8: Xsa8n gate isl, Xsa8p gate rstb, o1p <-> o1n
+OK   buffer instance: in vocm, out vocm_rst, ibn b1_ibn, hold = c6_env : Xvbuf vdd 0 vocm vocm_rst b1_ibn c6_env boost vocm_rst_buf
+OK   buffer cell present with hold-off Xh (gate hold) and real Rz / Cc
+OK   Rz = 6 series legs b-zn1..zn5-cz, res_xhigh_po_0p69 L 34.5 each (600 kOhm), no single-leg Xz : [('b', 'zn1', '34.5'), ('zn1', 'zn2', '34.5'), ('zn2', 'zn3', '34.5'), ('zn3', 'zn4', '34.5'), ('zn4', 'zn5', '34.5'), ('zn5', 'cz', '34.5')]
+OK   keeper F1: one Xbkp = pass PMOS drain ibn gate boost source ibk BULK ibn, w=1 l=0.5; one Xbkn; copy fingers Xtk / X7k / X7xk on ibk : Xbkp ibn boost ibk ibn sky130_fd_pr__pfet_g5v0d10v5 w=1 l=0.5 m=1 ad=0.29 as=0.29 pd=2.58 ps=2.58
+OK   buffer V5 sizes: mirror X3 / X4 w=5 l=8, pair X1 / X2 w=9.8 l=4.9 m=2
+OK   decap Xvrd 80 units on vocm_rst
+OK   clamp replica in both OTAs (Xmcd m 13 / 19, Xmcs m 8 / 12, Xmce gate rstb)
+OK   clamps mrst / mrsb on vclr (4), none left on ivbl0
+OK   C6 port env present; Xc6 line carries c6_env
+OK   C6 F1b detector (Xdtn, Xhold) and latch Xdsw gate = port ok, Xdrs gate = okc
+ALL OK
+
+==== apply_F1_Rz600_2026-12-23/logs/check_deck/bulk_ibk.txt ====
+OK   no ideal Vocm source (real string tap)
+OK   no ideal buffer or ideal vocm_rst capacitor/driver (Ebi, Cvr, Vbm, Vbdd, Rbo)
+OK   OTA clamps: 4 mrso* devices per OTA on vocm_rst, CMFB refresh Sr1a* on vocm : 17
+OK   OTA instances take vocm_rst on the last port
+OK   b2 tie: 4 devices, drain on b2p/b2n, source vocm_rst, gates isl / rstb : 
+  Xsct_pn b2p isl vocm_rst 0 sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+  Xsct_pp b2p rstb vocm_rst vdd sky130_fd_pr__pfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+  Xsct_nn b2n isl vocm_rst 0 sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+  Xsct_np b2n rstb vocm_rst vdd sky130_fd_pr__pfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+OK   A8: Xsa8n gate isl, Xsa8p gate rstb, o1p <-> o1n
+OK   buffer instance: in vocm, out vocm_rst, ibn b1_ibn, hold = c6_env : Xvbuf vdd 0 vocm vocm_rst b1_ibn c6_env boost vocm_rst_buf
+OK   buffer cell present with hold-off Xh (gate hold) and real Rz / Cc
+OK   Rz = 6 series legs b-zn1..zn5-cz, res_xhigh_po_0p69 L 34.5 each (600 kOhm), no single-leg Xz : [('b', 'zn1', '34.5'), ('zn1', 'zn2', '34.5'), ('zn2', 'zn3', '34.5'), ('zn3', 'zn4', '34.5'), ('zn4', 'zn5', '34.5'), ('zn5', 'cz', '34.5')]
+FAIL keeper F1: one Xbkp = pass PMOS drain ibn gate boost source ibk BULK ibn, w=1 l=0.5; one Xbkn; copy fingers Xtk / X7k / X7xk on ibk : Xbkp ibn boost ibk ibk sky130_fd_pr__pfet_g5v0d10v5 w=1 l=0.5 m=1 ad=0.29 as=0.29 pd=2.58 ps=2.58
+OK   buffer V5 sizes: mirror X3 / X4 w=5 l=8, pair X1 / X2 w=9.8 l=4.9 m=2
+OK   decap Xvrd 80 units on vocm_rst
+OK   clamp replica in both OTAs (Xmcd m 13 / 19, Xmcs m 8 / 12, Xmce gate rstb)
+OK   clamps mrst / mrsb on vclr (4), none left on ivbl0
+OK   C6 port env present; Xc6 line carries c6_env
+OK   C6 F1b detector (Xdtn, Xhold) and latch Xdsw gate = port ok, Xdrs gate = okc
+SOME FAILED
+
+==== apply_F1_Rz600_2026-12-23/logs/check_deck/bulk_vdd.txt ====
+OK   no ideal Vocm source (real string tap)
+OK   no ideal buffer or ideal vocm_rst capacitor/driver (Ebi, Cvr, Vbm, Vbdd, Rbo)
+OK   OTA clamps: 4 mrso* devices per OTA on vocm_rst, CMFB refresh Sr1a* on vocm : 17
+OK   OTA instances take vocm_rst on the last port
+OK   b2 tie: 4 devices, drain on b2p/b2n, source vocm_rst, gates isl / rstb : 
+  Xsct_pn b2p isl vocm_rst 0 sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+  Xsct_pp b2p rstb vocm_rst vdd sky130_fd_pr__pfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+  Xsct_nn b2n isl vocm_rst 0 sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+  Xsct_np b2n rstb vocm_rst vdd sky130_fd_pr__pfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+OK   A8: Xsa8n gate isl, Xsa8p gate rstb, o1p <-> o1n
+OK   buffer instance: in vocm, out vocm_rst, ibn b1_ibn, hold = c6_env : Xvbuf vdd 0 vocm vocm_rst b1_ibn c6_env boost vocm_rst_buf
+OK   buffer cell present with hold-off Xh (gate hold) and real Rz / Cc
+OK   Rz = 6 series legs b-zn1..zn5-cz, res_xhigh_po_0p69 L 34.5 each (600 kOhm), no single-leg Xz : [('b', 'zn1', '34.5'), ('zn1', 'zn2', '34.5'), ('zn2', 'zn3', '34.5'), ('zn3', 'zn4', '34.5'), ('zn4', 'zn5', '34.5'), ('zn5', 'cz', '34.5')]
+FAIL keeper F1: one Xbkp = pass PMOS drain ibn gate boost source ibk BULK ibn, w=1 l=0.5; one Xbkn; copy fingers Xtk / X7k / X7xk on ibk : Xbkp ibn boost ibk vdd sky130_fd_pr__pfet_g5v0d10v5 w=1 l=0.5 m=1 ad=0.29 as=0.29 pd=2.58 ps=2.58
+OK   buffer V5 sizes: mirror X3 / X4 w=5 l=8, pair X1 / X2 w=9.8 l=4.9 m=2
+OK   decap Xvrd 80 units on vocm_rst
+OK   clamp replica in both OTAs (Xmcd m 13 / 19, Xmcs m 8 / 12, Xmce gate rstb)
+OK   clamps mrst / mrsb on vclr (4), none left on ivbl0
+OK   C6 port env present; Xc6 line carries c6_env
+OK   C6 F1b detector (Xdtn, Xhold) and latch Xdsw gate = port ok, Xdrs gate = okc
+SOME FAILED
+
+==== apply_F1_Rz600_2026-12-23/logs/check_deck/bulk_vss.txt ====
+OK   no ideal Vocm source (real string tap)
+OK   no ideal buffer or ideal vocm_rst capacitor/driver (Ebi, Cvr, Vbm, Vbdd, Rbo)
+OK   OTA clamps: 4 mrso* devices per OTA on vocm_rst, CMFB refresh Sr1a* on vocm : 17
+OK   OTA instances take vocm_rst on the last port
+OK   b2 tie: 4 devices, drain on b2p/b2n, source vocm_rst, gates isl / rstb : 
+  Xsct_pn b2p isl vocm_rst 0 sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+  Xsct_pp b2p rstb vocm_rst vdd sky130_fd_pr__pfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+  Xsct_nn b2n isl vocm_rst 0 sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+  Xsct_np b2n rstb vocm_rst vdd sky130_fd_pr__pfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+OK   A8: Xsa8n gate isl, Xsa8p gate rstb, o1p <-> o1n
+OK   buffer instance: in vocm, out vocm_rst, ibn b1_ibn, hold = c6_env : Xvbuf vdd 0 vocm vocm_rst b1_ibn c6_env boost vocm_rst_buf
+OK   buffer cell present with hold-off Xh (gate hold) and real Rz / Cc
+OK   Rz = 6 series legs b-zn1..zn5-cz, res_xhigh_po_0p69 L 34.5 each (600 kOhm), no single-leg Xz : [('b', 'zn1', '34.5'), ('zn1', 'zn2', '34.5'), ('zn2', 'zn3', '34.5'), ('zn3', 'zn4', '34.5'), ('zn4', 'zn5', '34.5'), ('zn5', 'cz', '34.5')]
+FAIL keeper F1: one Xbkp = pass PMOS drain ibn gate boost source ibk BULK ibn, w=1 l=0.5; one Xbkn; copy fingers Xtk / X7k / X7xk on ibk : Xbkp ibn boost ibk vss sky130_fd_pr__pfet_g5v0d10v5 w=1 l=0.5 m=1 ad=0.29 as=0.29 pd=2.58 ps=2.58
+OK   buffer V5 sizes: mirror X3 / X4 w=5 l=8, pair X1 / X2 w=9.8 l=4.9 m=2
+OK   decap Xvrd 80 units on vocm_rst
+OK   clamp replica in both OTAs (Xmcd m 13 / 19, Xmcs m 8 / 12, Xmce gate rstb)
+OK   clamps mrst / mrsb on vclr (4), none left on ivbl0
+OK   C6 port env present; Xc6 line carries c6_env
+OK   C6 F1b detector (Xdtn, Xhold) and latch Xdsw gate = port ok, Xdrs gate = okc
+SOME FAILED
+
+==== apply_F1_Rz600_2026-12-23/logs/check_deck/gate_vdd.txt ====
+OK   no ideal Vocm source (real string tap)
+OK   no ideal buffer or ideal vocm_rst capacitor/driver (Ebi, Cvr, Vbm, Vbdd, Rbo)
+OK   OTA clamps: 4 mrso* devices per OTA on vocm_rst, CMFB refresh Sr1a* on vocm : 17
+OK   OTA instances take vocm_rst on the last port
+OK   b2 tie: 4 devices, drain on b2p/b2n, source vocm_rst, gates isl / rstb : 
+  Xsct_pn b2p isl vocm_rst 0 sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+  Xsct_pp b2p rstb vocm_rst vdd sky130_fd_pr__pfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+  Xsct_nn b2n isl vocm_rst 0 sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+  Xsct_np b2n rstb vocm_rst vdd sky130_fd_pr__pfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+OK   A8: Xsa8n gate isl, Xsa8p gate rstb, o1p <-> o1n
+OK   buffer instance: in vocm, out vocm_rst, ibn b1_ibn, hold = c6_env : Xvbuf vdd 0 vocm vocm_rst b1_ibn c6_env boost vocm_rst_buf
+OK   buffer cell present with hold-off Xh (gate hold) and real Rz / Cc
+OK   Rz = 6 series legs b-zn1..zn5-cz, res_xhigh_po_0p69 L 34.5 each (600 kOhm), no single-leg Xz : [('b', 'zn1', '34.5'), ('zn1', 'zn2', '34.5'), ('zn2', 'zn3', '34.5'), ('zn3', 'zn4', '34.5'), ('zn4', 'zn5', '34.5'), ('zn5', 'cz', '34.5')]
+FAIL keeper F1: one Xbkp = pass PMOS drain ibn gate boost source ibk BULK ibn, w=1 l=0.5; one Xbkn; copy fingers Xtk / X7k / X7xk on ibk : Xbkp ibn vdd ibk ibn sky130_fd_pr__pfet_g5v0d10v5 w=1 l=0.5 m=1 ad=0.29 as=0.29 pd=2.58 ps=2.58
+OK   buffer V5 sizes: mirror X3 / X4 w=5 l=8, pair X1 / X2 w=9.8 l=4.9 m=2
+OK   decap Xvrd 80 units on vocm_rst
+OK   clamp replica in both OTAs (Xmcd m 13 / 19, Xmcs m 8 / 12, Xmce gate rstb)
+OK   clamps mrst / mrsb on vclr (4), none left on ivbl0
+OK   C6 port env present; Xc6 line carries c6_env
+OK   C6 F1b detector (Xdtn, Xhold) and latch Xdsw gate = port ok, Xdrs gate = okc
+SOME FAILED
+
+==== apply_F1_Rz600_2026-12-23/logs/check_deck/k2_L2.txt ====
+OK   no ideal Vocm source (real string tap)
+OK   no ideal buffer or ideal vocm_rst capacitor/driver (Ebi, Cvr, Vbm, Vbdd, Rbo)
+OK   OTA clamps: 4 mrso* devices per OTA on vocm_rst, CMFB refresh Sr1a* on vocm : 17
+OK   OTA instances take vocm_rst on the last port
+OK   b2 tie: 4 devices, drain on b2p/b2n, source vocm_rst, gates isl / rstb : 
+  Xsct_pn b2p isl vocm_rst 0 sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+  Xsct_pp b2p rstb vocm_rst vdd sky130_fd_pr__pfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+  Xsct_nn b2n isl vocm_rst 0 sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+  Xsct_np b2n rstb vocm_rst vdd sky130_fd_pr__pfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+OK   A8: Xsa8n gate isl, Xsa8p gate rstb, o1p <-> o1n
+OK   buffer instance: in vocm, out vocm_rst, ibn b1_ibn, hold = c6_env : Xvbuf vdd 0 vocm vocm_rst b1_ibn c6_env boost vocm_rst_buf
+OK   buffer cell present with hold-off Xh (gate hold) and real Rz / Cc
+OK   Rz = 6 series legs b-zn1..zn5-cz, res_xhigh_po_0p69 L 34.5 each (600 kOhm), no single-leg Xz : [('b', 'zn1', '34.5'), ('zn1', 'zn2', '34.5'), ('zn2', 'zn3', '34.5'), ('zn3', 'zn4', '34.5'), ('zn4', 'zn5', '34.5'), ('zn5', 'cz', '34.5')]
+FAIL keeper F1: one Xbkp = pass PMOS drain ibn gate boost source ibk BULK ibn, w=1 l=0.5; one Xbkn; copy fingers Xtk / X7k / X7xk on ibk : Xbkp ibn boost ibk ibn sky130_fd_pr__pfet_g5v0d10v5 w=1 l=2 m=1 ad=0.29 as=0.29 pd=2.58 ps=2.58
+OK   buffer V5 sizes: mirror X3 / X4 w=5 l=8, pair X1 / X2 w=9.8 l=4.9 m=2
+OK   decap Xvrd 80 units on vocm_rst
+OK   clamp replica in both OTAs (Xmcd m 13 / 19, Xmcs m 8 / 12, Xmce gate rstb)
+OK   clamps mrst / mrsb on vclr (4), none left on ivbl0
+OK   C6 port env present; Xc6 line carries c6_env
+OK   C6 F1b detector (Xdtn, Xhold) and latch Xdsw gate = port ok, Xdrs gate = okc
+SOME FAILED
+
+==== apply_F1_Rz600_2026-12-23/logs/check_deck/oldtree_deck_MUSTFAIL.txt ====
+OK   no ideal Vocm source (real string tap)
+OK   no ideal buffer or ideal vocm_rst capacitor/driver (Ebi, Cvr, Vbm, Vbdd, Rbo)
+OK   OTA clamps: 4 mrso* devices per OTA on vocm_rst, CMFB refresh Sr1a* on vocm : 17
+OK   OTA instances take vocm_rst on the last port
+OK   b2 tie: 4 devices, drain on b2p/b2n, source vocm_rst, gates isl / rstb : 
+  Xsct_pn b2p isl vocm_rst 0 sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+  Xsct_pp b2p rstb vocm_rst vdd sky130_fd_pr__pfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+  Xsct_nn b2n isl vocm_rst 0 sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+  Xsct_np b2n rstb vocm_rst vdd sky130_fd_pr__pfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+OK   A8: Xsa8n gate isl, Xsa8p gate rstb, o1p <-> o1n
+OK   buffer instance: in vocm, out vocm_rst, ibn b1_ibn, hold = c6_env : Xvbuf vdd 0 vocm vocm_rst b1_ibn c6_env boost vocm_rst_buf
+OK   buffer cell present with hold-off Xh (gate hold) and real Rz / Cc
+FAIL Rz = 6 series legs b-zn1..zn5-cz, res_xhigh_po_0p69 L 34.5 each (600 kOhm), no single-leg Xz : [('b', 'zn1', '34.5'), ('zn1', 'zn2', '34.5'), ('zn2', 'zn3', '34.5'), ('zn3', 'cz', '34.5')]
+FAIL keeper F1: one Xbkp = pass PMOS drain ibn gate boost source ibk BULK ibn, w=1 l=0.5; one Xbkn; copy fingers Xtk / X7k / X7xk on ibk : Xbkp ibn boost ibk vdd sky130_fd_pr__pfet_g5v0d10v5 w=1 l=0.5 m=1 ad=0.29 as=0.29 pd=2.58 ps=2.58
+OK   buffer V5 sizes: mirror X3 / X4 w=5 l=8, pair X1 / X2 w=9.8 l=4.9 m=2
+OK   decap Xvrd 80 units on vocm_rst
+OK   clamp replica in both OTAs (Xmcd m 13 / 19, Xmcs m 8 / 12, Xmce gate rstb)
+OK   clamps mrst / mrsb on vclr (4), none left on ivbl0
+OK   C6 port env present; Xc6 line carries c6_env
+OK   C6 F1b detector (Xdtn, Xhold) and latch Xdsw gate = port ok, Xdrs gate = okc
+SOME FAILED
+
+==== apply_F1_Rz600_2026-12-23/logs/check_deck/rz_1leg_600k.txt ====
+OK   no ideal Vocm source (real string tap)
+OK   no ideal buffer or ideal vocm_rst capacitor/driver (Ebi, Cvr, Vbm, Vbdd, Rbo)
+OK   OTA clamps: 4 mrso* devices per OTA on vocm_rst, CMFB refresh Sr1a* on vocm : 17
+OK   OTA instances take vocm_rst on the last port
+OK   b2 tie: 4 devices, drain on b2p/b2n, source vocm_rst, gates isl / rstb : 
+  Xsct_pn b2p isl vocm_rst 0 sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+  Xsct_pp b2p rstb vocm_rst vdd sky130_fd_pr__pfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+  Xsct_nn b2n isl vocm_rst 0 sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+  Xsct_np b2n rstb vocm_rst vdd sky130_fd_pr__pfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+OK   A8: Xsa8n gate isl, Xsa8p gate rstb, o1p <-> o1n
+OK   buffer instance: in vocm, out vocm_rst, ibn b1_ibn, hold = c6_env : Xvbuf vdd 0 vocm vocm_rst b1_ibn c6_env boost vocm_rst_buf
+OK   buffer cell present with hold-off Xh (gate hold) and real Rz / Cc
+FAIL Rz = 6 series legs b-zn1..zn5-cz, res_xhigh_po_0p69 L 34.5 each (600 kOhm), no single-leg Xz : []
+OK   keeper F1: one Xbkp = pass PMOS drain ibn gate boost source ibk BULK ibn, w=1 l=0.5; one Xbkn; copy fingers Xtk / X7k / X7xk on ibk : Xbkp ibn boost ibk ibn sky130_fd_pr__pfet_g5v0d10v5 w=1 l=0.5 m=1 ad=0.29 as=0.29 pd=2.58 ps=2.58
+OK   buffer V5 sizes: mirror X3 / X4 w=5 l=8, pair X1 / X2 w=9.8 l=4.9 m=2
+OK   decap Xvrd 80 units on vocm_rst
+OK   clamp replica in both OTAs (Xmcd m 13 / 19, Xmcs m 8 / 12, Xmce gate rstb)
+OK   clamps mrst / mrsb on vclr (4), none left on ivbl0
+OK   C6 port env present; Xc6 line carries c6_env
+OK   C6 F1b detector (Xdtn, Xhold) and latch Xdsw gate = port ok, Xdrs gate = okc
+SOME FAILED
+
+==== apply_F1_Rz600_2026-12-23/logs/check_deck/rz_400k_4legs.txt ====
+OK   no ideal Vocm source (real string tap)
+OK   no ideal buffer or ideal vocm_rst capacitor/driver (Ebi, Cvr, Vbm, Vbdd, Rbo)
+OK   OTA clamps: 4 mrso* devices per OTA on vocm_rst, CMFB refresh Sr1a* on vocm : 17
+OK   OTA instances take vocm_rst on the last port
+OK   b2 tie: 4 devices, drain on b2p/b2n, source vocm_rst, gates isl / rstb : 
+  Xsct_pn b2p isl vocm_rst 0 sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+  Xsct_pp b2p rstb vocm_rst vdd sky130_fd_pr__pfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+  Xsct_nn b2n isl vocm_rst 0 sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+  Xsct_np b2n rstb vocm_rst vdd sky130_fd_pr__pfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+OK   A8: Xsa8n gate isl, Xsa8p gate rstb, o1p <-> o1n
+OK   buffer instance: in vocm, out vocm_rst, ibn b1_ibn, hold = c6_env : Xvbuf vdd 0 vocm vocm_rst b1_ibn c6_env boost vocm_rst_buf
+OK   buffer cell present with hold-off Xh (gate hold) and real Rz / Cc
+FAIL Rz = 6 series legs b-zn1..zn5-cz, res_xhigh_po_0p69 L 34.5 each (600 kOhm), no single-leg Xz : [('b', 'zn1', '34.5'), ('zn1', 'zn2', '34.5'), ('zn2', 'zn3', '34.5'), ('zn3', 'cz', '34.5')]
+OK   keeper F1: one Xbkp = pass PMOS drain ibn gate boost source ibk BULK ibn, w=1 l=0.5; one Xbkn; copy fingers Xtk / X7k / X7xk on ibk : Xbkp ibn boost ibk ibn sky130_fd_pr__pfet_g5v0d10v5 w=1 l=0.5 m=1 ad=0.29 as=0.29 pd=2.58 ps=2.58
+OK   buffer V5 sizes: mirror X3 / X4 w=5 l=8, pair X1 / X2 w=9.8 l=4.9 m=2
+OK   decap Xvrd 80 units on vocm_rst
+OK   clamp replica in both OTAs (Xmcd m 13 / 19, Xmcs m 8 / 12, Xmce gate rstb)
+OK   clamps mrst / mrsb on vclr (4), none left on ivbl0
+OK   C6 port env present; Xc6 line carries c6_env
+OK   C6 F1b detector (Xdtn, Xhold) and latch Xdsw gate = port ok, Xdrs gate = okc
+SOME FAILED
+
+==== apply_F1_Rz600_2026-12-23/logs/check_deck/rz_4legs_51p75.txt ====
+OK   no ideal Vocm source (real string tap)
+OK   no ideal buffer or ideal vocm_rst capacitor/driver (Ebi, Cvr, Vbm, Vbdd, Rbo)
+OK   OTA clamps: 4 mrso* devices per OTA on vocm_rst, CMFB refresh Sr1a* on vocm : 17
+OK   OTA instances take vocm_rst on the last port
+OK   b2 tie: 4 devices, drain on b2p/b2n, source vocm_rst, gates isl / rstb : 
+  Xsct_pn b2p isl vocm_rst 0 sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+  Xsct_pp b2p rstb vocm_rst vdd sky130_fd_pr__pfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+  Xsct_nn b2n isl vocm_rst 0 sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+  Xsct_np b2n rstb vocm_rst vdd sky130_fd_pr__pfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+OK   A8: Xsa8n gate isl, Xsa8p gate rstb, o1p <-> o1n
+OK   buffer instance: in vocm, out vocm_rst, ibn b1_ibn, hold = c6_env : Xvbuf vdd 0 vocm vocm_rst b1_ibn c6_env boost vocm_rst_buf
+OK   buffer cell present with hold-off Xh (gate hold) and real Rz / Cc
+FAIL Rz = 6 series legs b-zn1..zn5-cz, res_xhigh_po_0p69 L 34.5 each (600 kOhm), no single-leg Xz : [('b', 'zn1', '51.75'), ('zn1', 'zn2', '51.75'), ('zn2', 'zn3', '51.75'), ('zn3', 'cz', '51.75')]
+OK   keeper F1: one Xbkp = pass PMOS drain ibn gate boost source ibk BULK ibn, w=1 l=0.5; one Xbkn; copy fingers Xtk / X7k / X7xk on ibk : Xbkp ibn boost ibk ibn sky130_fd_pr__pfet_g5v0d10v5 w=1 l=0.5 m=1 ad=0.29 as=0.29 pd=2.58 ps=2.58
+OK   buffer V5 sizes: mirror X3 / X4 w=5 l=8, pair X1 / X2 w=9.8 l=4.9 m=2
+OK   decap Xvrd 80 units on vocm_rst
+OK   clamp replica in both OTAs (Xmcd m 13 / 19, Xmcs m 8 / 12, Xmce gate rstb)
+OK   clamps mrst / mrsb on vclr (4), none left on ivbl0
+OK   C6 port env present; Xc6 line carries c6_env
+OK   C6 F1b detector (Xdtn, Xhold) and latch Xdsw gate = port ok, Xdrs gate = okc
+SOME FAILED
+
+==== apply_F1_Rz600_2026-12-23/logs/check_deck/rz_5legs.txt ====
+OK   no ideal Vocm source (real string tap)
+OK   no ideal buffer or ideal vocm_rst capacitor/driver (Ebi, Cvr, Vbm, Vbdd, Rbo)
+OK   OTA clamps: 4 mrso* devices per OTA on vocm_rst, CMFB refresh Sr1a* on vocm : 17
+OK   OTA instances take vocm_rst on the last port
+OK   b2 tie: 4 devices, drain on b2p/b2n, source vocm_rst, gates isl / rstb : 
+  Xsct_pn b2p isl vocm_rst 0 sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+  Xsct_pp b2p rstb vocm_rst vdd sky130_fd_pr__pfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+  Xsct_nn b2n isl vocm_rst 0 sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+  Xsct_np b2n rstb vocm_rst vdd sky130_fd_pr__pfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+OK   A8: Xsa8n gate isl, Xsa8p gate rstb, o1p <-> o1n
+OK   buffer instance: in vocm, out vocm_rst, ibn b1_ibn, hold = c6_env : Xvbuf vdd 0 vocm vocm_rst b1_ibn c6_env boost vocm_rst_buf
+OK   buffer cell present with hold-off Xh (gate hold) and real Rz / Cc
+FAIL Rz = 6 series legs b-zn1..zn5-cz, res_xhigh_po_0p69 L 34.5 each (600 kOhm), no single-leg Xz : [('b', 'zn1', '34.5'), ('zn1', 'zn2', '34.5'), ('zn2', 'zn3', '34.5'), ('zn3', 'zn4', '34.5'), ('zn4', 'cz', '34.5')]
+OK   keeper F1: one Xbkp = pass PMOS drain ibn gate boost source ibk BULK ibn, w=1 l=0.5; one Xbkn; copy fingers Xtk / X7k / X7xk on ibk : Xbkp ibn boost ibk ibn sky130_fd_pr__pfet_g5v0d10v5 w=1 l=0.5 m=1 ad=0.29 as=0.29 pd=2.58 ps=2.58
+OK   buffer V5 sizes: mirror X3 / X4 w=5 l=8, pair X1 / X2 w=9.8 l=4.9 m=2
+OK   decap Xvrd 80 units on vocm_rst
+OK   clamp replica in both OTAs (Xmcd m 13 / 19, Xmcs m 8 / 12, Xmce gate rstb)
+OK   clamps mrst / mrsb on vclr (4), none left on ivbl0
+OK   C6 port env present; Xc6 line carries c6_env
+OK   C6 F1b detector (Xdtn, Xhold) and latch Xdsw gate = port ok, Xdrs gate = okc
+SOME FAILED
+
+==== apply_F1_Rz600_2026-12-23/logs/check_deck/rz_leg_L.txt ====
+OK   no ideal Vocm source (real string tap)
+OK   no ideal buffer or ideal vocm_rst capacitor/driver (Ebi, Cvr, Vbm, Vbdd, Rbo)
+OK   OTA clamps: 4 mrso* devices per OTA on vocm_rst, CMFB refresh Sr1a* on vocm : 17
+OK   OTA instances take vocm_rst on the last port
+OK   b2 tie: 4 devices, drain on b2p/b2n, source vocm_rst, gates isl / rstb : 
+  Xsct_pn b2p isl vocm_rst 0 sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+  Xsct_pp b2p rstb vocm_rst vdd sky130_fd_pr__pfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+  Xsct_nn b2n isl vocm_rst 0 sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+  Xsct_np b2n rstb vocm_rst vdd sky130_fd_pr__pfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+OK   A8: Xsa8n gate isl, Xsa8p gate rstb, o1p <-> o1n
+OK   buffer instance: in vocm, out vocm_rst, ibn b1_ibn, hold = c6_env : Xvbuf vdd 0 vocm vocm_rst b1_ibn c6_env boost vocm_rst_buf
+OK   buffer cell present with hold-off Xh (gate hold) and real Rz / Cc
+FAIL Rz = 6 series legs b-zn1..zn5-cz, res_xhigh_po_0p69 L 34.5 each (600 kOhm), no single-leg Xz : [('b', 'zn1', '34.5'), ('zn1', 'zn2', '34.5'), ('zn2', 'zn3', '23'), ('zn3', 'zn4', '34.5'), ('zn4', 'zn5', '34.5'), ('zn5', 'cz', '34.5')]
+OK   keeper F1: one Xbkp = pass PMOS drain ibn gate boost source ibk BULK ibn, w=1 l=0.5; one Xbkn; copy fingers Xtk / X7k / X7xk on ibk : Xbkp ibn boost ibk ibn sky130_fd_pr__pfet_g5v0d10v5 w=1 l=0.5 m=1 ad=0.29 as=0.29 pd=2.58 ps=2.58
+OK   buffer V5 sizes: mirror X3 / X4 w=5 l=8, pair X1 / X2 w=9.8 l=4.9 m=2
+OK   decap Xvrd 80 units on vocm_rst
+OK   clamp replica in both OTAs (Xmcd m 13 / 19, Xmcs m 8 / 12, Xmce gate rstb)
+OK   clamps mrst / mrsb on vclr (4), none left on ivbl0
+OK   C6 port env present; Xc6 line carries c6_env
+OK   C6 F1b detector (Xdtn, Xhold) and latch Xdsw gate = port ok, Xdrs gate = okc
+SOME FAILED
+
+==== apply_F1_Rz600_2026-12-23/logs/check_deck/xbkp_deleted.txt ====
+OK   no ideal Vocm source (real string tap)
+OK   no ideal buffer or ideal vocm_rst capacitor/driver (Ebi, Cvr, Vbm, Vbdd, Rbo)
+OK   OTA clamps: 4 mrso* devices per OTA on vocm_rst, CMFB refresh Sr1a* on vocm : 17
+OK   OTA instances take vocm_rst on the last port
+OK   b2 tie: 4 devices, drain on b2p/b2n, source vocm_rst, gates isl / rstb : 
+  Xsct_pn b2p isl vocm_rst 0 sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+  Xsct_pp b2p rstb vocm_rst vdd sky130_fd_pr__pfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+  Xsct_nn b2n isl vocm_rst 0 sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+  Xsct_np b2n rstb vocm_rst vdd sky130_fd_pr__pfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+OK   A8: Xsa8n gate isl, Xsa8p gate rstb, o1p <-> o1n
+OK   buffer instance: in vocm, out vocm_rst, ibn b1_ibn, hold = c6_env : Xvbuf vdd 0 vocm vocm_rst b1_ibn c6_env boost vocm_rst_buf
+OK   buffer cell present with hold-off Xh (gate hold) and real Rz / Cc
+OK   Rz = 6 series legs b-zn1..zn5-cz, res_xhigh_po_0p69 L 34.5 each (600 kOhm), no single-leg Xz : [('b', 'zn1', '34.5'), ('zn1', 'zn2', '34.5'), ('zn2', 'zn3', '34.5'), ('zn3', 'zn4', '34.5'), ('zn4', 'zn5', '34.5'), ('zn5', 'cz', '34.5')]
+FAIL keeper F1: one Xbkp = pass PMOS drain ibn gate boost source ibk BULK ibn, w=1 l=0.5; one Xbkn; copy fingers Xtk / X7k / X7xk on ibk
+OK   buffer V5 sizes: mirror X3 / X4 w=5 l=8, pair X1 / X2 w=9.8 l=4.9 m=2
+OK   decap Xvrd 80 units on vocm_rst
+OK   clamp replica in both OTAs (Xmcd m 13 / 19, Xmcs m 8 / 12, Xmce gate rstb)
+OK   clamps mrst / mrsb on vclr (4), none left on ivbl0
+OK   C6 port env present; Xc6 line carries c6_env
+OK   C6 F1b detector (Xdtn, Xhold) and latch Xdsw gate = port ok, Xdrs gate = okc
+SOME FAILED
+
+==== apply_F1_Rz600_2026-12-23/logs/pytest_mutants/bulk_ibk.txt ====
+FAILED design/tests/test_c10_vocmbuf.py::test_buffer_cell_structure - Asserti...
+FAILED design/tests/test_c10_vocmbuf.py::test_buffer_rz_mirror_pair_pins_and_must_fail
+FAILED design/tests/test_c10_vocmbuf.py::test_keeper_well_tie_pins_and_must_fail
+3 failed, 3 passed in 0.04s
+
+==== apply_F1_Rz600_2026-12-23/logs/pytest_mutants/bulk_vdd.txt ====
+FAILED design/tests/test_c10_vocmbuf.py::test_buffer_cell_structure - Asserti...
+FAILED design/tests/test_c10_vocmbuf.py::test_buffer_rz_mirror_pair_pins_and_must_fail
+FAILED design/tests/test_c10_vocmbuf.py::test_keeper_well_tie_pins_and_must_fail
+3 failed, 3 passed in 0.05s
+
+==== apply_F1_Rz600_2026-12-23/logs/pytest_mutants/bulk_vss.txt ====
+FAILED design/tests/test_c10_vocmbuf.py::test_buffer_cell_structure - Asserti...
+FAILED design/tests/test_c10_vocmbuf.py::test_buffer_rz_mirror_pair_pins_and_must_fail
+FAILED design/tests/test_c10_vocmbuf.py::test_keeper_well_tie_pins_and_must_fail
+3 failed, 3 passed in 0.05s
+
+==== apply_F1_Rz600_2026-12-23/logs/pytest_mutants/control.txt ====
+......                                                                   [100%]
+6 passed in 0.02s
+
+==== apply_F1_Rz600_2026-12-23/logs/pytest_mutants/gatevdd.txt ====
+FAILED design/tests/test_c10_vocmbuf.py::test_buffer_cell_structure - Asserti...
+FAILED design/tests/test_c10_vocmbuf.py::test_buffer_rz_mirror_pair_pins_and_must_fail
+FAILED design/tests/test_c10_vocmbuf.py::test_keeper_well_tie_pins_and_must_fail
+3 failed, 3 passed in 0.03s
+
+==== apply_F1_Rz600_2026-12-23/logs/pytest_mutants/k2.txt ====
+FAILED design/tests/test_c10_vocmbuf.py::test_buffer_cell_structure - Asserti...
+FAILED design/tests/test_c10_vocmbuf.py::test_buffer_rz_mirror_pair_pins_and_must_fail
+FAILED design/tests/test_c10_vocmbuf.py::test_keeper_well_tie_pins_and_must_fail
+3 failed, 3 passed in 0.05s
+
+==== apply_F1_Rz600_2026-12-23/logs/pytest_mutants/nokp.txt ====
+FAILED design/tests/test_c10_vocmbuf.py::test_buffer_cell_structure - Asserti...
+FAILED design/tests/test_c10_vocmbuf.py::test_buffer_rz_mirror_pair_pins_and_must_fail
+FAILED design/tests/test_c10_vocmbuf.py::test_keeper_well_tie_pins_and_must_fail
+3 failed, 3 passed in 0.05s
+
+==== apply_F1_Rz600_2026-12-23/logs/pytest_mutants/rz400.txt ====
+=========================== short test summary info ============================
+FAILED design/tests/test_c10_vocmbuf.py::test_buffer_cell_structure - Asserti...
+FAILED design/tests/test_c10_vocmbuf.py::test_buffer_rz_mirror_pair_pins_and_must_fail
+2 failed, 4 passed in 0.05s
+
+==== apply_F1_Rz600_2026-12-23/logs/pytest_mutants/rz500_6.txt ====
+=========================== short test summary info ============================
+FAILED design/tests/test_c10_vocmbuf.py::test_buffer_cell_structure - Asserti...
+FAILED design/tests/test_c10_vocmbuf.py::test_buffer_rz_mirror_pair_pins_and_must_fail
+2 failed, 4 passed in 0.03s
+
+==== apply_F1_Rz600_2026-12-23/logs/pytest_mutants/rz600_1.txt ====
+=========================== short test summary info ============================
+FAILED design/tests/test_c10_vocmbuf.py::test_buffer_cell_structure - Asserti...
+FAILED design/tests/test_c10_vocmbuf.py::test_buffer_rz_mirror_pair_pins_and_must_fail
+2 failed, 4 passed in 0.03s
+
+==== apply_F1_Rz600_2026-12-23/logs/pytest_mutants/rz600_3.txt ====
+=========================== short test summary info ============================
+FAILED design/tests/test_c10_vocmbuf.py::test_buffer_cell_structure - Asserti...
+FAILED design/tests/test_c10_vocmbuf.py::test_buffer_rz_mirror_pair_pins_and_must_fail
+2 failed, 4 passed in 0.03s
+
+==== apply_F1_Rz600_2026-12-23/logs/pytest_mutants/rz600_4.txt ====
+=========================== short test summary info ============================
+FAILED design/tests/test_c10_vocmbuf.py::test_buffer_cell_structure - Asserti...
+FAILED design/tests/test_c10_vocmbuf.py::test_buffer_rz_mirror_pair_pins_and_must_fail
+2 failed, 4 passed in 0.03s
+

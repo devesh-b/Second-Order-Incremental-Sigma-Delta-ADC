@@ -1,0 +1,141 @@
+# 28 per-run files of results/memory_rising_edge/judge/, joined unchanged in name order; each section starts with a '===== <file name> =====' line.
+===== R_ffBoost.judge.txt =====
+HEALTHY_EX True healthy_raw True runtime_s 5012 unexpected_problems []
+mem_pos +0.013 mem_neg +2.545 control_n4-n6 -0.129 ppm = -4.0 uV(x2 equiv)
+CONTROL UNCONVERGED limit 3 uV
+VERDICT FLAG_UNCONVERGED
+===== R_fsBoost.judge.txt =====
+HEALTHY_EX True healthy_raw True runtime_s 6290 unexpected_problems []
+mem_pos +1.141 mem_neg +0.025 control_n4-n6 -2.755 ppm = -85.4 uV(x2 equiv)
+CONTROL UNCONVERGED limit 3 uV
+VERDICT FLAG_UNCONVERGED
+===== R_fsBoost_noA8_MF.judge.txt =====
+HEALTHY_EX True healthy_raw True runtime_s 5298 unexpected_problems []
+mem_pos +2.295 mem_neg +2.453 control_n4-n6 +4.360 ppm = +135.2 uV(x2 equiv)
+CONTROL UNCONVERGED limit 3 uV
+VERDICT FLAG_UNCONVERGED
+===== R_fsBoost_noreset_MF.judge.txt =====
+HEALTHY_EX False healthy_raw False runtime_s 5317 unexpected_problems ['conv 0: bits not +-1', 'conv 1: bits not +-1', 'conv 2: bits not +-1', 'conv 3: bits not +-1', 'conv 4: bits not +-1', 'conv 5: bits not +-1', 'conv 6: bits not +-1']
+mem_pos -1077916.493 mem_neg +249565.185 control_n4-n6 +208.695 ppm = +6469.5 uV(x2 equiv)
+CONTROL UNCONVERGED limit 3 uV
+VERDICT FLAG_UNCONVERGED
+===== R_sfBoost.judge.txt =====
+HEALTHY_EX True healthy_raw True runtime_s 5933 unexpected_problems []
+mem_pos -0.082 mem_neg -0.479 control_n4-n6 +1.509 ppm = +46.8 uV(x2 equiv)
+CONTROL UNCONVERGED limit 3 uV
+VERDICT FLAG_UNCONVERGED
+===== R_ssBoost.judge.txt =====
+HEALTHY_EX True healthy_raw True runtime_s 7453 unexpected_problems []
+mem_pos -0.014 mem_neg -0.008 control_n4-n6 -0.510 ppm = -15.8 uV(x2 equiv)
+CONTROL UNCONVERGED limit 3 uV
+VERDICT FLAG_UNCONVERGED
+===== R_ttBoost.judge.txt =====
+HEALTHY_EX True healthy_raw True runtime_s 6143 unexpected_problems []
+mem_pos +0.011 mem_neg +0.578 control_n4-n6 -0.345 ppm = -10.7 uV(x2 equiv)
+CONTROL UNCONVERGED limit 3 uV
+VERDICT FLAG_UNCONVERGED
+===== S125_def.judge.txt =====
+HEALTHY_EX True healthy_raw True runtime_s 6279 unexpected_problems []
+mem_pos -0.288 mem_neg +0.075 control_n4-n6 -6.511 ppm = -201.8 uV(x2 equiv)
+CONTROL UNCONVERGED limit 3 uV
+VERDICT FLAG_UNCONVERGED
+===== S125_noA8_MF.judge.txt =====
+HEALTHY_EX True healthy_raw True runtime_s 5373 unexpected_problems []
+mem_pos +0.515 mem_neg -2.857 control_n4-n6 +1.985 ppm = +61.5 uV(x2 equiv)
+CONTROL UNCONVERGED limit 3 uV
+VERDICT FLAG_UNCONVERGED
+===== S125_tight.judge.txt =====
+HEALTHY_EX True healthy_raw False runtime_s 12186 unexpected_problems []
+mem_pos -0.057 mem_neg -0.019 control_n4-n6 -0.018 ppm = -0.6 uV(x2 equiv)
+CONTROL OK limit 3 uV
+VERDICT PASS
+===== T_ffBoost.judge.txt =====
+HEALTHY_EX True healthy_raw False runtime_s 10481 unexpected_problems []
+mem_pos +0.065 mem_neg +0.097 control_n4-n6 -0.012 ppm = -0.4 uV(x2 equiv)
+CONTROL OK limit 3 uV
+VERDICT PASS
+===== T_fsBoost.judge.txt =====
+HEALTHY_EX True healthy_raw False runtime_s 10326 unexpected_problems []
+mem_pos -0.105 mem_neg -0.959 control_n4-n6 +0.006 ppm = +0.2 uV(x2 equiv)
+CONTROL OK limit 3 uV
+VERDICT PASS
+===== T_fsBoost_noA8_MF.judge.txt =====
+HEALTHY_EX False healthy_raw False runtime_s 13 unexpected_problems ['log: doAnalyses: TRAN:  Timestep too small; time = 1.0001e-08, timestep = 1.25e-20: trouble with node "v.xota2.vwf2#branch"', 'final time 1.000105e-08 != tstop 1.403750e-04', 'run ended before the first conversion']
+mem_pos +0.000 mem_neg +0.000 control_n4-n6 +0.000 ppm = +0.0 uV(x2 equiv)
+CONTROL OK limit 3 uV
+VERDICT FAIL
+===== T_fsBoost_noA8_MF_r2.judge.txt =====
+HEALTHY_EX True healthy_raw False runtime_s 7339 unexpected_problems []
+mem_pos +1.914 mem_neg -0.133 control_n4-n6 -0.018 ppm = -0.6 uV(x2 equiv)
+CONTROL OK limit 3 uV
+VERDICT FAIL
+===== T_fsBoost_noreset_MF.judge.txt =====
+HEALTHY_EX False healthy_raw False runtime_s 12181 unexpected_problems ['conv 0: bits not +-1', 'conv 1: bits not +-1', 'conv 2: bits not +-1', 'conv 3: bits not +-1', 'conv 4: bits not +-1', 'conv 5: bits not +-1', 'conv 6: bits not +-1']
+mem_pos -1077735.360 mem_neg +249563.424 control_n4-n6 +210.091 ppm = +6512.8 uV(x2 equiv)
+CONTROL UNCONVERGED limit 3 uV
+VERDICT FLAG_UNCONVERGED
+===== U_sfm40_30.judge.txt =====
+HEALTHY_EX True healthy_raw False runtime_s 9899 unexpected_problems []
+mem_pos -0.062 mem_neg -0.014 control_n4-n6 +0.033 ppm = +1.0 uV(x2 equiv)
+CONTROL OK limit 3 uV
+VERDICT PASS
+===== U_ssm40_30.judge.txt =====
+HEALTHY_EX True healthy_raw False runtime_s 10044 unexpected_problems []
+mem_pos +0.051 mem_neg -0.133 control_n4-n6 -0.014 ppm = -0.4 uV(x2 equiv)
+CONTROL OK limit 3 uV
+VERDICT PASS
+===== U_ssm40_33.judge.txt =====
+HEALTHY_EX True healthy_raw False runtime_s 10010 unexpected_problems []
+mem_pos -0.002 mem_neg +0.039 control_n4-n6 -0.003 ppm = -0.1 uV(x2 equiv)
+CONTROL OK limit 3 uV
+VERDICT PASS
+===== U_ssm40_33_noA8_MF.judge.txt =====
+HEALTHY_EX True healthy_raw False runtime_s 10290 unexpected_problems []
+mem_pos +0.015 mem_neg +0.013 control_n4-n6 +0.040 ppm = +1.2 uV(x2 equiv)
+CONTROL OK limit 3 uV
+VERDICT PASS
+===== U_ssm40_36.judge.txt =====
+HEALTHY_EX True healthy_raw False runtime_s 10078 unexpected_problems []
+mem_pos +0.768 mem_neg +0.020 control_n4-n6 +0.244 ppm = +7.6 uV(x2 equiv)
+CONTROL UNCONVERGED limit 3 uV
+VERDICT FLAG_UNCONVERGED
+===== U_tt125_30.judge.txt =====
+HEALTHY_EX True healthy_raw False runtime_s 8557 unexpected_problems []
+mem_pos -0.783 mem_neg -0.094 control_n4-n6 -0.786 ppm = -24.4 uV(x2 equiv)
+CONTROL UNCONVERGED limit 3 uV
+VERDICT FLAG_UNCONVERGED
+===== V1_ssm40_36.judge.txt =====
+HEALTHY_EX True healthy_raw False runtime_s 7175 unexpected_problems []
+mem_pos +0.844 mem_neg +0.025 control_n4-n6 +0.260 ppm = +8.1 uV(x2 equiv)
+CONTROL UNCONVERGED limit 3 uV
+VERDICT FLAG_UNCONVERGED
+===== V1_tt125_30.judge.txt =====
+HEALTHY_EX False healthy_raw False runtime_s 54 unexpected_problems ['log: doAnalyses: TRAN:  Timestep too small; time = 4.03853e-07, timestep = 1.25e-20: trouble with node "v.xota2.vwf2#branch"', 'final time 4.038526e-07 != tstop 1.403750e-04', 'run ended before the first conversion']
+mem_pos +0.000 mem_neg +0.000 control_n4-n6 +0.000 ppm = +0.0 uV(x2 equiv)
+CONTROL OK limit 3 uV
+VERDICT FAIL
+===== V1r_tt125_30.judge.txt =====
+HEALTHY_EX False healthy_raw False runtime_s 18 unexpected_problems ['log: doAnalyses: TRAN:  Timestep too small; time = 4.03855e-07, timestep = 1.25e-20: trouble with node "v.xota2.vwf2#branch"', 'final time 4.038553e-07 != tstop 1.403750e-04', 'run ended before the first conversion']
+mem_pos +0.000 mem_neg +0.000 control_n4-n6 +0.000 ppm = +0.0 uV(x2 equiv)
+CONTROL OK limit 3 uV
+VERDICT FAIL
+===== V2_ssm40_36.judge.txt =====
+HEALTHY_EX True healthy_raw False runtime_s 9407 unexpected_problems []
+mem_pos +0.297 mem_neg -0.040 control_n4-n6 +0.112 ppm = +3.5 uV(x2 equiv)
+CONTROL UNCONVERGED limit 3 uV
+VERDICT FLAG_UNCONVERGED
+===== V2_tt125_30.judge.txt =====
+HEALTHY_EX True healthy_raw False runtime_s 5658 unexpected_problems []
+mem_pos +0.225 mem_neg -0.064 control_n4-n6 +0.001 ppm = +0.0 uV(x2 equiv)
+CONTROL OK limit 3 uV
+VERDICT PASS
+===== V3r_ssm40_36.judge.txt =====
+HEALTHY_EX True healthy_raw True runtime_s 25836 unexpected_problems []
+mem_pos -0.056 mem_neg -0.061 control_n4-n6 +0.150 ppm = +4.7 uV(x2 equiv)
+CONTROL UNCONVERGED limit 3 uV
+VERDICT FLAG_UNCONVERGED
+===== X_ff_rise_n4_def.judge.txt =====
+HEALTHY_EX True healthy_raw True runtime_s 3781 unexpected_problems []
+mem_pos -0.007 mem_neg +1.071 control_n4-n6 +0.012 ppm = +0.4 uV(x2 equiv)
+CONTROL OK limit 3 uV
+VERDICT FAIL

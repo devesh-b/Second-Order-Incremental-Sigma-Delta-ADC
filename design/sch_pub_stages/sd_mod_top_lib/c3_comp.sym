@@ -1,0 +1,43 @@
+v {xschem version=3.4.5 file_version=1.2}
+G {}
+K {type=subcircuit
+format="@name @pinlist @symname"
+template="name=x1"
+}
+V {}
+S {}
+E {}
+B 4 -100 0 100 260 {fill=false}
+P 4 4 -40 22 -40 112 40 67 -40 22 {name=icon fill=false}
+L 4 -34 82 -26 82 {name=icon}
+L 4 -26 82 -26 52 {name=icon}
+L 4 -26 52 -14 52 {name=icon}
+L 4 -14 52 -14 82 {name=icon}
+L 4 -14 82 -4 82 {name=icon}
+L 4 -54 45 -40 45 {name=icon}
+L 4 -54 89 -40 89 {name=icon}
+L 4 40 67 54 67 {name=icon}
+P 4 4 -8 90 0 80 8 90 -8 90 {name=icon fill=false}
+T {@symname} 0 120 0 0 0.3 0.3 {hcenter=true}
+T {@name} 0 154 0 0 0.25 0.25 {hcenter=true}
+B 5 -122.5 37.5 -117.5 42.5 {name=inp dir=inout}
+L 4 -120 40 -100 40 {}
+T {inp} -95 34 0 0 0.2 0.2 {}
+B 5 -122.5 227.5 -117.5 232.5 {name=inn dir=inout}
+L 4 -120 230 -100 230 {}
+T {inn} -95 224 0 0 0.2 0.2 {}
+B 5 -122.5 287.5 -117.5 292.5 {name=clk dir=inout}
+L 4 -120 290 -100 290 {}
+T {clk} -95 284 0 0 0.2 0.2 {}
+B 5 117.5 37.5 122.5 42.5 {name=q dir=inout}
+L 4 120 40 100 40 {}
+T {q} 95 34 0 1 0.2 0.2 {}
+B 5 117.5 97.5 122.5 102.5 {name=qb dir=inout}
+L 4 120 100 100 100 {}
+T {qb} 95 94 0 1 0.2 0.2 {}
+B 5 117.5 157.5 122.5 162.5 {name=vdd dir=inout}
+L 4 120 160 100 160 {}
+T {vdd} 95 154 0 1 0.2 0.2 {}
+B 5 117.5 197.5 122.5 202.5 {name=vss dir=inout}
+L 4 120 200 100 200 {}
+T {vss} 95 194 0 1 0.2 0.2 {}

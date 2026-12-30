@@ -1,0 +1,14 @@
+R_fsBoost_a1                 fs/125.0/3.0 boost True  max|x1s| 2.67e-06 max|x2s| 0.00e+00  slot0 of conv0 6.00e-07/0.00e+00  worst 2.67e-06  PASS (limit 1e-4)
+R_fsBoost_a1         fs/125.0/3.0   boost=True healthy=True x1max= 0.074 x2max= 0.479 (1e-4)  isl50= 1.25 ie10= 9.76 il10= 9.89 ns  x1=-0.02 -0.00 -0.00 -0.07 -0.00 -0.07 -0.07
+R_ttBoost_a1                 tt/125.0/3.0 boost True  max|x1s| 1.26e-08 max|x2s| 0.00e+00  slot0 of conv0 4.73e-09/0.00e+00  worst 1.26e-08  PASS (limit 1e-4)
+R_ttBoost_a1         tt/125.0/3.0   boost=True healthy=True x1max= 0.000 x2max= 0.729 (1e-4)  isl50= 1.18 ie10= 9.26 il10= 9.41 ns  x1=+0.00 +0.00 +0.00 -0.00 +0.00 -0.00 -0.00
+R_ssBoost_a1                 ss/-40.0/3.0 boost True  max|x1s| 6.55e-09 max|x2s| 0.00e+00  slot0 of conv0 4.20e-09/0.00e+00  worst 6.55e-09  PASS (limit 1e-4)
+R_ssBoost_a1         ss/-40.0/3.0   boost=True healthy=True x1max= 0.000 x2max= 0.844 (1e-4)  isl50= 1.26 ie10= 8.64 il10= 8.78 ns  x1=-0.00 -0.00 -0.00 -0.00 -0.00 -0.00 -0.00
+R_ffBoost_a1                 ff/125.0/3.6 boost True  max|x1s| 2.33e-09 max|x2s| 0.00e+00  slot0 of conv0 1.30e-09/0.00e+00  worst 2.33e-09  PASS (limit 1e-4)
+R_ffBoost_a1         ff/125.0/3.6   boost=True healthy=True x1max= 0.000 x2max= 0.644 (1e-4)  isl50= 0.84 ie10= 6.77 il10= 6.87 ns  x1=+0.00 +0.00 -0.00 +0.00 -0.00 +0.00 +0.00
+R_sfBoost_a1                 sf/-40.0/3.0 boost True  max|x1s| 4.32e-09 max|x2s| 0.00e+00  slot0 of conv0 4.32e-09/0.00e+00  worst 4.32e-09  PASS (limit 1e-4)
+R_sfBoost_a1         sf/-40.0/3.0   boost=True healthy=True x1max= 0.000 x2max= 1.048 (1e-4)  isl50= 0.99 ie10= 7.16 il10= 7.30 ns  x1=+0.00 +0.00 +0.00 +0.00 +0.00 +0.00 +0.00
+R_fsBoost_noA8_MF_a1         fs/125.0/3.0 boost True  max|x1s| 5.04e-04 max|x2s| 0.00e+00  slot0 of conv0 1.44e-04/0.00e+00  worst 5.04e-04  FAIL (limit 1e-4)
+R_fsBoost_noA8_MF_a1 fs/125.0/3.0   boost=True healthy=True x1max= 5.999 x2max= 0.508 (1e-4)  isl50= 1.22 ie10= 9.74 il10= 9.89 ns  x1=-1.70 -0.33 -0.33 -5.98 -0.33 -5.97 -6.00
+R_fsBoost_noreset_MF_a2      fs/125.0/3.0 boost True  max|x1s| 1.34e+00 max|x2s| 1.35e+00  slot0 of conv0 6.01e-07/0.00e+00  worst 1.35e+00  FAIL (limit 1e-4)
+R_fsBoost_noreset_MF_a2 fs/125.0/3.0   boost=True healthy=False x1max=13505.632 x2max=13779.368 (1e-4)  isl50=  nan ie10= 9.68 il10= 9.83 ns  x1=-2498.32 +2034.48 +4568.05 -6976.03 -13493.73 -3005.59 -13505.63

@@ -1,0 +1,129 @@
+* = row REJECT against its limit (eps 1.4e-3 base / 6e-4 boost, kick_cm 1e-2, coup1 1e-5, coup2 1.4e-4)
+
+== fs/125/3.0 base ==
+tree  what                                     coup1     coup2       eps   kick_cm  I_tot uA    OTA1    OTA2
+T0    pre-patch 29a91fa                     6.02e-06  1.36e-05    0.398*     1.16*     98.01   58.33   28.22
+T1    applied 3fa6d00 (run 1)              2.37e-05*  2.97e-05    0.893*     1.15*     99.52   59.08   28.97
+T1r   applied 3fa6d00 (run 2, identical)   2.37e-05*  2.97e-05    0.893*     1.15*     99.52   59.08   28.97
+T2    T1, OTA2 replica off                  8.02e-06  1.92e-05    0.396*     1.15*     98.76   59.08   28.22
+T3    T1, OTA1 replica off                 1.65e-05*  2.06e-05    0.893*     1.15*     98.76   58.33   28.97
+T4    T1, both replicas off                 6.02e-06  1.36e-05    0.398*     1.16*     98.01   58.33   28.22
+T0s   T0, reltol 5e-6                          6e-06  1.36e-05    0.398*     1.16*         -       -       -
+T1s   T1, reltol 5e-6                      2.36e-05*  2.96e-05    0.893*     1.15*         -       -       -
+
+== fs/125/3.0 boost ==
+tree  what                                     coup1     coup2       eps   kick_cm  I_tot uA    OTA1    OTA2
+T0    pre-patch 29a91fa                    0.000116*  0.00068*    0.141*    0.694*    188.35  117.49   56.90
+T1    applied 3fa6d00 (run 1)              8.69e-05* 0.000922*    0.397*    0.988*    191.35  118.99   58.40
+T1r   applied 3fa6d00 (run 2, identical)   8.69e-05* 0.000922*    0.397*    0.988*    191.35  118.99   58.40
+T2    T1, OTA2 replica off                 9.81e-05* 0.000781*    0.139*    0.701*    189.85  118.99   56.90
+T3    T1, OTA1 replica off                 9.79e-05* 0.000992*    0.399*    0.964*    189.85  117.49   58.40
+T4    T1, both replicas off                0.000116*  0.00068*    0.141*    0.694*    188.35  117.49   56.90
+T0s   T0, reltol 5e-6                      0.000116* 0.000681*    0.141*    0.694*         -       -       -
+T1s   T1, reltol 5e-6                       8.7e-05* 0.000921*    0.397*    0.988*         -       -       -
+
+== ff/125/3.6 base ==
+tree  what                                     coup1     coup2       eps   kick_cm  I_tot uA    OTA1    OTA2
+T0    pre-patch 29a91fa                    0.000151* 0.000465*    0.852*     1.44*     97.60   58.04   28.09
+T1    applied 3fa6d00 (run 1)               0.00019*  0.00088*    0.784*      1.4*     99.12   58.81   28.86
+T1r   applied 3fa6d00 (run 2, identical)    0.00019*  0.00088*    0.784*      1.4*     99.12   58.81   28.86
+T2    T1, OTA2 replica off                 0.000166*  0.00049*    0.852*     1.44*     98.36   58.81   28.09
+T3    T1, OTA1 replica off                 0.000173* 0.000833*    0.784*      1.4*     98.36   58.04   28.86
+T4    T1, both replicas off                0.000151* 0.000465*    0.852*     1.44*     97.60   58.04   28.09
+T0s   T0, reltol 5e-6                      0.000151* 0.000465*    0.852*     1.44*         -       -       -
+T1s   T1, reltol 5e-6                       0.00019*  0.00088*    0.784*      1.4*         -       -       -
+
+== ff/125/3.6 boost ==
+tree  what                                     coup1     coup2       eps   kick_cm  I_tot uA    OTA1    OTA2
+T0    pre-patch 29a91fa                     0.00014* 0.000491*    0.747*      1.4*    188.02  117.27   56.79
+T1    applied 3fa6d00 (run 1)              0.000162* 0.000723*    0.712*     1.38*    191.04  118.78   58.31
+T1r   applied 3fa6d00 (run 2, identical)   0.000162* 0.000723*    0.712*     1.38*    191.04  118.78   58.31
+T2    T1, OTA2 replica off                 0.000151* 0.000518*    0.747*      1.4*    189.53  118.78   56.79
+T3    T1, OTA1 replica off                  0.00013* 0.000687*    0.712*     1.38*    189.53  117.27   58.31
+T4    T1, both replicas off                 0.00014* 0.000491*    0.747*      1.4*    188.02  117.27   56.79
+T0s   T0, reltol 5e-6                       0.00014* 0.000491*    0.747*      1.4*         -       -       -
+T1s   T1, reltol 5e-6                      0.000162* 0.000722*    0.712*     1.38*         -       -       -
+
+== tt/27/3.3 boost ==
+tree  what                                     coup1     coup2       eps   kick_cm  I_tot uA    OTA1    OTA2
+T0    pre-patch 29a91fa                     2.45e-07  2.29e-06  0.000331   0.00333    187.10  116.66   56.48
+T1    applied 3fa6d00 (run 1)               2.45e-07  2.25e-06  0.000332   0.00274    190.10  118.16   57.98
+T1r   applied 3fa6d00 (run 2, identical)    2.45e-07  2.25e-06  0.000332   0.00274    190.10  118.16   57.98
+T2    T1, OTA2 replica off                  2.45e-07  2.29e-06  0.000331   0.00335    188.60  118.16   56.48
+T3    T1, OTA1 replica off                  2.65e-07  2.26e-06  0.000332   0.00272    188.60  116.66   57.98
+T4    T1, both replicas off                 2.45e-07  2.29e-06  0.000331   0.00333    187.10  116.66   56.48
+
+== must-fail copies on T1 (applied tree), same rows; ratio = broken / T1 nominal ==
+copy      row                  coup1     coup2       eps   kick_cm  valid gate
+kb        fs/125/3.0 b0    7.97e-05*  0.00133*    0.893*     1.15*   True rejects ['eps', 'kick_cm', 'coup1', 'coup2']; flips ACCEPT->REJECT vs T1 ['coup2']; ratio coup1x3.4 coup2x45 epsx1 kick_cmx1
+kb        fs/125/3.0 b1     0.00193*  0.00335*    0.397*    0.988*   True rejects ['eps', 'kick_cm', 'coup1', 'coup2']; flips ACCEPT->REJECT vs T1 []; ratio coup1x22 coup2x3.6 epsx1 kick_cmx1
+kb        ff/125/3.6 b0     0.00304*   0.0253*    0.784*      1.4*   True rejects ['eps', 'kick_cm', 'coup1', 'coup2']; flips ACCEPT->REJECT vs T1 []; ratio coup1x16 coup2x29 epsx1 kick_cmx1
+kb        ff/125/3.6 b1     0.00529*   0.0235*    0.712*     1.38*   True rejects ['eps', 'kick_cm', 'coup1', 'coup2']; flips ACCEPT->REJECT vs T1 []; ratio coup1x33 coup2x33 epsx1 kick_cmx1
+kb        tt/27/3.3 b1     3.82e-05*  0.00441*  0.000332   0.00274   True rejects ['coup1', 'coup2']; flips ACCEPT->REJECT vs T1 ['coup1', 'coup2']; ratio coup1x1.6e+02 coup2x2e+03 epsx1 kick_cmx1
+nc_short  fs/125/3.0 b0    2.59e-05*  7.07e-05    0.898*     1.12*   True rejects ['eps', 'kick_cm', 'coup1']; flips ACCEPT->REJECT vs T1 []; ratio coup1x1.1 coup2x2.4 epsx1 kick_cmx0.98
+nc_short  fs/125/3.0 b1    0.000121*  0.00119*    0.397*    0.973*   True rejects ['eps', 'kick_cm', 'coup1', 'coup2']; flips ACCEPT->REJECT vs T1 []; ratio coup1x1.4 coup2x1.3 epsx1 kick_cmx0.98
+nc_short  ff/125/3.6 b0    0.000188*  8.27e-05     0.77*     1.38*   True rejects ['eps', 'kick_cm', 'coup1']; flips ACCEPT->REJECT vs T1 []; ratio coup1x0.99 coup2x0.094 epsx0.98 kick_cmx0.99
+nc_short  ff/125/3.6 b1    0.000141* 0.000627*    0.704*     1.36*   True rejects ['eps', 'kick_cm', 'coup1', 'coup2']; flips ACCEPT->REJECT vs T1 []; ratio coup1x0.87 coup2x0.87 epsx0.99 kick_cmx0.99
+nc_short  tt/27/3.3 b1      1.84e-07  1.11e-05  2.51e-05   0.00261   True rejects []; flips ACCEPT->REJECT vs T1 []; ratio coup1x0.75 coup2x5 epsx0.075 kick_cmx0.95
+
+== must-fail copy nc_short on its own target rows (opac a0 / av, the BROKEN entry of c2_bench), same corners ==
+T0 nc_short fs/125/3.0 b0: valid True; a0 37.0 dB REJECT (nominal 82.8 ACCEPT); av 37.2 dB REJECT -> BROKEN-REJECTS (gate live)
+T0 nc_short fs/125/3.0 b1: valid True; a0 37.4 dB REJECT (nominal 80.0 ACCEPT); av 37.5 dB REJECT -> BROKEN-REJECTS (gate live)
+T0 nc_short ff/125/3.6 b0: valid True; a0 37.5 dB REJECT (nominal 82.9 ACCEPT); av 37.6 dB REJECT -> BROKEN-REJECTS (gate live)
+T0 nc_short ff/125/3.6 b1: valid True; a0 37.7 dB REJECT (nominal 81.0 ACCEPT); av 37.8 dB REJECT -> BROKEN-REJECTS (gate live)
+T1 nc_short fs/125/3.0 b0: valid True; a0 37.0 dB REJECT (nominal 82.8 ACCEPT); av 37.2 dB REJECT -> BROKEN-REJECTS (gate live)
+T1 nc_short fs/125/3.0 b1: valid True; a0 37.4 dB REJECT (nominal 80.0 ACCEPT); av 37.5 dB REJECT -> BROKEN-REJECTS (gate live)
+T1 nc_short ff/125/3.6 b0: valid True; a0 37.5 dB REJECT (nominal 82.9 ACCEPT); av 37.6 dB REJECT -> BROKEN-REJECTS (gate live)
+T1 nc_short ff/125/3.6 b1: valid True; a0 37.7 dB REJECT (nominal 81.0 ACCEPT); av 37.8 dB REJECT -> BROKEN-REJECTS (gate live)
+
+== deltas and noise (relative change of each row against T0; solver noise = |T1 - T1r| and |T0s - T0|, |T1s - T1|) ==
+row              quantity        T0        T1   T1/T0  |T1-T1r|/T1  |T0s-T0|/T0  |T1s-T1|/T1
+fs/125/3.0 b0    coup1     6.02e-06  2.37e-05    3.94     0.00e+00     3.39e-03     2.58e-03
+fs/125/3.0 b0    coup2     1.36e-05  2.97e-05    2.18     0.00e+00     3.93e-03     3.31e-03
+fs/125/3.0 b0    eps          0.398     0.893    2.25     0.00e+00     1.03e-05     1.24e-06
+fs/125/3.0 b0    kick_cm       1.16      1.15    0.99     0.00e+00     2.38e-07     3.54e-06
+fs/125/3.0 b1    coup1     0.000116  8.69e-05    0.75     0.00e+00     1.93e-03     1.64e-03
+fs/125/3.0 b1    coup2      0.00068  0.000922    1.36     0.00e+00     1.30e-03     1.33e-03
+fs/125/3.0 b1    eps          0.141     0.397    2.82     0.00e+00     1.22e-06     2.37e-05
+fs/125/3.0 b1    kick_cm      0.694     0.988    1.42     0.00e+00     3.19e-06     6.20e-06
+ff/125/3.6 b0    coup1     0.000151   0.00019    1.26     0.00e+00     9.46e-04     4.30e-04
+ff/125/3.6 b0    coup2     0.000465   0.00088    1.89     0.00e+00     9.60e-05     1.52e-04
+ff/125/3.6 b0    eps          0.852     0.784    0.92     0.00e+00     2.01e-05     3.72e-05
+ff/125/3.6 b0    kick_cm       1.44       1.4    0.98     0.00e+00     5.98e-06     4.97e-06
+ff/125/3.6 b1    coup1      0.00014  0.000162    1.16     0.00e+00     1.61e-03     3.02e-03
+ff/125/3.6 b1    coup2     0.000491  0.000723    1.47     0.00e+00     4.00e-04     3.09e-04
+ff/125/3.6 b1    eps          0.747     0.712    0.95     0.00e+00     1.58e-05     2.32e-05
+ff/125/3.6 b1    kick_cm        1.4      1.38    0.98     0.00e+00     7.43e-06     5.88e-06
+
+== bisect inside the replica (OTA2 side; T1 = applied tree) ==
+T5 = T1 with the OTA2 reset clamps mrst/mrsb tied back to ivbl0 but ALL replica devices still present; T6 = same on OTA1 and OTA2.
+cr_off / cr_weak / cr_noiso = existing broken replica copies (OTA2 only) run on T1, used here as diagnostics.
+copy       row                  coup1     coup2       eps   kick_cm  OTA2 uA
+T1         fs/125/3.0 b0    2.37e-05*  2.97e-05    0.893*     1.15*    28.97
+T1         fs/125/3.0 b1    8.69e-05* 0.000922*    0.397*    0.988*    58.40
+T1         ff/125/3.6 b0     0.00019*  0.00088*    0.784*      1.4*    28.86
+T1         ff/125/3.6 b1    0.000162* 0.000723*    0.712*     1.38*    58.31
+T5         fs/125/3.0 b0     7.96e-06  1.92e-05    0.396*     1.15*    28.97
+T5         fs/125/3.0 b1    9.84e-05* 0.000781*    0.139*    0.701*    58.40
+T5         ff/125/3.6 b0    0.000166* 0.000481*    0.852*     1.44*    28.86
+T5         ff/125/3.6 b1     0.00015* 0.000508*    0.747*      1.4*    58.31
+T6         fs/125/3.0 b0     5.98e-06  1.37e-05    0.398*     1.16*    28.97
+T6         fs/125/3.0 b1    0.000116* 0.000683*    0.141*    0.694*    58.40
+T6         ff/125/3.6 b0    0.000151* 0.000447*    0.852*     1.44*    28.86
+T6         ff/125/3.6 b1    0.000139*  0.00047*    0.747*      1.4*    58.31
+T2         fs/125/3.0 b0     8.02e-06  1.92e-05    0.396*     1.15*    28.22
+T2         fs/125/3.0 b1    9.81e-05* 0.000781*    0.139*    0.701*    56.90
+T2         ff/125/3.6 b0    0.000166*  0.00049*    0.852*     1.44*    28.09
+T2         ff/125/3.6 b1    0.000151* 0.000518*    0.747*      1.4*    56.79
+cr_off     fs/125/3.0 b0    2.37e-05*  2.98e-05    0.893*     1.15*        -
+cr_off     fs/125/3.0 b1    8.68e-05* 0.000922*    0.397*    0.988*        -
+cr_off     ff/125/3.6 b0     0.00019*  0.00088*    0.784*      1.4*        -
+cr_off     ff/125/3.6 b1    0.000162* 0.000723*    0.712*     1.38*        -
+cr_weak    fs/125/3.0 b0    2.37e-05*  2.98e-05    0.893*     1.15*        -
+cr_weak    fs/125/3.0 b1    8.68e-05* 0.000922*    0.397*    0.988*        -
+cr_weak    ff/125/3.6 b0     0.00019*  0.00088*    0.784*      1.4*        -
+cr_weak    ff/125/3.6 b1    0.000162* 0.000722*    0.712*     1.38*        -
+cr_noiso   fs/125/3.0 b0    2.39e-05*  3.12e-05    0.893*     1.15*        -
+cr_noiso   fs/125/3.0 b1    9.05e-05* 0.000931*    0.397*    0.989*        -
+cr_noiso   ff/125/3.6 b0     0.00019* 0.000859*    0.785*      1.4*        -
+cr_noiso   ff/125/3.6 b1    0.000149* 0.000711*    0.712*     1.38*        -

@@ -1,0 +1,33 @@
+v {xschem version=3.4.5 file_version=1.2}
+G {}
+K {type=primitive
+format="@name @@A @@B @@VGND @@VNB @@VPB @@VPWR @@Y sky130_fd_sc_hd__nand2_1"
+template="name=X1"
+}
+V {}
+S {}
+E {}
+B 4 -60 0 60 140 {}
+T {nand2} 0 60 0 0 0.3 0.3 {hcenter=true}
+T {@name} 0 94 0 0 0.25 0.25 {hcenter=true}
+B 5 -82.5 17.5 -77.5 22.5 {name=A dir=inout}
+L 4 -80 20 -60 20 {}
+T {A} -55 14 0 0 0.2 0.2 {}
+B 5 -82.5 77.5 -77.5 82.5 {name=B dir=inout}
+L 4 -80 80 -60 80 {}
+T {B} -55 74 0 0 0.2 0.2 {}
+B 5 -32.5 157.5 -27.5 162.5 {name=VGND dir=inout}
+L 4 -30 160 -30 140 {}
+T {VGND} -44 124 0 0 0.2 0.2 {}
+B 5 27.5 157.5 32.5 162.5 {name=VNB dir=inout}
+L 4 30 160 30 140 {}
+T {VNB} 16 124 0 0 0.2 0.2 {}
+B 5 -32.5 -22.5 -27.5 -17.5 {name=VPB dir=inout}
+L 4 -30 -20 -30 0 {}
+T {VPB} -44 4 0 0 0.2 0.2 {}
+B 5 27.5 -22.5 32.5 -17.5 {name=VPWR dir=inout}
+L 4 30 -20 30 0 {}
+T {VPWR} 16 4 0 0 0.2 0.2 {}
+B 5 77.5 47.5 82.5 52.5 {name=Y dir=inout}
+L 4 80 50 60 50 {}
+T {Y} 55 44 0 1 0.2 0.2 {}

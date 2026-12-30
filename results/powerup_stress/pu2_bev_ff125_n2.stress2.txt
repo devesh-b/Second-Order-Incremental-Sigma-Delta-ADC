@@ -1,0 +1,25 @@
+== regr-local/nextsims/out_v2/pu2/bev_ff125_n2/ga_nom_ota2-ota2_ff125_N16_O0_boost.csv  verdict ACCEPT (0 OVER)
+  OTA1 Xmin1 pfet_01v8   Vgs              peak  1.007 V at  102.383 us  longest>1.981     0.0 ns  total     0.0 ns  OK
+  OTA1 Xmin1 pfet_01v8   Vgd              peak  1.294 V at  105.387 us  longest>1.981     0.0 ns  total     0.0 ns  OK
+  OTA1 Xmin1 pfet_01v8   Vds              peak  1.531 V at  105.420 us  longest>1.981     0.0 ns  total     0.0 ns  OK
+  OTA1 Xmin2 pfet_01v8   Vgs              peak  1.034 V at  108.633 us  longest>1.981     0.0 ns  total     0.0 ns  OK
+  OTA1 Xmin2 pfet_01v8   Vgd              peak  1.321 V at  101.140 us  longest>1.981     0.0 ns  total     0.0 ns  OK
+  OTA1 Xmin2 pfet_01v8   Vds              peak  1.404 V at  105.438 us  longest>1.981     0.0 ns  total     0.0 ns  OK
+  OTA2 Xmin1 pfet_01v8   Vgs              peak  0.919 V at  108.633 us  longest>1.981     0.0 ns  total     0.0 ns  OK
+  OTA2 Xmin1 pfet_01v8   Vgd              peak  0.966 V at  104.137 us  longest>1.981     0.0 ns  total     0.0 ns  OK
+  OTA2 Xmin1 pfet_01v8   Vds              peak  1.533 V at  105.382 us  longest>1.981     0.0 ns  total     0.0 ns  OK
+  OTA2 Xmin2 pfet_01v8   Vgs              peak  0.887 V at  104.133 us  longest>1.981     0.0 ns  total     0.0 ns  OK
+  OTA2 Xmin2 pfet_01v8   Vgd              peak  0.977 V at  105.390 us  longest>1.981     0.0 ns  total     0.0 ns  OK
+  OTA2 Xmin2 pfet_01v8   Vds              peak  1.490 V at  105.382 us  longest>1.981     0.0 ns  total     0.0 ns  OK
+  OTA1 XScf1 nfet_01v8   Vgs              peak  1.408 V at   41.442 us  longest>1.981     0.0 ns  total     0.0 ns  OK
+  OTA1 XScf1 nfet_01v8   Vgd              peak  1.534 V at   41.382 us  longest>1.981     0.0 ns  total     0.0 ns  OK
+  OTA1 XScf1 nfet_01v8   Vds              peak  0.950 V at  101.135 us  longest>1.981     0.0 ns  total     0.0 ns  OK
+  OTA1 XScf2 nfet_01v8   Vgs              peak  1.403 V at   41.442 us  longest>1.981     0.0 ns  total     0.0 ns  OK
+  OTA1 XScf2 nfet_01v8   Vgd              peak  1.554 V at   41.382 us  longest>1.981     0.0 ns  total     0.0 ns  OK
+  OTA1 XScf2 nfet_01v8   Vds              peak  0.979 V at  105.385 us  longest>1.981     0.0 ns  total     0.0 ns  OK
+  OTA1 XScf3 nfet_01v8   Vgs              peak  1.798 V at   42.002 us  longest>1.981     0.0 ns  total     0.0 ns  OK
+  OTA1 XScf3 nfet_01v8   Vgd              peak  1.797 V at   42.002 us  longest>1.981     0.0 ns  total     0.0 ns  OK
+  OTA1 XScf3 nfet_01v8   Vds              peak  0.144 V at   41.382 us  longest>1.981     0.0 ns  total     0.0 ns  OK
+  OTA1 XScf4 nfet_01v8   Vgs              peak  1.798 V at   42.002 us  longest>1.981     0.0 ns  total     0.0 ns  OK
+  OTA1 XScf4 nfet_01v8   Vgd              peak  1.797 V at   42.002 us  longest>1.981     0.0 ns  total     0.0 ns  OK
+  OTA1 XScf4 nfet_01v8   Vds              peak  0.167 V at  105.384 us  longest>1.981     0.0 ns  total     0.0 ns  OK

@@ -1,0 +1,14 @@
+OK   design/c4_sw/netlist.py old-count 1
+OK   design/xschem/sd_mod_top.spice old-count 1
+OK   design/xschem/sch/c4_gen.sch old-count 1
+OK   design/xschem/sch/c4_gen.sch old-count 1
+OK   design/xschem/sch_pub/c4_gen.sch old-count 1
+OK   design/xschem/sch_pub/c4_gen.sch old-count 1
+OK   design/xschem/sch_pub/c4_gen.sch old-count 1
+OK   design/xschem/sch_pub/c4_gen.sch old-count 1
+OK   design/xschem/gen/layouts/c4_gen.py old-count 1
+OK   design/xschem/gen/layouts/c4_gen.py old-count 1
+OK   design/xschem/scripts/record/top_record_base.spice old-count 1
+OK   design/xschem/scripts/record/top_record_boost.spice old-count 1
+OK   design/c4_sw/DESIGN.md old-count 1
+PATCH CHECK PASS

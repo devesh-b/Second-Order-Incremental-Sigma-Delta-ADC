@@ -1,0 +1,4 @@
+one_ss40_asym_w5   T5=ACCEPT(p) sanity=ok info={'tdec_ns': 1.285, 'kick_mV': [1.758, 1.388, 0.401, 0.387], 'cm_peak_mV': 38.98, 'cm_rec_mV': [0.932, 1.069]}
+one_ss40_asym_w6   T5=ACCEPT(p) sanity=ok info={'tdec_ns': 1.275, 'kick_mV': [1.877, 1.661, 0.491, 0.471], 'cm_peak_mV': 46.64, 'cm_rec_mV': [1.154, 1.304]}
+one_ss40_asym_w6.5 T5=REJECT(p) sanity=ok info={'tdec_ns': 1.271, 'kick_mV': [2.015, 1.796, 0.537, 0.514], 'cm_peak_mV': 50.41, 'cm_rec_mV': [1.27, 1.424]} why={'T5': ['over:rec>0.5mV']}
+one_ss40_asym_w7   T5=REJECT(p) sanity=ok info={'tdec_ns': 1.269, 'kick_mV': [2.162, 1.93, 0.583, 0.558], 'cm_peak_mV': 54.16, 'cm_rec_mV': [1.388, 1.546]} why={'T5': ['over:rec>0.5mV']}

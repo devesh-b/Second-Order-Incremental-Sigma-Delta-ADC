@@ -1,0 +1,731 @@
+* full-chip top bench gate e copy nom tt/27.0/3.3
+.options method=gear reltol=0.001 chgtol=1e-14 vntol=1e-06 abstol=1e-12 trtol=7
+.lib $PDK_ROOT/sky130A/libs.tech/ngspice/sky130.lib.spice tt
+.include $PDK_ROOT/sky130A/libs.ref/sky130_fd_sc_hvl/spice/sky130_fd_sc_hvl.spice
+.temp 27
+.model SWL SW(Vt=0.5 Vh=0.0 Ron=200 Roff=1e12)
+* OTA1 (cmfb=sc, mut=None)
+.subckt ota1 vdd vss inp inn outp outn vicm vocm ibtp ibn ibp ivbnc ivbpc ivbl0 chp chn chlp chln isl ph1 ph1b ph2 ph2b rstb vocm_rst
+Xmtr ibtp ibtp vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=3.75 l=6 m=4 ad=1.087 as=1.087 pd=8.08 ps=8.08
+Xmnr ibn ibn vss vss sky130_fd_pr__nfet_g5v0d10v5 w=2.25 l=8 m=4 ad=0.6525 as=0.6525 pd=5.08 ps=5.08
+Xmplr ibp ibp vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=2.5 l=4 m=4 ad=0.725 as=0.725 pd=5.58 ps=5.58
+Xmbpd ivbpc ivbpc vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=1.5 l=15 m=4 ad=0.435 as=0.435 pd=3.58 ps=3.58
+Xmbpds ivbpc gbk vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=1.5 l=15 m=3 ad=0.435 as=0.435 pd=3.58 ps=3.58
+Xmbnd ivbnc ivbnc vss vss sky130_fd_pr__nfet_g5v0d10v5 w=1.25 l=16 m=1 ad=0.3625 as=0.3625 pd=3.08 ps=3.08
+XSbkn gbk vdd ivbpc vss sky130_fd_pr__nfet_g5v0d10v5 w=1 l=0.5 m=1 ad=0.29 as=0.29 pd=2.58 ps=2.58
+XSbkp gbk vss ivbpc vdd sky130_fd_pr__pfet_g5v0d10v5 w=2 l=0.5 m=1 ad=0.58 as=0.58 pd=4.58 ps=4.58
+Xmbku gbk vdd vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=2 l=0.5 m=1 ad=0.58 as=0.58 pd=4.58 ps=4.58
+Xmrcp rcb ibp vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=2.5 l=4 m=1 ad=0.725 as=0.725 pd=5.58 ps=5.58
+Xmrcb rcb rcb vss vss sky130_fd_pr__nfet_g5v0d10v5 w=0.47 l=16 m=1 ad=0.1363 as=0.1363 pd=1.52 ps=1.52
+Xmrt ivbpc ibtp vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=3.75 l=6 m=2 ad=1.087 as=1.087 pd=8.08 ps=8.08
+Xmrnc ivbpc rcb rnd vss sky130_fd_pr__nfet_g5v0d10v5 w=5 l=2 m=1 ad=1.45 as=1.45 pd=10.58 ps=10.58
+Xmrn rnd ibn vss vss sky130_fd_pr__nfet_g5v0d10v5 w=2.25 l=8 m=4 ad=0.6525 as=0.6525 pd=5.08 ps=5.08
+Xmbpx ivbnc ivbpc vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.75 l=15 m=4 ad=0.2175 as=0.2175 pd=2.08 ps=2.08
+Xmbpxs ivbnc gbk vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.75 l=15 m=3 ad=0.2175 as=0.2175 pd=2.08 ps=2.08
+Xmbl0 ivbl0 ivbl0 vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=1.875 l=2 m=1 ad=0.5437 as=0.5437 pd=4.33 ps=4.33
+XSci1 inp chp gp vss sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+XSci2 inn chp gm vss sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+XSci3 inp chn gm vss sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+XSci4 inn chn gp vss sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+XSisl1 inp isl vicm vss sky130_fd_pr__nfet_g5v0d10v5 w=2 l=0.5 m=1 ad=0.58 as=0.58 pd=4.58 ps=4.58
+XSisl2 inn isl vicm vss sky130_fd_pr__nfet_g5v0d10v5 w=2 l=0.5 m=1 ad=0.58 as=0.58 pd=4.58 ps=4.58
+Xmt tail ibtp vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=3.75 l=6 m=32 ad=1.087 as=1.087 pd=8.08 ps=8.08
+Xmin1 da gp tail tail sky130_fd_pr__pfet_01v8 w=10 l=0.5 m=12 ad=2.9 as=2.9 pd=20.58 ps=20.58
+Xmin2 db gm tail tail sky130_fd_pr__pfet_01v8 w=10 l=0.5 m=12 ad=2.9 as=2.9 pd=20.58 ps=20.58
+Xmpp1 fa vss da da sky130_fd_pr__pfet_g5v0d10v5 w=5 l=0.5 m=2 ad=1.45 as=1.45 pd=10.58 ps=10.58
+Xmpp2 fb vss db db sky130_fd_pr__pfet_g5v0d10v5 w=5 l=0.5 m=2 ad=1.45 as=1.45 pd=10.58 ps=10.58
+Xmn1 fa ibn vss vss sky130_fd_pr__nfet_g5v0d10v5 w=2.25 l=8 m=32 ad=0.6525 as=0.6525 pd=5.08 ps=5.08
+Xmn2 fb ibn vss vss sky130_fd_pr__nfet_g5v0d10v5 w=2.25 l=8 m=32 ad=0.6525 as=0.6525 pd=5.08 ps=5.08
+XScf1 fa chlp xa vss sky130_fd_pr__nfet_01v8 w=4 l=0.15 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+XScf2 fb chlp xb vss sky130_fd_pr__nfet_01v8 w=4 l=0.15 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+XScf3 fa chln xb vss sky130_fd_pr__nfet_01v8 w=4 l=0.15 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+XScf4 fb chln xa vss sky130_fd_pr__nfet_01v8 w=4 l=0.15 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+Xmnc1 outn ivbnc xa vss sky130_fd_pr__nfet_g5v0d10v5 w=5 l=2 m=4 ad=1.45 as=1.45 pd=10.58 ps=10.58
+Xmnc2 outp ivbnc xb vss sky130_fd_pr__nfet_g5v0d10v5 w=5 l=2 m=4 ad=1.45 as=1.45 pd=10.58 ps=10.58
+Xmpc1 outn ivbpc sa sa sky130_fd_pr__pfet_g5v0d10v5 w=5 l=2 m=16 ad=1.45 as=1.45 pd=10.58 ps=10.58
+Xmpc2 outp ivbpc sb sb sky130_fd_pr__pfet_g5v0d10v5 w=5 l=2 m=16 ad=1.45 as=1.45 pd=10.58 ps=10.58
+Xmpl1 sa ibp vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=2.5 l=4 m=32 ad=0.725 as=0.725 pd=5.58 ps=5.58
+Xmpl2 sb ibp vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=2.5 l=4 m=32 ad=0.725 as=0.725 pd=5.58 ps=5.58
+Xmplc1 sa ctl vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=1.875 l=2 m=8 ad=0.5437 as=0.5437 pd=4.33 ps=4.33
+Xmplc2 sb ctl vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=1.875 l=2 m=8 ad=0.5437 as=0.5437 pd=4.33 ps=4.33
+Ccp outp ctl 1e-13
+Ccn outn ctl 1e-13
+Xmrst ctl rstb vclr vdd sky130_fd_pr__pfet_g5v0d10v5 w=1 l=0.5 m=1 ad=0.29 as=0.29 pd=2.58 ps=2.58
+Xmrsb bli rstb vclr vdd sky130_fd_pr__pfet_g5v0d10v5 w=1 l=0.5 m=1 ad=0.29 as=0.29 pd=2.58 ps=2.58
+Xmcd vclr vclr vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=1.875 l=2 m=13 ad=0.5437 as=0.5437 pd=4.33 ps=4.33
+Xmcs csd ibc vss vss sky130_fd_pr__nfet_g5v0d10v5 w=2.25 l=8 m=8 ad=0.6525 as=0.6525 pd=5.08 ps=5.08
+Xmce csd rstb vclr vdd sky130_fd_pr__pfet_g5v0d10v5 w=8 l=0.5 m=1 ad=2.32 as=2.32 pd=16.58 ps=16.58
+Xmlp ibc ibp vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=2.5 l=4 m=2 ad=0.725 as=0.725 pd=5.58 ps=5.58
+Xmld ibc ibc vss vss sky130_fd_pr__nfet_g5v0d10v5 w=2.25 l=8 m=1 ad=0.6525 as=0.6525 pd=5.08 ps=5.08
+Xmrin rst rstb vss vss sky130_fd_pr__nfet_g5v0d10v5 w=0.42 l=0.5 m=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42
+Xmrip rst rstb vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.84 l=0.5 m=1 ad=0.2436 as=0.2436 pd=2.26 ps=2.26
+Xmrsopn outp rst vocm_rst vss sky130_fd_pr__nfet_g5v0d10v5 w=2 l=0.5 m=1 ad=0.58 as=0.58 pd=4.58 ps=4.58
+Xmrsonn outn rst vocm_rst vss sky130_fd_pr__nfet_g5v0d10v5 w=2 l=0.5 m=1 ad=0.58 as=0.58 pd=4.58 ps=4.58
+Xmrsopp outp rstb vocm_rst vdd sky130_fd_pr__pfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+Xmrsonp outn rstb vocm_rst vdd sky130_fd_pr__pfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+Xmit cit ibn vss vss sky130_fd_pr__nfet_g5v0d10v5 w=2.25 l=8 m=1 ad=0.6525 as=0.6525 pd=5.08 ps=5.08
+Xmia1 cid ctl cit vss sky130_fd_pr__nfet_g5v0d10v5 w=2.5 l=14 m=2 ad=0.725 as=0.725 pd=5.58 ps=5.58
+Xmia2 bli bli cit vss sky130_fd_pr__nfet_g5v0d10v5 w=2.5 l=14 m=2 ad=0.725 as=0.725 pd=5.58 ps=5.58
+Xmil1 cid cid vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=3 l=16 m=2 ad=0.87 as=0.87 pd=6.58 ps=6.58
+Xmil2 bli cid vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=3 l=16 m=2 ad=0.87 as=0.87 pd=6.58 ps=6.58
+Cint bli vdd 2e-12
+Crp rap rbp 5e-14
+XSr1apn rap ph1 vocm vss sky130_fd_pr__nfet_g5v0d10v5 w=1 l=0.5 m=1 ad=0.29 as=0.29 pd=2.58 ps=2.58
+XSr1app rap ph1b vocm vdd sky130_fd_pr__pfet_g5v0d10v5 w=2 l=0.5 m=1 ad=0.58 as=0.58 pd=4.58 ps=4.58
+XSr1bpn rbp ph1 bli vss sky130_fd_pr__nfet_g5v0d10v5 w=1 l=0.5 m=1 ad=0.29 as=0.29 pd=2.58 ps=2.58
+XSr1bpp rbp ph1b bli vdd sky130_fd_pr__pfet_g5v0d10v5 w=2 l=0.5 m=1 ad=0.58 as=0.58 pd=4.58 ps=4.58
+XSr2apn rap ph2 outp vss sky130_fd_pr__nfet_g5v0d10v5 w=1 l=0.5 m=1 ad=0.29 as=0.29 pd=2.58 ps=2.58
+XSr2app rap ph2b outp vdd sky130_fd_pr__pfet_g5v0d10v5 w=2 l=0.5 m=1 ad=0.58 as=0.58 pd=4.58 ps=4.58
+XSr2bpn rbp ph2 ctl vss sky130_fd_pr__nfet_g5v0d10v5 w=1 l=0.5 m=1 ad=0.29 as=0.29 pd=2.58 ps=2.58
+XSr2bpp rbp ph2b ctl vdd sky130_fd_pr__pfet_g5v0d10v5 w=2 l=0.5 m=1 ad=0.58 as=0.58 pd=4.58 ps=4.58
+Crn ran rbn 5e-14
+XSr1ann ran ph1 vocm vss sky130_fd_pr__nfet_g5v0d10v5 w=1 l=0.5 m=1 ad=0.29 as=0.29 pd=2.58 ps=2.58
+XSr1anp ran ph1b vocm vdd sky130_fd_pr__pfet_g5v0d10v5 w=2 l=0.5 m=1 ad=0.58 as=0.58 pd=4.58 ps=4.58
+XSr1bnn rbn ph1 bli vss sky130_fd_pr__nfet_g5v0d10v5 w=1 l=0.5 m=1 ad=0.29 as=0.29 pd=2.58 ps=2.58
+XSr1bnp rbn ph1b bli vdd sky130_fd_pr__pfet_g5v0d10v5 w=2 l=0.5 m=1 ad=0.58 as=0.58 pd=4.58 ps=4.58
+XSr2ann ran ph2 outn vss sky130_fd_pr__nfet_g5v0d10v5 w=1 l=0.5 m=1 ad=0.29 as=0.29 pd=2.58 ps=2.58
+XSr2anp ran ph2b outn vdd sky130_fd_pr__pfet_g5v0d10v5 w=2 l=0.5 m=1 ad=0.58 as=0.58 pd=4.58 ps=4.58
+XSr2bnn rbn ph2 ctl vss sky130_fd_pr__nfet_g5v0d10v5 w=1 l=0.5 m=1 ad=0.29 as=0.29 pd=2.58 ps=2.58
+XSr2bnp rbn ph2b ctl vdd sky130_fd_pr__pfet_g5v0d10v5 w=2 l=0.5 m=1 ad=0.58 as=0.58 pd=4.58 ps=4.58
+.ends ota1
+
+* OTA2 (cmfb=sc, mut=None, chop=False, vt=no)
+.subckt ota2 vdd vss inp inn outp outn vicm vocm ibtp ibn ibp ivbnc ivbpc ivbl0 chp chn chlp chln isl ph1 ph1b ph2 ph2b rstb vocm_rst
+XSisl1 inp isl vicm vss sky130_fd_pr__nfet_g5v0d10v5 w=2 l=0.5 m=1 ad=0.58 as=0.58 pd=4.58 ps=4.58
+XSisl2 inn isl vicm vss sky130_fd_pr__nfet_g5v0d10v5 w=2 l=0.5 m=1 ad=0.58 as=0.58 pd=4.58 ps=4.58
+Xmt tail ibtp vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=3.75 l=6 m=18 ad=1.087 as=1.087 pd=8.08 ps=8.08
+Xmin1 da gp tail tail sky130_fd_pr__pfet_01v8 w=10 l=0.5 m=7 ad=2.9 as=2.9 pd=20.58 ps=20.58
+Xmin2 db gm tail tail sky130_fd_pr__pfet_01v8 w=10 l=0.5 m=7 ad=2.9 as=2.9 pd=20.58 ps=20.58
+Xmpp1 fa vss da da sky130_fd_pr__pfet_g5v0d10v5 w=5.625 l=0.5 m=1 ad=1.631 as=1.631 pd=11.83 ps=11.83
+Xmpp2 fb vss db db sky130_fd_pr__pfet_g5v0d10v5 w=5.625 l=0.5 m=1 ad=1.631 as=1.631 pd=11.83 ps=11.83
+Xmn1 fa ibn vss vss sky130_fd_pr__nfet_g5v0d10v5 w=2.25 l=8 m=18 ad=0.6525 as=0.6525 pd=5.08 ps=5.08
+Xmn2 fb ibn vss vss sky130_fd_pr__nfet_g5v0d10v5 w=2.25 l=8 m=18 ad=0.6525 as=0.6525 pd=5.08 ps=5.08
+Xmnc1 outn ivbnc xa vss sky130_fd_pr__nfet_g5v0d10v5 w=5.625 l=2 m=2 ad=1.631 as=1.631 pd=11.83 ps=11.83
+Xmnc2 outp ivbnc xb vss sky130_fd_pr__nfet_g5v0d10v5 w=5.625 l=2 m=2 ad=1.631 as=1.631 pd=11.83 ps=11.83
+Xmpc1 outn ivbpc sa sa sky130_fd_pr__pfet_g5v0d10v5 w=5 l=2 m=9 ad=1.45 as=1.45 pd=10.58 ps=10.58
+Xmpc2 outp ivbpc sb sb sky130_fd_pr__pfet_g5v0d10v5 w=5 l=2 m=9 ad=1.45 as=1.45 pd=10.58 ps=10.58
+Xmpl1 sa ibp vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=2.5 l=4 m=18 ad=0.725 as=0.725 pd=5.58 ps=5.58
+Xmpl2 sb ibp vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=2.5 l=4 m=18 ad=0.725 as=0.725 pd=5.58 ps=5.58
+Xmplc1 sa ctl vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=2.1 l=2 m=4 ad=0.609 as=0.609 pd=4.78 ps=4.78
+Xmplc2 sb ctl vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=2.1 l=2 m=4 ad=0.609 as=0.609 pd=4.78 ps=4.78
+Ccp outp ctl 1e-13
+Ccn outn ctl 1e-13
+Xmrst ctl rstb vclr vdd sky130_fd_pr__pfet_g5v0d10v5 w=1 l=0.5 m=1 ad=0.29 as=0.29 pd=2.58 ps=2.58
+Xmrsb bli rstb vclr vdd sky130_fd_pr__pfet_g5v0d10v5 w=1 l=0.5 m=1 ad=0.29 as=0.29 pd=2.58 ps=2.58
+Xmcd vclr vclr vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=1.875 l=2 m=19 ad=0.5437 as=0.5437 pd=4.33 ps=4.33
+Xmcs csd ibc vss vss sky130_fd_pr__nfet_g5v0d10v5 w=2.25 l=8 m=12 ad=0.6525 as=0.6525 pd=5.08 ps=5.08
+Xmce csd rstb vclr vdd sky130_fd_pr__pfet_g5v0d10v5 w=8 l=0.5 m=1 ad=2.32 as=2.32 pd=16.58 ps=16.58
+Xmlp ibc ibp vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=2.5 l=4 m=2 ad=0.725 as=0.725 pd=5.58 ps=5.58
+Xmld ibc ibc vss vss sky130_fd_pr__nfet_g5v0d10v5 w=2.25 l=8 m=1 ad=0.6525 as=0.6525 pd=5.08 ps=5.08
+Xmrin rst rstb vss vss sky130_fd_pr__nfet_g5v0d10v5 w=0.42 l=0.5 m=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42
+Xmrip rst rstb vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.84 l=0.5 m=1 ad=0.2436 as=0.2436 pd=2.26 ps=2.26
+Xmrsopn outp rst vocm_rst vss sky130_fd_pr__nfet_g5v0d10v5 w=2 l=0.5 m=1 ad=0.58 as=0.58 pd=4.58 ps=4.58
+Xmrsonn outn rst vocm_rst vss sky130_fd_pr__nfet_g5v0d10v5 w=2 l=0.5 m=1 ad=0.58 as=0.58 pd=4.58 ps=4.58
+Xmrsopp outp rstb vocm_rst vdd sky130_fd_pr__pfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+Xmrsonp outn rstb vocm_rst vdd sky130_fd_pr__pfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+Xmit cit ibn vss vss sky130_fd_pr__nfet_g5v0d10v5 w=2.25 l=8 m=1 ad=0.6525 as=0.6525 pd=5.08 ps=5.08
+Xmia1 cid ctl cit vss sky130_fd_pr__nfet_g5v0d10v5 w=2.5 l=14 m=2 ad=0.725 as=0.725 pd=5.58 ps=5.58
+Xmia2 bli bli cit vss sky130_fd_pr__nfet_g5v0d10v5 w=2.5 l=14 m=2 ad=0.725 as=0.725 pd=5.58 ps=5.58
+Xmil1 cid cid vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=3 l=16 m=2 ad=0.87 as=0.87 pd=6.58 ps=6.58
+Xmil2 bli cid vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=3 l=16 m=2 ad=0.87 as=0.87 pd=6.58 ps=6.58
+Cint bli vdd 2e-12
+Crp rap rbp 5e-14
+XSr1apn rap ph1 vocm vss sky130_fd_pr__nfet_g5v0d10v5 w=1 l=0.5 m=1 ad=0.29 as=0.29 pd=2.58 ps=2.58
+XSr1app rap ph1b vocm vdd sky130_fd_pr__pfet_g5v0d10v5 w=2 l=0.5 m=1 ad=0.58 as=0.58 pd=4.58 ps=4.58
+XSr1bpn rbp ph1 bli vss sky130_fd_pr__nfet_g5v0d10v5 w=1 l=0.5 m=1 ad=0.29 as=0.29 pd=2.58 ps=2.58
+XSr1bpp rbp ph1b bli vdd sky130_fd_pr__pfet_g5v0d10v5 w=2 l=0.5 m=1 ad=0.58 as=0.58 pd=4.58 ps=4.58
+XSr2apn rap ph2 outp vss sky130_fd_pr__nfet_g5v0d10v5 w=1 l=0.5 m=1 ad=0.29 as=0.29 pd=2.58 ps=2.58
+XSr2app rap ph2b outp vdd sky130_fd_pr__pfet_g5v0d10v5 w=2 l=0.5 m=1 ad=0.58 as=0.58 pd=4.58 ps=4.58
+XSr2bpn rbp ph2 ctl vss sky130_fd_pr__nfet_g5v0d10v5 w=1 l=0.5 m=1 ad=0.29 as=0.29 pd=2.58 ps=2.58
+XSr2bpp rbp ph2b ctl vdd sky130_fd_pr__pfet_g5v0d10v5 w=2 l=0.5 m=1 ad=0.58 as=0.58 pd=4.58 ps=4.58
+Crn ran rbn 5e-14
+XSr1ann ran ph1 vocm vss sky130_fd_pr__nfet_g5v0d10v5 w=1 l=0.5 m=1 ad=0.29 as=0.29 pd=2.58 ps=2.58
+XSr1anp ran ph1b vocm vdd sky130_fd_pr__pfet_g5v0d10v5 w=2 l=0.5 m=1 ad=0.58 as=0.58 pd=4.58 ps=4.58
+XSr1bnn rbn ph1 bli vss sky130_fd_pr__nfet_g5v0d10v5 w=1 l=0.5 m=1 ad=0.29 as=0.29 pd=2.58 ps=2.58
+XSr1bnp rbn ph1b bli vdd sky130_fd_pr__pfet_g5v0d10v5 w=2 l=0.5 m=1 ad=0.58 as=0.58 pd=4.58 ps=4.58
+XSr2ann ran ph2 outn vss sky130_fd_pr__nfet_g5v0d10v5 w=1 l=0.5 m=1 ad=0.29 as=0.29 pd=2.58 ps=2.58
+XSr2anp ran ph2b outn vdd sky130_fd_pr__pfet_g5v0d10v5 w=2 l=0.5 m=1 ad=0.58 as=0.58 pd=4.58 ps=4.58
+XSr2bnn rbn ph2 ctl vss sky130_fd_pr__nfet_g5v0d10v5 w=1 l=0.5 m=1 ad=0.29 as=0.29 pd=2.58 ps=2.58
+XSr2bnp rbn ph2b ctl vdd sky130_fd_pr__pfet_g5v0d10v5 w=2 l=0.5 m=1 ad=0.58 as=0.58 pd=4.58 ps=4.58
+Vwi1 inp gp 0
+Vwi2 inn gm 0
+Vwf1 fa xa 0
+Vwf2 fb xb 0
+.ends ota2
+
+.subckt c3_comp inp inn clk q qb vdd vss
+XT tl clk vss vss sky130_fd_pr__nfet_g5v0d10v5 W=5.0 L=0.5 nf=1 m=4
+XM1 ap inp tl vss sky130_fd_pr__nfet_g5v0d10v5 W=5.5 L=0.5 nf=1 m=4
+XM2 an inn tl vss sky130_fd_pr__nfet_g5v0d10v5 W=5.5 L=0.5 nf=1 m=4
+XK1 dp vdd ap vss sky130_fd_pr__nfet_g5v0d10v5 W=5.0 L=0.5 nf=1 m=4
+XK2 dn vdd an vss sky130_fd_pr__nfet_g5v0d10v5 W=5.0 L=0.5 nf=1 m=4
+XP1 ap clk vdd vdd sky130_fd_pr__pfet_g5v0d10v5 W=2.0 L=0.5 nf=1 m=1
+XP2 an clk vdd vdd sky130_fd_pr__pfet_g5v0d10v5 W=2.0 L=0.5 nf=1 m=1
+XM3 op on dp vss sky130_fd_pr__nfet_01v8 W=4.0 L=0.5 nf=1 m=1
+XM4 on op dn vss sky130_fd_pr__nfet_01v8 W=4.0 L=0.5 nf=1 m=1
+XM5 op on vdd vdd sky130_fd_pr__pfet_01v8 W=4.0 L=0.5 nf=1 m=1
+XM6 on op vdd vdd sky130_fd_pr__pfet_01v8 W=4.0 L=0.5 nf=1 m=1
+XR0 op clk vdd vdd sky130_fd_pr__pfet_01v8 W=1.0 L=0.3 nf=1 m=1
+XR1 on clk vdd vdd sky130_fd_pr__pfet_01v8 W=1.0 L=0.3 nf=1 m=1
+XR2 dp clk vdd vdd sky130_fd_pr__pfet_01v8 W=1.0 L=0.15 nf=1 m=1
+XR3 dn clk vdd vdd sky130_fd_pr__pfet_01v8 W=1.0 L=0.15 nf=1 m=1
+XBo1n ob1 op vss vss sky130_fd_pr__nfet_01v8 W=0.5 L=0.15 nf=1 m=1
+XBo1p ob1 op vdd vdd sky130_fd_pr__pfet_01v8 W=1.0 L=0.15 nf=1 m=1
+XBo2n ob2 ob1 vss vss sky130_fd_pr__nfet_01v8 W=0.5 L=0.15 nf=1 m=1
+XBo2p ob2 ob1 vdd vdd sky130_fd_pr__pfet_01v8 W=1.0 L=0.15 nf=1 m=1
+XKPo op ob1 vdd vdd sky130_fd_pr__pfet_01v8 W=1.68 L=0.3 nf=1 m=1
+XBn1n nb1 on vss vss sky130_fd_pr__nfet_01v8 W=0.5 L=0.15 nf=1 m=1
+XBn1p nb1 on vdd vdd sky130_fd_pr__pfet_01v8 W=1.0 L=0.15 nf=1 m=1
+XBn2n nb2 nb1 vss vss sky130_fd_pr__nfet_01v8 W=0.5 L=0.15 nf=1 m=1
+XBn2p nb2 nb1 vdd vdd sky130_fd_pr__pfet_01v8 W=1.0 L=0.15 nf=1 m=1
+XKPn on nb1 vdd vdd sky130_fd_pr__pfet_01v8 W=1.68 L=0.3 nf=1 m=1
+XSq1 ql ob2 vdd vdd sky130_fd_pr__pfet_01v8 W=1.0 L=0.15 nf=1 m=1
+XSq2 ql qlb vdd vdd sky130_fd_pr__pfet_01v8 W=1.0 L=0.15 nf=1 m=1
+XSq3 ql ob2 sq vss sky130_fd_pr__nfet_01v8 W=1.0 L=0.15 nf=1 m=1
+XSq4 sq qlb vss vss sky130_fd_pr__nfet_01v8 W=1.0 L=0.15 nf=1 m=1
+XSq5 sq ob1 vss vss sky130_fd_pr__nfet_01v8 W=0.42 L=0.15 nf=1 m=1
+XSb1 qlb nb2 vdd vdd sky130_fd_pr__pfet_01v8 W=1.0 L=0.15 nf=1 m=1
+XSb2 qlb ql vdd vdd sky130_fd_pr__pfet_01v8 W=1.0 L=0.15 nf=1 m=1
+XSb3 qlb nb2 sb vss sky130_fd_pr__nfet_01v8 W=1.0 L=0.15 nf=1 m=1
+XSb4 sb ql vss vss sky130_fd_pr__nfet_01v8 W=1.0 L=0.15 nf=1 m=1
+XSb5 sb nb1 vss vss sky130_fd_pr__nfet_01v8 W=0.42 L=0.15 nf=1 m=1
+XOq1n qo1 ql vss vss sky130_fd_pr__nfet_01v8 W=0.5 L=0.15 nf=1 m=1
+XOq1p qo1 ql vdd vdd sky130_fd_pr__pfet_01v8 W=1.0 L=0.15 nf=1 m=1
+XOq2n q qo1 vss vss sky130_fd_pr__nfet_01v8 W=2.0 L=0.15 nf=1 m=1
+XOq2p q qo1 vdd vdd sky130_fd_pr__pfet_01v8 W=4.0 L=0.15 nf=1 m=1
+XOb1n qbo1 qlb vss vss sky130_fd_pr__nfet_01v8 W=0.5 L=0.15 nf=1 m=1
+XOb1p qbo1 qlb vdd vdd sky130_fd_pr__pfet_01v8 W=1.0 L=0.15 nf=1 m=1
+XOb2n qb qbo1 vss vss sky130_fd_pr__nfet_01v8 W=2.0 L=0.15 nf=1 m=1
+XOb2p qb qbo1 vdd vdd sky130_fd_pr__pfet_01v8 W=4.0 L=0.15 nf=1 m=1
+.ends c3_comp
+
+
+* C4 phase generator (mut=None)
+.subckt c4_gen vdd vdl vss fs y swap short chop rst order dec ie_t ie_c il_t il_c se_t se_c sl_t sl_c pas_t pas_c swp_t swp_c sho_t sho_c dh_t dh_c dl_t dl_c kh_t kh_c kl_t kl_c k0_t k0_c r2_t r2_c isl rstb chp chn chlp chln phc pwrok fsh
+Xmdp dn vss vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42
+Xmdn dn vdl vss vss sky130_fd_pr__nfet_g5v0d10v5 w=2 l=0.5 m=1 ad=0.58 as=0.58 pd=4.58 ps=4.58
+Xdt1 dn vss vss vdd vdd dt1 sky130_fd_sc_hvl__inv_1
+Xdt2 dt1 vss vss vdd vdd pwrokb sky130_fd_sc_hvl__inv_1
+Xdt3 pwrokb vss vss vdd vdd pwrok sky130_fd_sc_hvl__inv_2
+Xls_fs fs vdl vss vss vdd vdd fsh sky130_fd_sc_hvl__lsbuflv2hv_1
+Xls_y y vdl vss vss vdd vdd yh sky130_fd_sc_hvl__lsbuflv2hv_1
+Xls_swap swap vdl vss vss vdd vdd swaph sky130_fd_sc_hvl__lsbuflv2hv_1
+Xls_short short vdl vss vss vdd vdd shorth sky130_fd_sc_hvl__lsbuflv2hv_1
+Xls_chop chop vdl vss vss vdd vdd choph sky130_fd_sc_hvl__lsbuflv2hv_1
+Xls_rst rst vdl vss vss vdd vdd rsth sky130_fd_sc_hvl__lsbuflv2hv_1
+Xls_order order vdl vss vss vdd vdd orderh sky130_fd_sc_hvl__lsbuflv2hv_1
+Xls_dec dec vdl vss vss vdd vdd dech sky130_fd_sc_hvl__lsbuflv2hv_1
+Xfsb fsh vss vss vdd vdd fshb sky130_fd_sc_hvl__inv_1
+Xfsg fshb pwrokb vss vss vdd vdd fsg sky130_fd_sc_hvl__nor2_1
+Xfsbg fsh pwrokb vss vss vdd vdd fsbg sky130_fd_sc_hvl__nor2_1
+Xsli sl vss vss vdd vdd slb sky130_fd_sc_hvl__inv_1
+Xcsi0 slb vss vss vdd vdd cs0 sky130_fd_sc_hvl__inv_1
+XCcs0n vss cs0 vss vss sky130_fd_pr__nfet_g5v0d10v5 w=5.36 l=2 m=1 ad=1.554 as=1.554 pd=11.3 ps=11.3
+XCcs0p vdd cs0 vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=5.36 l=2 m=1 ad=1.554 as=1.554 pd=11.3 ps=11.3
+Xcsi1 cs0 vss vss vdd vdd cs1 sky130_fd_sc_hvl__inv_1
+XCcs1n vss cs1 vss vss sky130_fd_pr__nfet_g5v0d10v5 w=5.36 l=2 m=1 ad=1.554 as=1.554 pd=11.3 ps=11.3
+XCcs1p vdd cs1 vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=5.36 l=2 m=1 ad=1.554 as=1.554 pd=11.3 ps=11.3
+Xcsi2 cs1 vss vss vdd vdd cs2 sky130_fd_sc_hvl__inv_1
+XCcs2n vss cs2 vss vss sky130_fd_pr__nfet_g5v0d10v5 w=5.36 l=2 m=1 ad=1.554 as=1.554 pd=11.3 ps=11.3
+XCcs2p vdd cs2 vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=5.36 l=2 m=1 ad=1.554 as=1.554 pd=11.3 ps=11.3
+Xcsi3 cs2 vss vss vdd vdd sfb sky130_fd_sc_hvl__inv_1
+XCcs3n vss sfb vss vss sky130_fd_pr__nfet_g5v0d10v5 w=5.36 l=2 m=1 ad=1.554 as=1.554 pd=11.3 ps=11.3
+XCcs3p vdd sfb vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=5.36 l=2 m=1 ad=1.554 as=1.554 pd=11.3 ps=11.3
+Xili il vss vss vdd vdd ilb sky130_fd_sc_hvl__inv_1
+Xcii0 ilb vss vss vdd vdd ci0 sky130_fd_sc_hvl__inv_1
+XCci0n vss ci0 vss vss sky130_fd_pr__nfet_g5v0d10v5 w=5.36 l=2 m=1 ad=1.554 as=1.554 pd=11.3 ps=11.3
+XCci0p vdd ci0 vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=5.36 l=2 m=1 ad=1.554 as=1.554 pd=11.3 ps=11.3
+Xcii1 ci0 vss vss vdd vdd ci1 sky130_fd_sc_hvl__inv_1
+XCci1n vss ci1 vss vss sky130_fd_pr__nfet_g5v0d10v5 w=5.36 l=2 m=1 ad=1.554 as=1.554 pd=11.3 ps=11.3
+XCci1p vdd ci1 vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=5.36 l=2 m=1 ad=1.554 as=1.554 pd=11.3 ps=11.3
+Xcii2 ci1 vss vss vdd vdd ci2 sky130_fd_sc_hvl__inv_1
+XCci2n vss ci2 vss vss sky130_fd_pr__nfet_g5v0d10v5 w=5.36 l=2 m=1 ad=1.554 as=1.554 pd=11.3 ps=11.3
+XCci2p vdd ci2 vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=5.36 l=2 m=1 ad=1.554 as=1.554 pd=11.3 ps=11.3
+Xcii3 ci2 vss vss vdd vdd ifb sky130_fd_sc_hvl__inv_1
+XCci3n vss ifb vss vss sky130_fd_pr__nfet_g5v0d10v5 w=5.36 l=2 m=1 ad=1.554 as=1.554 pd=11.3 ps=11.3
+XCci3p vdd ifb vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=5.36 l=2 m=1 ad=1.554 as=1.554 pd=11.3 ps=11.3
+Xa1 fsg sfb vss vss vdd vdd a1 sky130_fd_sc_hvl__nand2_1
+Xie a1 vss vss vdd vdd ie sky130_fd_sc_hvl__inv_1
+Xa2 fsbg ifb vss vss vdd vdd a2 sky130_fd_sc_hvl__nand2_1
+Xse a2 vss vss vdd vdd se sky130_fd_sc_hvl__inv_1
+Xe1i0 a1 vss vss vdd vdd e10 sky130_fd_sc_hvl__inv_1
+XCe10n vss e10 vss vss sky130_fd_pr__nfet_g5v0d10v5 w=9.76 l=2 m=1 ad=2.83 as=2.83 pd=20.1 ps=20.1
+XCe10p vdd e10 vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=9.76 l=2 m=1 ad=2.83 as=2.83 pd=20.1 ps=20.1
+Xe1i1 e10 vss vss vdd vdd a1e sky130_fd_sc_hvl__inv_1
+XCe11n vss a1e vss vss sky130_fd_pr__nfet_g5v0d10v5 w=9.76 l=2 m=1 ad=2.83 as=2.83 pd=20.1 ps=20.1
+XCe11p vdd a1e vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=9.76 l=2 m=1 ad=2.83 as=2.83 pd=20.1 ps=20.1
+Xil a1 a1e vss vss vdd vdd il sky130_fd_sc_hvl__nand2_1
+Xe2i0 a2 vss vss vdd vdd e20 sky130_fd_sc_hvl__inv_1
+XCe20n vss e20 vss vss sky130_fd_pr__nfet_g5v0d10v5 w=9.76 l=2 m=1 ad=2.83 as=2.83 pd=20.1 ps=20.1
+XCe20p vdd e20 vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=9.76 l=2 m=1 ad=2.83 as=2.83 pd=20.1 ps=20.1
+Xe2i1 e20 vss vss vdd vdd a2e sky130_fd_sc_hvl__inv_1
+XCe21n vss a2e vss vss sky130_fd_pr__nfet_g5v0d10v5 w=9.76 l=2 m=1 ad=2.83 as=2.83 pd=20.1 ps=20.1
+XCe21p vdd a2e vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=9.76 l=2 m=1 ad=2.83 as=2.83 pd=20.1 ps=20.1
+Xsl a2 a2e vss vss vdd vdd sl sky130_fd_sc_hvl__nand2_1
+Xswb swaph vss vss vdd vdd swapb sky130_fd_sc_hvl__inv_1
+Xyb yh vss vss vdd vdd yb sky130_fd_sc_hvl__inv_1
+Xselp swaph shorth vss vss vdd vdd selp sky130_fd_sc_hvl__nor2_1
+Xsels swapb shorth vss vss vdd vdd sels sky130_fd_sc_hvl__nor2_1
+Xgilo il orderh vss vss vdd vdd nilo sky130_fd_sc_hvl__nand2_1
+Xilo nilo vss vss vdd vdd ilo sky130_fd_sc_hvl__inv_1
+Xordb orderh vss vss vdd vdd orderb sky130_fd_sc_hvl__inv_1
+Xgk0 sl orderb vss vss vdd vdd nk0 sky130_fd_sc_hvl__nor2_1
+Xgo1 se dech vss vss vdd vdd no1 sky130_fd_sc_hvl__nand2_1
+Xo1 no1 orderh vss vss vdd vdd o1 sky130_fd_sc_hvl__nor2_1
+Xgr2 o1 rsth vss vss vdd vdd nr2 sky130_fd_sc_hvl__nor2_1
+Xgpas sl selp vss vss vdd vdd npas sky130_fd_sc_hvl__nand2_1
+Xgswp sl sels vss vss vdd vdd nswp sky130_fd_sc_hvl__nand2_1
+Xgsho sl shorth vss vss vdd vdd nsho sky130_fd_sc_hvl__nand2_1
+Xgdh il yh vss vss vdd vdd ndh sky130_fd_sc_hvl__nand2_1
+Xgdl il yb vss vss vdd vdd ndl sky130_fd_sc_hvl__nand2_1
+Xgkh ilo yh vss vss vdd vdd nkh sky130_fd_sc_hvl__nand2_1
+Xgkl ilo yb vss vss vdd vdd nkl sky130_fd_sc_hvl__nand2_1
+Xieb1 ie vss vss vdd vdd iem sky130_fd_sc_hvl__inv_2
+Xieb2 iem vss vss vdd vdd ie_t sky130_fd_sc_hvl__inv_8
+Xiec0 ie vss vss vdd vdd ien sky130_fd_sc_hvl__inv_1
+Xiec1 ien vss vss vdd vdd iek sky130_fd_sc_hvl__inv_2
+Xiec2 iek vss vss vdd vdd ie_c sky130_fd_sc_hvl__inv_8
+Xilb1 il vss vss vdd vdd ilm sky130_fd_sc_hvl__inv_2
+Xilb2 ilm vss vss vdd vdd il_t sky130_fd_sc_hvl__inv_8
+Xilc0 il vss vss vdd vdd iln sky130_fd_sc_hvl__inv_1
+Xilc1 iln vss vss vdd vdd ilk sky130_fd_sc_hvl__inv_2
+Xilc2 ilk vss vss vdd vdd il_c sky130_fd_sc_hvl__inv_8
+Xseb1 se vss vss vdd vdd sem sky130_fd_sc_hvl__inv_2
+Xseb2 sem vss vss vdd vdd se_t sky130_fd_sc_hvl__inv_8
+Xsec0 se vss vss vdd vdd sen sky130_fd_sc_hvl__inv_1
+Xsec1 sen vss vss vdd vdd sek sky130_fd_sc_hvl__inv_2
+Xsec2 sek vss vss vdd vdd se_c sky130_fd_sc_hvl__inv_8
+Xslb1 sl vss vss vdd vdd slm sky130_fd_sc_hvl__inv_2
+Xslb2 slm vss vss vdd vdd sl_t sky130_fd_sc_hvl__inv_8
+Xslc0 sl vss vss vdd vdd sln sky130_fd_sc_hvl__inv_1
+Xslc1 sln vss vss vdd vdd slk sky130_fd_sc_hvl__inv_2
+Xslc2 slk vss vss vdd vdd sl_c sky130_fd_sc_hvl__inv_8
+Xpasb0 npas vss vss vdd vdd pasq sky130_fd_sc_hvl__inv_1
+Xpasb1 pasq vss vss vdd vdd pasm sky130_fd_sc_hvl__inv_2
+Xpasb2 pasm vss vss vdd vdd pas_t sky130_fd_sc_hvl__inv_8
+Xpasc1 npas vss vss vdd vdd pask sky130_fd_sc_hvl__inv_2
+Xpasc2 pask vss vss vdd vdd pas_c sky130_fd_sc_hvl__inv_8
+Xswpb0 nswp vss vss vdd vdd swpq sky130_fd_sc_hvl__inv_1
+Xswpb1 swpq vss vss vdd vdd swpm sky130_fd_sc_hvl__inv_2
+Xswpb2 swpm vss vss vdd vdd swp_t sky130_fd_sc_hvl__inv_8
+Xswpc1 nswp vss vss vdd vdd swpk sky130_fd_sc_hvl__inv_2
+Xswpc2 swpk vss vss vdd vdd swp_c sky130_fd_sc_hvl__inv_8
+Xshob0 nsho vss vss vdd vdd shoq sky130_fd_sc_hvl__inv_1
+Xshob1 shoq vss vss vdd vdd shom sky130_fd_sc_hvl__inv_2
+Xshob2 shom vss vss vdd vdd sho_t sky130_fd_sc_hvl__inv_8
+Xshoc1 nsho vss vss vdd vdd shok sky130_fd_sc_hvl__inv_2
+Xshoc2 shok vss vss vdd vdd sho_c sky130_fd_sc_hvl__inv_8
+Xdhb0 ndh vss vss vdd vdd dhq sky130_fd_sc_hvl__inv_1
+Xdhb1 dhq vss vss vdd vdd dhm sky130_fd_sc_hvl__inv_2
+Xdhb2 dhm vss vss vdd vdd dh_t sky130_fd_sc_hvl__inv_8
+Xdhc1 ndh vss vss vdd vdd dhk sky130_fd_sc_hvl__inv_2
+Xdhc2 dhk vss vss vdd vdd dh_c sky130_fd_sc_hvl__inv_8
+Xdlb0 ndl vss vss vdd vdd dlq sky130_fd_sc_hvl__inv_1
+Xdlb1 dlq vss vss vdd vdd dlm sky130_fd_sc_hvl__inv_2
+Xdlb2 dlm vss vss vdd vdd dl_t sky130_fd_sc_hvl__inv_8
+Xdlc1 ndl vss vss vdd vdd dlk sky130_fd_sc_hvl__inv_2
+Xdlc2 dlk vss vss vdd vdd dl_c sky130_fd_sc_hvl__inv_8
+Xkhb0 nkh vss vss vdd vdd khq sky130_fd_sc_hvl__inv_1
+Xkhb1 khq vss vss vdd vdd khm sky130_fd_sc_hvl__inv_2
+Xkhb2 khm vss vss vdd vdd kh_t sky130_fd_sc_hvl__inv_8
+Xkhc1 nkh vss vss vdd vdd khk sky130_fd_sc_hvl__inv_2
+Xkhc2 khk vss vss vdd vdd kh_c sky130_fd_sc_hvl__inv_8
+Xklb0 nkl vss vss vdd vdd klq sky130_fd_sc_hvl__inv_1
+Xklb1 klq vss vss vdd vdd klm sky130_fd_sc_hvl__inv_2
+Xklb2 klm vss vss vdd vdd kl_t sky130_fd_sc_hvl__inv_8
+Xklc1 nkl vss vss vdd vdd klk sky130_fd_sc_hvl__inv_2
+Xklc2 klk vss vss vdd vdd kl_c sky130_fd_sc_hvl__inv_8
+Xk0b0 nk0 vss vss vdd vdd k0q sky130_fd_sc_hvl__inv_1
+Xk0b1 k0q vss vss vdd vdd k0m sky130_fd_sc_hvl__inv_2
+Xk0b2 k0m vss vss vdd vdd k0_t sky130_fd_sc_hvl__inv_8
+Xk0c1 nk0 vss vss vdd vdd k0k sky130_fd_sc_hvl__inv_2
+Xk0c2 k0k vss vss vdd vdd k0_c sky130_fd_sc_hvl__inv_8
+Xr2b0 nr2 vss vss vdd vdd r2q sky130_fd_sc_hvl__inv_1
+Xr2b1 r2q vss vss vdd vdd r2m sky130_fd_sc_hvl__inv_2
+Xr2b2 r2m vss vss vdd vdd r2_t sky130_fd_sc_hvl__inv_8
+Xr2c1 nr2 vss vss vdd vdd r2k sky130_fd_sc_hvl__inv_2
+Xr2c2 r2k vss vss vdd vdd r2_c sky130_fd_sc_hvl__inv_8
+Xgch sl ie vss vss vdd vdd gch sky130_fd_sc_hvl__nor2_1
+Xlch choph gch vss vss vdd vdd cq sky130_fd_sc_hvl__dlxtp_1
+Xcqb cq vss vss vdd vdd cqb sky130_fd_sc_hvl__inv_1
+Xbp cqb chni vss vss vdd vdd chpi sky130_fd_sc_hvl__nor2_1
+Xbn cq chpi vss vss vdd vdd chni sky130_fd_sc_hvl__nor2_1
+Xop1 chpi vss vss vdd vdd op1 sky130_fd_sc_hvl__inv_2
+Xop2 op1 vss vss vdd vdd chp sky130_fd_sc_hvl__inv_4
+Xon1 chni vss vss vdd vdd on1 sky130_fd_sc_hvl__inv_2
+Xon2 on1 vss vss vdd vdd chn sky130_fd_sc_hvl__inv_4
+Xlfp chp vdl vss vss vdd vdd chlp sky130_fd_sc_hvl__lsbufhv2lv_1
+Xlfn chn vdl vss vss vdd vdd chln sky130_fd_sc_hvl__lsbufhv2lv_1
+Xsti0 se vss vss vdd vdd st0 sky130_fd_sc_hvl__inv_1
+XCst0n vss st0 vss vss sky130_fd_pr__nfet_g5v0d10v5 w=3.9 l=2 m=1 ad=1.131 as=1.131 pd=8.38 ps=8.38
+XCst0p vdd st0 vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=3.9 l=2 m=1 ad=1.131 as=1.131 pd=8.38 ps=8.38
+Xsti1 st0 vss vss vdd vdd phch sky130_fd_sc_hvl__inv_1
+XCst1n vss phch vss vss sky130_fd_pr__nfet_g5v0d10v5 w=3.9 l=2 m=1 ad=1.131 as=1.131 pd=8.38 ps=8.38
+XCst1p vdd phch vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=3.9 l=2 m=1 ad=1.131 as=1.131 pd=8.38 ps=8.38
+Xlst phch vdl vss vss vdd vdd phc sky130_fd_sc_hvl__lsbufhv2lv_1
+Xrb rsth vss vss vdd vdd rstbh sky130_fd_sc_hvl__inv_1
+Xgisl rstbh pwrok vss vss vdd vdd isli sky130_fd_sc_hvl__nand2_1
+Xis1 isli vss vss vdd vdd is1 sky130_fd_sc_hvl__inv_2
+Xis2 is1 vss vss vdd vdd isl sky130_fd_sc_hvl__inv_4
+Xrs1 isli vss vss vdd vdd rstb sky130_fd_sc_hvl__inv_4
+.ends c4_gen
+
+.subckt c6_bias vdd vss vdl boost trim0 trim1 trim2 ibtp ibn ibp ivbl0 ok env
+* C6 final (R1 144.8 um, R2/R1 2.45); mut none; port units ibtp 4.405 ibn 11.706 ibp 2.756 ivbl0 0.919
+Xm1 a vg vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=17
+Xm2 b vg vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=17
+Xq1 vss vss a sky130_fd_pr__pnp_05v5_W3p40L3p40 m=1
+Xq2 vss vss c sky130_fd_pr__pnp_05v5_W3p40L3p40 m=8
+Xr1 b c vss sky130_fd_pr__res_xhigh_po_0p69 l=144.8
+Xr2a a vss vss sky130_fd_pr__res_xhigh_po_0p69 l=354.8
+Xr2b b vss vss sky130_fd_pr__res_xhigh_po_0p69 l=354.8
+Xmt t vg vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=8
+Xma n1 a t t sky130_fd_pr__pfet_g5v0d10v5 w=4 l=4 m=1
+Xmb o1 b t t sky130_fd_pr__pfet_g5v0d10v5 w=8 l=4 m=1
+Xml1 n1 n1 vss vss sky130_fd_pr__nfet_g5v0d10v5 w=1 l=8 m=1
+Xml2 o1 n1 vss vss sky130_fd_pr__nfet_g5v0d10v5 w=1 l=8 m=1
+Cc o1 vss 3e-12
+Xm5 vg o1 vss vss sky130_fd_pr__nfet_g5v0d10v5 w=2 l=8 m=1
+Xm6 vg vg vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=8
+Cvg vg vdd 1e-12
+Xlk0 l1 vss vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1
+Xlk1 l2 vss l1 vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1
+Xlk2 l3 vss l2 vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1
+Xlk3 l4 vss l3 vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1
+Xlk4 l5 vss l4 vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1
+Xlk5 l6 vss l5 vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1
+Xlk6 l7 vss l6 vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1
+Xlk7 tsu vss l7 vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1
+Xmk tsu vn vss vss sky130_fd_pr__nfet_g5v0d10v5 w=2.1 l=4 m=1
+Xmct tc vg vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=8
+Xmcc q c tc tc sky130_fd_pr__pfet_g5v0d10v5 w=4 l=4 m=1
+Xmcb n2 b tc tc sky130_fd_pr__pfet_g5v0d10v5 w=12 l=4 m=1
+Xml3 n2 n2 vss vss sky130_fd_pr__nfet_g5v0d10v5 w=1 l=8 m=1
+Xml4 q n2 vss vss sky130_fd_pr__nfet_g5v0d10v5 w=1 l=8 m=1
+Xmqd q tsu vss vss sky130_fd_pr__nfet_g5v0d10v5 w=1 l=1 m=1
+Xmhy1 hy vg vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=4
+Xmhy2 q sua hy vdd sky130_fd_pr__pfet_g5v0d10v5 w=1 l=1 m=1
+Xi1p sua q vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1
+Xi1n sua q vss vss sky130_fd_pr__nfet_g5v0d10v5 w=1 l=1 m=1
+Xi2p okc sua vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=1 l=1 m=1
+Xi2n okc sua vss vss sky130_fd_pr__nfet_g5v0d10v5 w=1 l=1 m=1
+Xmkp kr0 okc vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=1 l=1 m=1
+Xkd0 r1 vss kr0 vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1
+Xkd1 r2 vss r1 vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1
+Xkd2 r3 vss r2 vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1
+Xkd3 r4 vss r3 vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1
+Xkd4 r5 vss r4 vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1
+Xkd5 r6 vss r5 vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1
+Xkd6 r7 vss r6 vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1
+Xkd7 r8 vss r7 vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1
+Xkd8 r9 vss r8 vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1
+Xkd9 r10 vss r9 vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1
+Xkd10 r11 vss r10 vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1
+Xkd11 r12 vss r11 vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1
+Xkd12 r13 vss r12 vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1
+Xkd13 r14 vss r13 vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1
+Xkd14 r15 vss r14 vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1
+Xkd15 r16 vss r15 vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1
+Xkd16 r17 vss r16 vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1
+Xkd17 r18 vss r17 vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1
+Xkd18 r19 vss r18 vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1
+Xkd19 r20 vss r19 vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1
+Xkd20 r21 vss r20 vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1
+Xkd21 r22 vss r21 vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1
+Xkd22 r23 vss r22 vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1
+Xkd23 kc vss r23 vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1
+Xmkn kc okc vss vss sky130_fd_pr__nfet_g5v0d10v5 w=1 l=1 m=1
+Ckd kc vss 1e-12
+Xi3p kg kc vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=1 l=4 m=1
+Xi3n kg kc vss vss sky130_fd_pr__nfet_g5v0d10v5 w=1 l=4 m=1
+Xmkw kq kg vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=1 l=1 m=1
+Xkc0 k1 vss kq vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1
+Xkc1 k2 vss k1 vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1
+Xkc2 k3 vss k2 vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1
+Xkc3 k4 vss k3 vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1
+Xkc4 k5 vss k4 vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1
+Xkc5 k6 vss k5 vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1
+Xkc6 k7 vss k6 vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1
+Xkc7 o1 vss k7 vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1
+Xls_boost boost vdl vss vss vdd vdd boost_h sky130_fd_sc_hvl__lsbuflv2hv_1
+Xiv_boost boost_h vss vss vdd vdd boost_b sky130_fd_sc_hvl__inv_1
+Xls_trim0 trim0 vdl vss vss vdd vdd trim0_h sky130_fd_sc_hvl__lsbuflv2hv_1
+Xiv_trim0 trim0_h vss vss vdd vdd trim0_b sky130_fd_sc_hvl__inv_1
+Xls_trim1 trim1 vdl vss vss vdd vdd trim1_h sky130_fd_sc_hvl__lsbuflv2hv_1
+Xiv_trim1 trim1_h vss vss vdd vdd trim1_b sky130_fd_sc_hvl__inv_1
+Xls_trim2 trim2 vdl vss vss vdd vdd trim2_h sky130_fd_sc_hvl__lsbuflv2hv_1
+Xiv_trim2 trim2_h vss vss vdd vdd trim2_b sky130_fd_sc_hvl__inv_1
+Xmm vnc vg vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=17
+Xmt0 ts0 vg vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=22.5 m=1
+Xmw0 vnc trim0_b ts0 vdd sky130_fd_pr__pfet_g5v0d10v5 w=1 l=0.5 m=1
+Xmt1 ts1 vg vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20.7 m=2
+Xmw1 vnc trim1_b ts1 vdd sky130_fd_pr__pfet_g5v0d10v5 w=1 l=0.5 m=1
+Xmt2 ts2 vg vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=4
+Xmw2 vnc trim2_b ts2 vdd sky130_fd_pr__pfet_g5v0d10v5 w=1 l=0.5 m=1
+Xmdc1 vnc vnc vn vss sky130_fd_pr__nfet_g5v0d10v5 w=2 l=1 m=1
+Xmdm1 vn vn vss vss sky130_fd_pr__nfet_g5v0d10v5 w=2 l=4 m=1
+Xmsb vnc boost_b vns vss sky130_fd_pr__nfet_g5v0d10v5 w=2 l=0.5 m=1
+Xmdc2 vns vnc vn2 vss sky130_fd_pr__nfet_g5v0d10v5 w=2 l=1 m=1
+Xmdm2 vn2 vn vss vss sky130_fd_pr__nfet_g5v0d10v5 w=2 l=4 m=1
+Xmibtp0 ibtpm vn vss vss sky130_fd_pr__nfet_g5v0d10v5 w=2 l=4 m=1
+Xcibtp0 ibtp vnc ibtpm vss sky130_fd_pr__nfet_g5v0d10v5 w=2 l=1 m=1
+Xmibtp1 ibtpm vn vss vss sky130_fd_pr__nfet_g5v0d10v5 w=2 l=4 m=1
+Xcibtp1 ibtp vnc ibtpm vss sky130_fd_pr__nfet_g5v0d10v5 w=2 l=1 m=1
+Xmibtp2 ibtpm vn vss vss sky130_fd_pr__nfet_g5v0d10v5 w=2 l=4 m=1
+Xcibtp2 ibtp vnc ibtpm vss sky130_fd_pr__nfet_g5v0d10v5 w=2 l=1 m=1
+Xmibtp3 ibtpm vn vss vss sky130_fd_pr__nfet_g5v0d10v5 w=2 l=4 m=1
+Xcibtp3 ibtp vnc ibtpm vss sky130_fd_pr__nfet_g5v0d10v5 w=2 l=1 m=1
+Xmibtp4 ibtpm vn vss vss sky130_fd_pr__nfet_g5v0d10v5 w=0.809 l=4 m=1
+Xcibtp4 ibtp vnc ibtpm vss sky130_fd_pr__nfet_g5v0d10v5 w=0.809 l=1 m=1
+Xmibp0 ibpm vn vss vss sky130_fd_pr__nfet_g5v0d10v5 w=2 l=4 m=1
+Xcibp0 ibp vnc ibpm vss sky130_fd_pr__nfet_g5v0d10v5 w=2 l=1 m=1
+Xmibp1 ibpm vn vss vss sky130_fd_pr__nfet_g5v0d10v5 w=2 l=4 m=1
+Xcibp1 ibp vnc ibpm vss sky130_fd_pr__nfet_g5v0d10v5 w=2 l=1 m=1
+Xmibp2 ibpm vn vss vss sky130_fd_pr__nfet_g5v0d10v5 w=1.511 l=4 m=1
+Xcibp2 ibp vnc ibpm vss sky130_fd_pr__nfet_g5v0d10v5 w=1.511 l=1 m=1
+Xmivbl00 ivbl0m vn vss vss sky130_fd_pr__nfet_g5v0d10v5 w=1.837 l=4 m=1
+Xcivbl00 ivbl0 vnc ivbl0m vss sky130_fd_pr__nfet_g5v0d10v5 w=1.837 l=1 m=1
+Xmfm vfm vn vss vss sky130_fd_pr__nfet_g5v0d10v5 w=2 l=4 m=1
+Xmfc vp vnc vfm vss sky130_fd_pr__nfet_g5v0d10v5 w=2 l=1 m=1
+Xmvp vp vp vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=2 l=15 m=2
+Xmbd vcb vcb vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=2 l=60 m=1
+Xmbm vbm vn vss vss sky130_fd_pr__nfet_g5v0d10v5 w=0.8 l=4 m=1
+Xmbc vcb vnc vbm vss sky130_fd_pr__nfet_g5v0d10v5 w=0.8 l=1 m=1
+Xmibn0 ibnm vp vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=2 l=15 m=1
+Xmibn1 ibnm vp vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=2 l=15 m=1
+Xmibn2 ibnm vp vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=2 l=15 m=1
+Xmibn3 ibnm vp vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=2 l=15 m=1
+Xmibn4 ibnm vp vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=2 l=15 m=1
+Xmibn5 ibnm vp vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=2 l=15 m=1
+Xmibn6 ibnm vp vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=2 l=15 m=1
+Xmibn7 ibnm vp vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=2 l=15 m=1
+Xmibn8 ibnm vp vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=2 l=15 m=1
+Xmibn9 ibnm vp vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=2 l=15 m=1
+Xmibn10 ibnm vp vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=2 l=15 m=1
+Xmibn11 ibnm vp vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=1.411 l=15 m=1
+Xcibn ibn vcb ibnm vdd sky130_fd_pr__pfet_g5v0d10v5 w=40 l=1 m=1
+Xdtp dv vp dvs vdd sky130_fd_pr__pfet_g5v0d10v5 w=2 l=15 m=2
+Xdtu dv vg dvs vdd sky130_fd_pr__pfet_g5v0d10v5 w=0.42 l=20 m=1
+Xdtn dv ibn vss vss sky130_fd_pr__nfet_g5v0d10v5 w=2.25 l=8 m=1
+Xdvp env dv vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=1 l=1 m=1
+Xdvn env dv vss vss sky130_fd_pr__nfet_g5v0d10v5 w=1 l=1 m=1
+Xhold ibtp env vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=2 l=0.5 m=1
+Xg1p okq sua vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=1 l=1 m=1
+Xg2p ok dv okq vdd sky130_fd_pr__pfet_g5v0d10v5 w=1 l=1 m=1
+Xg1n ok sua vss vss sky130_fd_pr__nfet_g5v0d10v5 w=1 l=1 m=1
+Xg2n ok dv vss vss sky130_fd_pr__nfet_g5v0d10v5 w=1 l=1 m=1
+Xdsw dvs ok vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=2 l=0.5 m=1
+Xdrs dv okc vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=1 l=1 m=1
+.ends c6_bias
+
+Vvap vap 0 PWL(0 0.05 10n 0.05 1.010000e-06 3.3)
+Rvap vap vdd 1
+Vvdl vdl 0 1.8
+Vicm vicm 0 1.2
+Vcmin vcmin 0 1.024
+.subckt c5c7_ref vref vss vocm vicm vscm
+* C5/C7 CM string, 44 x sky130_fd_pr__res_xhigh_po_0p69 L 4.0, taps {'vscm': 22, 'vicm': 26, 'vocm': 32}
+Xr0 n1 vss vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr1 n2 n1 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr2 n3 n2 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr3 n4 n3 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr4 n5 n4 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr5 n6 n5 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr6 n7 n6 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr7 n8 n7 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr8 n9 n8 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr9 n10 n9 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr10 n11 n10 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr11 n12 n11 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr12 n13 n12 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr13 n14 n13 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr14 n15 n14 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr15 n16 n15 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr16 n17 n16 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr17 n18 n17 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr18 n19 n18 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr19 n20 n19 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr20 n21 n20 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr21 vscm n21 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr22 n23 vscm vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr23 n24 n23 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr24 n25 n24 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr25 vicm n25 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr26 n27 vicm vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr27 n28 n27 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr28 n29 n28 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr29 n30 n29 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr30 n31 n30 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr31 vocm n31 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr32 n33 vocm vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr33 n34 n33 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr34 n35 n34 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr35 n36 n35 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr36 n37 n36 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr37 n38 n37 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr38 n39 n38 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr39 n40 n39 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr40 n41 n40 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr41 n42 n41 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr42 n43 n42 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr43 vref n43 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xdvscm vscm vss sky130_fd_pr__cap_mim_m3_1 W=11 L=11 MF=4 m=4
+Xdvicm vicm vss sky130_fd_pr__cap_mim_m3_1 W=11 L=11 MF=4 m=4
+Xdvocm vocm vss sky130_fd_pr__cap_mim_m3_1 W=11 L=11 MF=4 m=4
+.ends c5c7_ref
+
+Xrefstr vrefp 0 vocm vicm_str vscm_str c5c7_ref
+Vboost boost 0 1.8
+Vtrim2 trim2 0 1.8
+Vtrim1 trim1 0 0
+Vtrim0 trim0 0 0
+Xc6 vdd 0 vdl boost trim0 trim1 trim2 c6_ibtp c6_ibn c6_ibp c6_ivbl0 ok c6_env c6_bias
+Vm1ibtp b1_ibtp c6_ibtp 0
+Vm1ibn b1_ibn c6_ibn 0
+Vm1ibp b1_ibp c6_ibp 0
+Vm1ivbl0 b1_ivbl0 c6_ivbl0 0
+Xg vdd vdl 0 fs y swap short chop rst order dec ie_t ie_c il_t il_c se_t se_c sl_t sl_c pas_t pas_c swp_t swp_c sho_t sho_c dh_t dh_c dl_t dl_c kh_t kh_c kl_t kl_c k0_t k0_c r2_t r2_c isl rstb chp chn chlp chln phc pwrok fsh c4_gen
+Vfs fs 0 PULSE(0 1.8 1.250000e-07 1n 1n 1.240000e-07 2.500000e-07)
+Vshort short 0 0
+Vchop chop 0 0
+Vorder order 0 1.8
+Vrss rss 0 PWL(0.000000000e+00 1 1.007500000e-04 1 1.007501000e-04 0 1.047500000e-04 0 1.047501000e-04 1 1.052500000e-04 1 1.052501000e-04 0 1.092500000e-04 0 1.092501000e-04 1 1.097500000e-04 1 1.097501000e-04 0 1.137500000e-04 0 1.137501000e-04 1 1.142500000e-04 1 1.142501000e-04 0 1.182500000e-04 0 1.182501000e-04 1 1.187500000e-04 1 1.187501000e-04 0 1.227500000e-04 0 1.227501000e-04 1 1.232500000e-04 1 1.232501000e-04 0 1.272500000e-04 0 1.272501000e-04 1 1.277500000e-04 1 1.277501000e-04 0 1.317500000e-04 0 1.317501000e-04 1 1.322500000e-04 1 1.322501000e-04 0 1.362500000e-04 0 1.362501000e-04 1 1.367500000e-04 1 1.367501000e-04 0)
+Vfrs frs 0 PWL(0.000000000e+00 1 1.009375000e-04 1 1.009376000e-04 0 1.047500000e-04 0 1.047501000e-04 1 1.054375000e-04 1 1.054376000e-04 0 1.092500000e-04 0 1.092501000e-04 1 1.099375000e-04 1 1.099376000e-04 0 1.137500000e-04 0 1.137501000e-04 1 1.144375000e-04 1 1.144376000e-04 0 1.182500000e-04 0 1.182501000e-04 1 1.189375000e-04 1 1.189376000e-04 0 1.227500000e-04 0 1.227501000e-04 1 1.234375000e-04 1 1.234376000e-04 0 1.272500000e-04 0 1.272501000e-04 1 1.279375000e-04 1 1.279376000e-04 0 1.317500000e-04 0 1.317501000e-04 1 1.324375000e-04 1 1.324376000e-04 0 1.362500000e-04 0 1.362501000e-04 1 1.369375000e-04 1 1.369376000e-04 0)
+Bbok bok 0 V = 0.5*(1+tanh((V(ok)-1.5)/0.05))
+Brst rsti 0 V = 1.8*max(V(rss),1-V(bok))
+Rrst rsti rst 1k
+Bfrc frc 0 V = max(V(frs),1-V(bok))
+Bdec deci 0 V = 1.8*(1-0.25*(1+tanh((V(q)-0.9)/0.05))*(1+tanh((V(qb)-0.9)/0.05)))
+Rdec deci dec 1k
+Bcmpv cmpv 0 V = V(frc)+(1-V(frc))*tanh((V(q)-0.9)/0.05)
+Vcap cap 0 PULSE(0 1 1.170000e-07 0.5n 0.5n 5n 2.500000e-07)
+Slat cmpv yq cap 0 SWL
+Chold yq 0 1p
+By yi 0 V = 0.9*(1+tanh(V(yq)/0.05))
+Ry yi y 1k
+Vswap swap 0 PWL(0.000000000e+00 0)
+Vvinp_s vinp_s 0 PWL(0.000000000e+00 1.536 1.092750000e-04 1.536 1.093000000e-04 2.1504 1.137750000e-04 2.1504 1.138000000e-04 1.536 1.227750000e-04 1.536 1.228000000e-04 0.512 1.272750000e-04 0.512 1.273000000e-04 -0.1024 1.317750000e-04 -0.1024 1.318000000e-04 0.512)
+Rpad_vinp vinp_s vinp 500
+Cpad_vinp vinp 0 5e-12
+Vvinn_s vinn_s 0 PWL(0.000000000e+00 0.512 1.092750000e-04 0.512 1.093000000e-04 -0.1024 1.137750000e-04 -0.1024 1.138000000e-04 0.512 1.227750000e-04 0.512 1.228000000e-04 1.536 1.272750000e-04 1.536 1.273000000e-04 2.1504 1.317750000e-04 2.1504 1.318000000e-04 1.536)
+Rpad_vinn vinn_s vinn 500
+Cpad_vinn vinn 0 5e-12
+Vvrefp_s vrefp_s 0 2.048
+Rpad_vrefp vrefp_s vrefp 500
+Cpad_vrefp vrefp 0 5e-12
+Vvrefn_s vrefn_s 0 0
+Rpad_vrefn vrefn_s vrefn 500
+Cpad_vrefn vrefn 0 5e-12
+Xsinpn vinp pas_t b1p 0 sky130_fd_pr__nfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+Xsinpp vinp pas_c b1p vdd sky130_fd_pr__pfet_g5v0d10v5 w=36 l=0.5 m=1 ad=10.44 as=10.44 pd=72.58 ps=72.58
+Xsswpn vinn swp_t b1p 0 sky130_fd_pr__nfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+Xsswpp vinn swp_c b1p vdd sky130_fd_pr__pfet_g5v0d10v5 w=36 l=0.5 m=1 ad=10.44 as=10.44 pd=72.58 ps=72.58
+Xsshpn vcmin sho_t b1p 0 sky130_fd_pr__nfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+Xsshpp vcmin sho_c b1p vdd sky130_fd_pr__pfet_g5v0d10v5 w=36 l=0.5 m=1 ad=10.44 as=10.44 pd=72.58 ps=72.58
+Xsdhpn b1p dh_t vrefp 0 sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+Xsdhpp b1p dh_c vrefp vdd sky130_fd_pr__pfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+Xsdlpn b1p dl_t vrefn 0 sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+Xsg1pn tp1p ie_t vg1p 0 sky130_fd_pr__nfet_g5v0d10v5 w=5 l=0.5 m=1 ad=1.45 as=1.45 pd=10.58 ps=10.58
+Cs1p b1p tp1p 5e-13
+Cint1p vg1p o1p 4e-12
+Cpv1p vg1p 0 0.035p
+Xs2inpn o1p sl_t b2p 0 sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+Xs2inpp o1p sl_c b2p vdd sky130_fd_pr__pfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+Xsg2pn tp2p ie_t vg2p 0 sky130_fd_pr__nfet_g5v0d10v5 w=5 l=0.5 m=1 ad=1.45 as=1.45 pd=10.58 ps=10.58
+Xskhpn bkp kh_t vrefp 0 sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+Xskhpp bkp kh_c vrefp vdd sky130_fd_pr__pfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+Xsklpn bkp kl_t vrefn 0 sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+Cs2p b2p tp2p 5e-13
+Ckp bkp tp2p 2.5e-13
+Cint2p vg2p o2p 1e-12
+Cpv2p vg2p 0 0.035p
+Cxo1p o1p 0 0.02p
+Cxo2p o2p 0 0.02p
+Xsinnn vinn pas_t b1n 0 sky130_fd_pr__nfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+Xsinnp vinn pas_c b1n vdd sky130_fd_pr__pfet_g5v0d10v5 w=36 l=0.5 m=1 ad=10.44 as=10.44 pd=72.58 ps=72.58
+Xsswnn vinp swp_t b1n 0 sky130_fd_pr__nfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+Xsswnp vinp swp_c b1n vdd sky130_fd_pr__pfet_g5v0d10v5 w=36 l=0.5 m=1 ad=10.44 as=10.44 pd=72.58 ps=72.58
+Xsshnn vcmin sho_t b1n 0 sky130_fd_pr__nfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+Xsshnp vcmin sho_c b1n vdd sky130_fd_pr__pfet_g5v0d10v5 w=36 l=0.5 m=1 ad=10.44 as=10.44 pd=72.58 ps=72.58
+Xsdhnn b1n dh_t vrefn 0 sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+Xsdlnn b1n dl_t vrefp 0 sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+Xsdlnp b1n dl_c vrefp vdd sky130_fd_pr__pfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+Xsg1nn tp1n ie_t vg1n 0 sky130_fd_pr__nfet_g5v0d10v5 w=5 l=0.5 m=1 ad=1.45 as=1.45 pd=10.58 ps=10.58
+Cs1n b1n tp1n 5e-13
+Cint1n vg1n o1n 4e-12
+Cpv1n vg1n 0 0.035p
+Xs2innn o1n sl_t b2n 0 sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+Xs2innp o1n sl_c b2n vdd sky130_fd_pr__pfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+Xsg2nn tp2n ie_t vg2n 0 sky130_fd_pr__nfet_g5v0d10v5 w=5 l=0.5 m=1 ad=1.45 as=1.45 pd=10.58 ps=10.58
+Xskhnn bkn kh_t vrefn 0 sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+Xsklnn bkn kl_t vrefp 0 sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+Xsklnp bkn kl_c vrefp vdd sky130_fd_pr__pfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+Cs2n b2n tp2n 5e-13
+Ckn bkn tp2n 2.5e-13
+Cint2n vg2n o2n 1e-12
+Cpv2n vg2n 0 0.035p
+Cxo1n o1n 0 0.02p
+Cxo2n o2n 0 0.02p
+Xstp1n tp1p se_t tp1n 0 sky130_fd_pr__nfet_g5v0d10v5 w=2 l=0.5 m=1 ad=0.58 as=0.58 pd=4.58 ps=4.58
+Xstp1p tp1p se_c tp1n vdd sky130_fd_pr__pfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+Xstp2n tp2p se_t tp2n 0 sky130_fd_pr__nfet_g5v0d10v5 w=2 l=0.5 m=1 ad=0.58 as=0.58 pd=4.58 ps=4.58
+Xstp2p tp2p se_c tp2n vdd sky130_fd_pr__pfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+Xs2cmn b2p il_t b2n 0 sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+Xs2cmp b2p il_c b2n vdd sky130_fd_pr__pfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+Xsk0n bkp k0_t bkn 0 sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+Xsk0p bkp k0_c bkn vdd sky130_fd_pr__pfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+Xso2n o2p r2_t o2n 0 sky130_fd_pr__nfet_g5v0d10v5 w=8 l=0.5 m=1 ad=2.32 as=2.32 pd=16.58 ps=16.58
+Xso2p o2p r2_c o2n vdd sky130_fd_pr__pfet_g5v0d10v5 w=24 l=0.5 m=1 ad=6.96 as=6.96 pd=48.58 ps=48.58
+Xota1 vdd 0 vg1n vg1p o1p o1n vicm vocm b1_ibtp b1_ibn b1_ibp b1_ivbnc b1_ivbpc b1_ivbl0 chp chn chlp chln isl il_t il_c sl_t sl_c rstb vocm_rst ota1
+Xota2 vdd 0 vg2n vg2p o2p o2n vicm vocm b1_ibtp b1_ibn b1_ibp b1_ivbnc b1_ivbpc b1_ivbl0 chp chn chlp chln r2_t il_t il_c sl_t sl_c rstb vocm_rst ota2
+* vocm_rst buffer kind A (generated netlist)
+.subckt vocm_rst_buf vdd vss in out ibn hold boost
+Xh b hold vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=1 l=0.5 m=1 ad=0.29 as=0.29 pd=2.58 ps=2.58
+Xbkp ibn boost ibk ibn sky130_fd_pr__pfet_g5v0d10v5 w=1 l=0.5 m=1 ad=0.29 as=0.29 pd=2.58 ps=2.58
+Xbkn ibk boost vss vss sky130_fd_pr__nfet_g5v0d10v5 w=1 l=0.5 m=1 ad=0.29 as=0.29 pd=2.58 ps=2.58
+Xtk tl ibk vss vss sky130_fd_pr__nfet_g5v0d10v5 w=2.25 l=16 m=1 ad=0.6525 as=0.6525 pd=5.08 ps=5.08
+X7k out ibk vss vss sky130_fd_pr__nfet_g5v0d10v5 w=2.25 l=8 m=1 ad=0.6525 as=0.6525 pd=5.08 ps=5.08
+X7xk out ibk vss vss sky130_fd_pr__nfet_g5v0d10v5 w=2.25 l=24 m=1 ad=0.6525 as=0.6525 pd=5.08 ps=5.08
+X7x out ibn vss vss sky130_fd_pr__nfet_g5v0d10v5 w=2.25 l=24 m=1 ad=0.6525 as=0.6525 pd=5.08 ps=5.08
+Xt tl ibn vss vss sky130_fd_pr__nfet_g5v0d10v5 w=2.25 l=16 m=1 ad=0.6525 as=0.6525 pd=5.08 ps=5.08
+X1 a out tl vss sky130_fd_pr__nfet_g5v0d10v5 w=9.8 l=4.9 m=2 ad=2.842 as=2.842 pd=20.18 ps=20.18
+X2 b in tl vss sky130_fd_pr__nfet_g5v0d10v5 w=9.8 l=4.9 m=2 ad=2.842 as=2.842 pd=20.18 ps=20.18
+X3 a a vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=5 l=8 m=1 ad=1.45 as=1.45 pd=10.58 ps=10.58
+X4 b a vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=5 l=8 m=1 ad=1.45 as=1.45 pd=10.58 ps=10.58
+X6 out b vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=15 l=4 m=1 ad=4.35 as=4.35 pd=30.58 ps=30.58
+X7 out ibn vss vss sky130_fd_pr__nfet_g5v0d10v5 w=2.25 l=8 m=1 ad=0.6525 as=0.6525 pd=5.08 ps=5.08
+Xz1 b zn1 vss sky130_fd_pr__res_xhigh_po_0p69 L=34.5 mult=1
+Xz2 zn1 zn2 vss sky130_fd_pr__res_xhigh_po_0p69 L=34.5 mult=1
+Xz3 zn2 zn3 vss sky130_fd_pr__res_xhigh_po_0p69 L=34.5 mult=1
+Xz4 zn3 zn4 vss sky130_fd_pr__res_xhigh_po_0p69 L=34.5 mult=1
+Xz5 zn4 zn5 vss sky130_fd_pr__res_xhigh_po_0p69 L=34.5 mult=1
+Xz6 zn5 cz vss sky130_fd_pr__res_xhigh_po_0p69 L=34.5 mult=1
+Xc cz out sky130_fd_pr__cap_mim_m3_1 W=11 L=11 MF=6 m=6
+.ends vocm_rst_buf
+
+Xsa8n o1p isl o1n 0 sky130_fd_pr__nfet_g5v0d10v5 w=8 l=0.5 m=1 ad=2.32 as=2.32 pd=16.58 ps=16.58
+Xsa8p o1p rstb o1n vdd sky130_fd_pr__pfet_g5v0d10v5 w=24 l=0.5 m=1 ad=6.96 as=6.96 pd=48.58 ps=48.58
+Xsct_pn b2p isl vocm_rst 0 sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+Xsct_pp b2p rstb vocm_rst vdd sky130_fd_pr__pfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+Xsct_nn b2n isl vocm_rst 0 sky130_fd_pr__nfet_g5v0d10v5 w=4 l=0.5 m=1 ad=1.16 as=1.16 pd=8.58 ps=8.58
+Xsct_np b2n rstb vocm_rst vdd sky130_fd_pr__pfet_g5v0d10v5 w=12 l=0.5 m=1 ad=3.48 as=3.48 pd=24.58 ps=24.58
+Xvbuf vdd 0 vocm vocm_rst b1_ibn c6_env boost vocm_rst_buf
+Xvrd vocm_rst 0 sky130_fd_pr__cap_mim_m3_1 W=11 L=11 MF=80 m=80
+Xc3 o2p o2n phc q qb vdl 0 c3_comp
+Cq q 0 20f
+Cqb qb 0 20f
+.ic v(yq)=1
+.tran 1n 1.408750000e-04 0 1.000000e-08
+.save v(yq) v(o2p) v(o2n) v(o1p) v(o1n) v(ok) i(vm1ibtp) v(vdd) v(q) v(xc6.vn) v(b1_ibtp) v(vocm_rst) v(vocm)
+.control
+set wr_singlescale
+set wr_vecnames
+option numdgt=8
+run
+option
+echo FINAL_TIME_CHECK
+print time[length(time)-1]
+wrdata ge_nom_ota2-ota2_tt27_N16_O0_boost.csv v(yq) v(o2p) v(o2n) v(o1p) v(o1n) v(ok) i(vm1ibtp) v(vdd) v(q) v(xc6.vn) v(b1_ibtp) v(vocm_rst) v(vocm)
+quit
+.endc
+.end

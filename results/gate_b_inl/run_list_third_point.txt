@@ -1,0 +1,9 @@
+# Gate B: third solver point (O3 = O2 with vntol divided by 10), 29 Dec 2026
+
+Gate B in-loop INL on the tier-1 loop deck (design/tier1/) with transistor OTAs: x1 = OTA1 transistor, OTA2 behavioural; x2 = both transistor.
+Bench: gateb_cur.py OUT [--x2] --mode MODE --opt OPT --n N --m 21 --corner CORNER --copy COPY [--part i/K] --deck-timeout 40000
+(wraps design/c1_ota1/c1b_gateb.py); score with score_gateb.py. corner = index into CORNERS9 of design/c1_ota1/revc_check.py (0 tt/27/3.3, 1 ss/-40/3.0, 2 ss/125/3.0, 3 fs/125/3.0); parts = whole run or K parts run one after the other.
+O1 / O2 / O3 are the solver-accuracy settings of the convergence rule (see the glossary).
+
+case                                  cfg  mode   corner N     opt  parts  copy    note
+n1024_x2_prec_ctt27_O2v10_nom_p3      x2   prec   0      1024  O2   3      nom     vntol divided by 10

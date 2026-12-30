@@ -1,0 +1,87 @@
+# Full run 2026-12-28 after the D130 review conditions C1-C7 (cz_test sync reset release, cnt gated, new bench T8-T12, mutants at seeds 1 and 3)
+# cmd: IIC_CPUS=2 IIC_MEM=4g scripts/iic-local "bash .../run.sh"  (default SEEDS=1..6, MSEEDS="1 3")
+# summary: lint clean; real RTL 6/6 seeds ACCEPT (1257-1260 checks); BAD_WIRE REJECT; mutants 35/35 killed at both seeds (70/70 runs); RUN: OK
+== lint (verilator -Wall: any warning or error FAILS the run)
+lint clean
+== real RTL
+real_s1: ACCEPT (CHECKS=1257 ERRORS=0)
+real_s2: ACCEPT (CHECKS=1259 ERRORS=0)
+real_s3: ACCEPT (CHECKS=1260 ERRORS=0)
+real_s4: ACCEPT (CHECKS=1259 ERRORS=0)
+real_s5: ACCEPT (CHECKS=1259 ERRORS=0)
+real_s6: ACCEPT (CHECKS=1257 ERRORS=0)
+== broken bench wiring (tst pins also on cfg pins) must REJECT
+bad_wire: REJECT (CHECKS=1257 ERRORS=1) ERR t=719430000: SEPARATION: C9 shadow 04ff changed from baseline 0000 after test write
+== mutants (each must REJECT)
+M01_tsel_stuck0_s1: REJECT (CHECKS=113 ERRORS=1) ERR t=100455000: tsel1 mux
+M01_tsel_stuck0_s3: REJECT (CHECKS=128 ERRORS=1) ERR t=120247000: tsel1 mux
+M02_loop_wrong_bit_s1: REJECT (CHECKS=80 ERRORS=1) ERR t=52912000: tsel1 mux
+M02_loop_wrong_bit_s3: REJECT (CHECKS=128 ERRORS=1) ERR t=120247000: tsel1 mux
+M03_tog_wrong_bit_s1: REJECT (CHECKS=206 ERRORS=1) ERR t=276187000: tsel2: 32 transitions, want 16
+M03_tog_wrong_bit_s3: REJECT (CHECKS=209 ERRORS=1) ERR t=277749000: tsel2: 32 transitions, want 16
+M04_ring_for_ovl_s1: REJECT (CHECKS=174 ERRORS=1) ERR t=185958000: tsel4: y_pin 0 ovl 1
+M04_ring_for_ovl_s3: REJECT (CHECKS=65 ERRORS=1) ERR t=33015000: tsel4: y_pin 1 ovl 0
+M05_code3_ovl_s1: REJECT (CHECKS=140 ERRORS=1) ERR t=138748000: tsel3: y_pin 1 ring_div 0
+M05_code3_ovl_s3: REJECT (CHECKS=170 ERRORS=1) ERR t=177624000: tsel3: y_pin 1 ring_div 0
+M06_default_inverted_s1: REJECT (CHECKS=7 ERRORS=6) ERR t=223000: default: y_pin 0 != y_raw 1
+M06_default_inverted_s3: REJECT (CHECKS=7 ERRORS=6) ERR t=223000: default: y_pin 0 != y_raw 1
+M07_reserved_ovl_s1: REJECT (CHECKS=52 ERRORS=1) ERR t=14473000: tsel7: y_pin 1 y_raw 0
+M07_reserved_ovl_s3: REJECT (CHECKS=45 ERRORS=1) ERR t=5160000: tsel7: y_pin 0 y_raw 1
+M08_act_reset_ones_s1: REJECT (CHECKS=1 ERRORS=1) ERR t=95000: reset: q=ffff a0=0 a1=0 r=0
+M08_act_reset_ones_s3: REJECT (CHECKS=1 ERRORS=1) ERR t=95000: reset: q=ffff a0=0 a1=0 r=0
+M09_shift_reset_ones_s1: REJECT (CHECKS=243 ERRORS=1) ERR t=371857000: bare ld after reset: q=ffff
+M09_shift_reset_ones_s3: REJECT (CHECKS=246 ERRORS=1) ERR t=373044000: bare ld after reset: q=ffff
+M10_shift_lsb_first_s1: REJECT (CHECKS=42 ERRORS=1) ERR t=4803000: ld must act on the RISING edge: q=c8ea want 5713 while tst_ld high
+M10_shift_lsb_first_s3: REJECT (CHECKS=42 ERRORS=1) ERR t=4970000: ld must act on the RISING edge: q=e588 want 11a7 while tst_ld high
+M11_shift_on_fall_s1: REJECT (CHECKS=42 ERRORS=1) ERR t=4803000: ld must act on the RISING edge: q=ae26 want 5713 while tst_ld high
+M11_shift_on_fall_s3: REJECT (CHECKS=42 ERRORS=1) ERR t=4970000: ld must act on the RISING edge: q=234e want 11a7 while tst_ld high
+M12_ld_on_fall_s1: REJECT (CHECKS=42 ERRORS=1) ERR t=4803000: ld must act on the RISING edge: q=0000 want 5713 while tst_ld high
+M12_ld_on_fall_s3: REJECT (CHECKS=42 ERRORS=1) ERR t=4970000: ld must act on the RISING edge: q=0000 want 11a7 while tst_ld high
+M13_ld_always_s1: REJECT (CHECKS=46 ERRORS=1) ERR t=9408000: shift w/o ld changed q: 781e vs 5713
+M13_ld_always_s3: REJECT (CHECKS=46 ERRORS=1) ERR t=9533000: shift w/o ld changed q: ef12 vs 11a7
+M14_no_gate_bias_s1: REJECT (CHECKS=227 ERRORS=1) ERR t=361482000: bias_ok low must disable at once
+M14_no_gate_bias_s3: REJECT (CHECKS=230 ERRORS=1) ERR t=362691000: bias_ok low must disable at once
+M15_no_gate_bs_s1: REJECT (CHECKS=229 ERRORS=1) ERR t=361606000: bias_ok back: enables 1 clk later must be off
+M15_no_gate_bs_s3: REJECT (CHECKS=232 ERRORS=1) ERR t=362815000: bias_ok back: enables 1 clk later must be off
+M16_no_gate_rr_s1: REJECT (CHECKS=236 ERRORS=1) ERR t=361773000: power-up ones, +2 clk: rst_rel still 0 although bias_s is 1
+M16_no_gate_rr_s3: REJECT (CHECKS=239 ERRORS=1) ERR t=362981000: power-up ones, +2 clk: rst_rel still 0 although bias_s is 1
+M17_amon0_field_s1: REJECT (CHECKS=45 ERRORS=1) ERR t=5015000: enables: 001 100 1 vs W=5713
+M17_amon0_field_s3: REJECT (CHECKS=45 ERRORS=1) ERR t=5160000: enables: 010 110 0 vs W=11a7
+M18_amon1_field_s1: REJECT (CHECKS=45 ERRORS=1) ERR t=5015000: enables: 010 110 1 vs W=5713
+M18_amon1_field_s3: REJECT (CHECKS=45 ERRORS=1) ERR t=5160000: enables: 100 011 0 vs W=11a7
+M19_ring_field_s1: REJECT (CHECKS=73 ERRORS=1) ERR t=43807000: enables: 100 111 0 vs W=c3e7
+M19_ring_field_s3: REJECT (CHECKS=65 ERRORS=1) ERR t=33015000: enables: 001 000 1 vs W=7c0c
+M20_amon0_ungated_s1: REJECT (CHECKS=227 ERRORS=1) ERR t=361482000: bias_ok low must disable at once
+M20_amon0_ungated_s3: REJECT (CHECKS=230 ERRORS=1) ERR t=362691000: bias_ok low must disable at once
+M21_ring_ungated_s1: REJECT (CHECKS=227 ERRORS=1) ERR t=361482000: bias_ok low must disable at once
+M21_ring_ungated_s3: REJECT (CHECKS=230 ERRORS=1) ERR t=362691000: bias_ok low must disable at once
+M22_tstq_shift_s1: REJECT (CHECKS=46 ERRORS=1) ERR t=9408000: shift w/o ld changed q: 781e vs 5713
+M22_tstq_shift_s3: REJECT (CHECKS=46 ERRORS=1) ERR t=9533000: shift w/o ld changed q: ef12 vs 11a7
+M23_dat_nosync_s1: REJECT (CHECKS=42 ERRORS=1) ERR t=4803000: ld must act on the RISING edge: q=a8ec want 5713 while tst_ld high
+M23_dat_nosync_s3: REJECT (CHECKS=42 ERRORS=1) ERR t=4970000: ld must act on the RISING edge: q=ee58 want 11a7 while tst_ld high
+M24_cnt_record_s1: REJECT (CHECKS=206 ERRORS=1) ERR t=276187000: tsel2: 0 transitions, want 16
+M24_cnt_record_s3: REJECT (CHECKS=209 ERRORS=1) ERR t=277749000: tsel2: 0 transitions, want 16
+M25_tsel_bits_s1: REJECT (CHECKS=59 ERRORS=1) ERR t=24161000: tsel0: y_pin 1 y_raw 0
+M25_tsel_bits_s3: REJECT (CHECKS=65 ERRORS=1) ERR t=33015000: tsel4: y_pin 1 ovl 0
+N01_ld_level_s1: REJECT (CHECKS=286 ERRORS=1) ERR t=455005000: C1: act changed while shifting with tst_ld high: 05f0 want 02f8
+N01_ld_level_s3: REJECT (CHECKS=289 ERRORS=1) ERR t=456068000: C1: act changed while shifting with tst_ld high: 0960 want 84b0
+N02_ck_1ff_s1: REJECT (CHECKS=245 ERRORS=1) ERR t=376815000: lat: shift changed before 3 clk after tst_clk rise: b479
+N02_ck_1ff_s3: REJECT (CHECKS=248 ERRORS=1) ERR t=378003000: lat: shift changed before 3 clk after tst_clk rise: b479
+N03_ld_1ff_s1: REJECT (CHECKS=252 ERRORS=1) ERR t=391086000: lat3: act changed 2 clk after tst_ld rise: ade0
+N03_ld_1ff_s3: REJECT (CHECKS=255 ERRORS=1) ERR t=391961000: lat3: act changed 2 clk after tst_ld rise: d7f8
+N04_dat_1ff_s1: REJECT (CHECKS=246 ERRORS=1) ERR t=376836000: lat: data change 1 clk after the rise must not decide the bit: shift b479 want b478
+N04_dat_1ff_s3: REJECT (CHECKS=249 ERRORS=1) ERR t=378024000: lat: data change 1 clk after the rise must not decide the bit: shift b479 want b478
+N05_cnt_reset_ones_s1: REJECT (CHECKS=635 ERRORS=1) ERR t=603677000: cnt must stay 0 with tsel 0: ff
+N05_cnt_reset_ones_s3: REJECT (CHECKS=638 ERRORS=1) ERR t=604635000: cnt must stay 0 with tsel 0: ff
+N10_tog_inverted_s1: REJECT (CHECKS=409 ERRORS=6) ERR t=528552000: sweep tsel2
+N10_tog_inverted_s3: REJECT (CHECKS=412 ERRORS=6) ERR t=529844000: sweep tsel2
+N11_shift_blocked_by_ld_s1: REJECT (CHECKS=302 ERRORS=1) ERR t=459068000: C1: after 16 shifts with ld high q=02f8 shift=02f8
+N11_shift_blocked_by_ld_s3: REJECT (CHECKS=305 ERRORS=1) ERR t=460484000: C1: after 16 shifts with ld high q=84b0 shift=84b0
+N20_cnt_ungated_s1: REJECT (CHECKS=635 ERRORS=1) ERR t=603677000: cnt must stay 0 with tsel 0: 5e
+N20_cnt_ungated_s3: REJECT (CHECKS=638 ERRORS=1) ERR t=604635000: cnt must stay 0 with tsel 0: 5e
+N21_async_release_s1: REJECT (CHECKS=233 ERRORS=1) ERR t=361710000: sync reset release: still in reset 1 clk after rst_n rises, q=ffff
+N21_async_release_s3: REJECT (CHECKS=236 ERRORS=1) ERR t=362919000: sync reset release: still in reset 1 clk after rst_n rises, q=ffff
+N22_cnt_gate_tsel1_s1: REJECT (CHECKS=206 ERRORS=1) ERR t=276187000: tsel2: 0 transitions, want 16
+N22_cnt_gate_tsel1_s3: REJECT (CHECKS=209 ERRORS=1) ERR t=277749000: tsel2: 0 transitions, want 16
+== mutation kill rate: 35/35 killed at every seed of: 1 3
+RUN: OK

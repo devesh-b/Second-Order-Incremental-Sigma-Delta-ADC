@@ -1,0 +1,124 @@
+MUT R12 KILLED d_rl_window | ERROR    cocotb.c9_tb                       [edge 3640 slot 2 c 2] rst_analog dut=0 ref=1
+MUT R11 KILLED d_rl_window | ERROR    cocotb.c9_tb                       [edge 3640 slot 2 c 2] rst_analog dut=0 ref=1
+MUT R13 KILLED d_rl_window | ERROR    cocotb.c9_tb                       [edge 35512 slot 16 c 2] rst_analog dut=0 ref=1
+MUT R14 KILLED d_rl_window | ERROR    cocotb.c9_tb                       [edge 13336 slot 8 c 2] rst_analog dut=0 ref=1
+MUT R14b KILLED d_rl_window | ERROR    cocotb.c9_tb                       [edge 3640 slot 2 c 2] rst_analog dut=0 ref=1
+MUT R15 KILLED d_rl_window | ERROR    cocotb.c9_tb                       [edge 472 slot 0 c 2] rst_analog dut=1 ref=0
+MUT R18 KILLED d_rl_window | ERROR    cocotb.c9_tb                       [edge 3640 slot 2 c 2] rst_analog dut=0 ref=1
+MUT R16 KILLED d_rl_slot0 | ERROR    cocotb.c9_tb                       [edge 472 slot 0 c 2] rst_analog dut=0 ref=1
+MUT R17 KILLED d_rl_window | ERROR    cocotb.c9_tb                       [edge 5248 slot 3 c 1] host frame slot 2 ['ffff', 'fff6', 'ffff', 'ff58', '0c02', '8802'] != ref ['ffff', 'fff6', 'f
+MUT R21 KILLED d_rl_window | ERROR    cocotb.c9_tb                       [edge 2033 slot 1 c 1] bus 8800 != ref ['0xa800', '0xa800', '0xa800', '0xa800'] (ui 0d, lag None)
+MUT R22 KILLED d_rl_window | ERROR    cocotb.c9_tb                       [edge 2033 slot 1 c 1] bus 8800 != ref ['0xa800', '0xa800', '0xa800', '0xa800'] (ui 0d, lag None)
+MUT R23 KILLED d_rl_window | ERROR    cocotb.c9_tb                       [edge 57640 slot 24 c 2] rst_analog dut=1 ref=0
+MUT R01 KILLED d_rst4_slot0 | ERROR    cocotb.c9_tb                       [edge 7848 slot 0 c 2] rst_analog dut=0 ref=1
+MUT R24 KILLED d_rl_cfg | ERROR    cocotb.c9_tb                       [edge 200513 slot 4 c 9] bus 0803 != ref ['0x2803', '0x2803', '0x2803', '0x2803'] (ui 05, lag None)
+MUT R20 KILLED d_rl_cfg | ERROR    cocotb.c9_tb                       [edge 472 slot 0 c 2] rst_analog dut=1 ref=0
+MUT R02 KILLED d_rst4_window | ERROR    cocotb.c9_tb                       [edge 16696 slot 10 c 2] rst_analog dut=1 ref=0
+MUT R04 KILLED d_rst4_window | ERROR    cocotb.c9_tb                       [edge 16696 slot 10 c 2] rst_analog dut=1 ref=0
+MUT R03 KILLED d_rst4_window | ERROR    cocotb.c9_tb                       [edge 19864 slot 12 c 2] rst_analog dut=0 ref=1
+MUT R05 KILLED d_rst4_window | ERROR    cocotb.c9_tb                       [edge 19864 slot 12 c 2] rst_analog dut=0 ref=1
+MUT R06 KILLED d_rst4_window | ERROR    cocotb.c9_tb                       [edge 2032 slot 1 c 1] host frame slot 0 ['ffff', 'fffd', '0000', '0001', '0d00', 'a800'] != ref ['ffff', 'fffe', '0
+MUT R07 KILLED d_rst4_window | ERROR    cocotb.c9_tb                       [edge 3640 slot 2 c 2] y_force dut=1 ref=0
+MUT R08 KILLED d_rst4_window | ERROR    cocotb.c9_tb                       [edge 5176 slot 2 c 66] rst_analog dut=1 ref=0
+MUT R09 KILLED d_rst4_window | ERROR    cocotb.c9_tb                       [edge 3664 slot 2 c 3] rst_analog dut=0 ref=1
+MUT R10 KILLED d_rst4_window | ERROR    cocotb.c9_tb                       [edge 19864 slot 12 c 2] rst_analog dut=0 ref=1
+MUT M03 KILLED s02_reset_pair_golden | ERROR    cocotb.c9_tb                       [edge 472 slot 0 c 2] bit_valid dut=0 ref=1
+MUT M04 KILLED s02_reset_pair_golden | ERROR    cocotb.c9_tb                       [edge 98800 slot 1 c 1] host frame slot 0 ['0000', '04cd', '0026', '60d2', '7d00', '8800'] != ref ['0000', '04cc', '
+MUT M05 KILLED s02_reset_pair_golden | ERROR    cocotb.c9_tb                       [edge 98800 slot 1 c 1] host frame slot 0 ['ffff', 'fb34', 'ffd9', 'af2e', '7d00', '8800'] != ref ['0000', '04cc', '
+MUT M01 KILLED d_dec03_streams | ERROR    cocotb.c9_tb                       [edge 246328 slot 3 c 2] host frame slot 2 ['0000', '1000', 'ffff', 'f800', '7102', '8902'] != ref ['0000', '1000', 
+MUT M06 KILLED s02_reset_pair_golden | ERROR    cocotb.c9_tb                       [edge 98800 slot 1 c 1] host frame slot 0 ['0000', '04cc', '0026', '50d2', 'fd00', '8800'] != ref ['0000', '04cc', '
+MUT M02 KILLED d_dec03_streams | ERROR    cocotb.c9_tb                       [edge 246328 slot 3 c 2] host frame slot 2 ['0000', '0000', 'ffff', 'f800', '7102', '8902'] != ref ['0000', '1000', 
+MUT M07 KILLED a_seq01_trace_ctl | ERROR    cocotb.c9_tb                       [edge 98776 slot 1 c 0] sys_swap dut=0 ref=1
+MUT M08 KILLED s02_reset_pair_golden | ERROR    cocotb.c9_tb                       [edge 98800 slot 1 c 1] host frame slot 0 ['0000', '04cc', '0026', '559e', '7d00', '8800'] != ref ['0000', '04cc', '
+MUT M07b KILLED a_seq01_trace_ctl | ERROR    cocotb.c9_tb                       [edge 98776 slot 1 c 0] sys_swap dut=0 ref=1
+MUT M11 KILLED a_seq01_trace_ctl | ERROR    cocotb.c9_tb                       [edge 472 slot 0 c 2] dac_y dut=0 ref=1
+MUT M09 KILLED d_dec03_streams | ERROR    cocotb.c9_tb                       [edge 98800 slot 1 c 1] host frame slot 0 ['ffff', 'ffe4', '007f', '1a74', '7d00', 'a800'] != ref ['ffff', 'ffe4', '
+MUT M13 KILLED s02_reset_pair_golden | ERROR    cocotb.c9_tb                       [edge 197152 slot 2 c 1] host frame slot 1 ['0000', '0000', '004c', 'c000', 'fd01', '8801'] != ref ['ffff', 'fb34', 
+MUT M14 KILLED d_bus03_debug | ERROR    cocotb.c9_tb                       [edge 197920 slot 3 c 0] bus bd02 != ref ['0xc201', '0xc201', '0xc201', '0xbc02'] (ui 85, lag None)
+MUT M15 KILLED a_seq01_trace_ctl | ERROR    cocotb.c9_tb                       [edge 40 slot -1 c 0] ota_chop_phase dut=1 ref=0
+MUT M16 KILLED d_dec01_golden_vectors | ERROR    cocotb.c9_tb                       [edge 197164 slot 2 c 3] ota_chop_phase dut=1 ref=0
+MUT M10 KILLED d_cfg05_sequences | ERROR    cocotb.c9_tb                       [edge 397901 slot 0 c 2] dac_y dut=0 ref=1
+MUT M17 KILLED s02_reset_pair_golden | ERROR    cocotb.c9_tb                       [edge 98795 slot 1 c 0] X/Z on outputs uo=X1111101 uio=00000000 oe=11111111
+MUT M19 KILLED d_cfg05_sequences | ERROR    cocotb.c9_tb                       [edge 496 slot 0 c 3] ota_chop_phase dut=0 ref=1
+MUT M18 KILLED d_dec01_golden_vectors | ERROR    cocotb.c9_tb                       [edge 198736 slot 4 c 2] host frame slot 3 ['ffff', 'ffc8', 'ffff', 'f928', '8103', '8803'] != ref ['ffff', 'ffc8', 
+MUT M20 KILLED d_cfg05_sequences | ERROR    cocotb.c9_tb                       [edge 98782 slot 1 c 0] fs_clk dut=0 ref=1
+MUT M21 KILLED d_cfg05_sequences | ERROR    cocotb.c9_tb                       [edge 98782 slot 1 c 0] fs_clk dut=0 ref=1
+MUT M22 KILLED a_cfg01_edge_sweep | ERROR    cocotb.c9_tb                       [edge 203488 slot 10 c 0] short dut=1 ref=0
+MUT M23 KILLED a_cfg01_edge_sweep | ERROR    cocotb.c9_tb                       [edge 201904 slot 8 c 0] short dut=1 ref=0
+MUT M24 KILLED d_inv02_each_field | ERROR    cocotb.c9_tb                       [edge 197152 slot 2 c 2] host frame slot 1 ['ffff', 'ffce', 'ffff', 'd6b2', 'fc01', '8801'] != ref ['ffff', 'ffce', 
+MUT M25 KILLED s02_reset_pair_golden | ERROR    cocotb.c9_tb                       [edge 98800 slot 1 c 1] host frame slot 0 ['0000', '04cc', '0026', '50d2', '7c00', '8800'] != ref ['0000', '04cc', '
+MUT M26 KILLED d_inv02_each_field | ERROR    cocotb.c9_tb                       [edge 262624 slot 69 c 2] host frame slot 68 ['ffff', 'fffa', 'ffff', 'ff10', '0144', '8044'] != ref ['ffff', 'fffa'
+MUT M27 KILLED d_inv02_each_field | ERROR    cocotb.c9_tb                       [edge 249952 slot 53 c 2] host frame slot 52 ['0000', '0002', 'ffff', 'ffb2', '0034', '9034'] != ref ['0000', '0002'
+MUT M29 KILLED s01_reset_idle | ERROR    cocotb.c9_tb                       [edge 1 slot -1 c 0] trim dut=0 ref=4
+MUT M28 KILLED d_inv02_each_field | ERROR    cocotb.c9_tb                       [edge 247622 slot 50 c 7] boost dut=1 ref=0
+MUT M30 KILLED d_cfg05_sequences | ERROR    cocotb.c9_tb                       [edge 197921 slot 3 c 0] bus 8800 != ref ['0x801', '0x801', '0x8802', '0x8802'] (ui 05, lag None)
+MUT M32 KILLED s02_reset_pair_golden | ERROR    cocotb.c9_tb                       [edge 98800 slot 1 c 1] host frame slot 0 ['0000', '0000', '0000', '0000', '0100', '0800'] != ref ['0000', '04cc', '
+MUT M33 KILLED s02_reset_pair_golden | ERROR    cocotb.c9_tb                       [edge 98800 slot 1 c 1] host frame slot 0 ['0000', '04cb', '0026', '4c07', '7d00', '8800'] != ref ['0000', '04cc', '
+MUT M34 KILLED d_inv02_each_field | ERROR    cocotb.c9_tb                       [edge 197153 slot 2 c 2] bus 8001 != ref ['0x8801', '0x8801', '0x8801', '0x8801'] (ui 0d, lag None)
+MUT M35 KILLED d_frm04_overrun | ERROR    cocotb.c9_tb                       [edge 199533 slot 5 c 2] bus 8004 != ref ['0xc004', '0xc004', '0xc004', '0xc004'] (ui 05, lag None)
+MUT M36 KILLED d_frm04_overrun | ERROR    cocotb.c9_tb                       [edge 199533 slot 5 c 2] bus 8004 != ref ['0xc004', '0xc004', '0xc004', '0xc004'] (ui 05, lag None)
+MUT M31 KILLED d_dec01_golden_vectors | ERROR    cocotb.c9_tb                       [edge 297736 slot 129 c 2] host frame slot 128 ['0000', '0000', '0000', '00da', '0400', '8800'] != ref ['0000', '000
+MUT M37 KILLED d_cfg05_sequences | ERROR    cocotb.c9_tb                       [edge 1672272 slot 5 c 2] bus 3804 != ref ['0xf804', '0xf804', '0xf804', '0xf804'] (ui 05, lag None)
+MUT M39 KILLED s02_reset_pair_golden | ERROR    cocotb.c9_tb                       [edge 98803 slot 1 c 1] bus 0800 != ref ['0x8800', '0x8800', '0x8800', '0x8800'] (ui 0d, lag None)
+MUT M40 KILLED d_frm04_overrun | ERROR    cocotb.c9_tb                       [edge 199563 slot 5 c 4] bus 8004 != ref ['0xc004', '0xc004', '0x4', '0x4'] (ui 05, lag None)
+MUT M41 KILLED s02_reset_pair_golden | ERROR    cocotb.c9_tb                       [edge 98800 slot 1 c 1] host frame slot 0 ['0000', '0026', '04cc', '50d2', '7d00', '8800'] != ref ['0000', '04cc', '
+MUT M42 KILLED s02_reset_pair_golden | ERROR    cocotb.c9_tb                       [edge 98800 slot 1 c 1] host frame slot 0 ['0000', '04cc', '50d2', '0026', '7d00', '8800'] != ref ['0000', '04cc', '
+MUT M43 KILLED d_bus02_latency | ERROR    cocotb.c9_tb                       [edge 197168 slot 2 c 3] bus c801 != ref ['0xffff', '0x0', '0x0', '0x0'] (ui 07, lag None)
+MUT M44 KILLED d_bus03_debug | ERROR    cocotb.c9_tb                       [edge 197164 slot 2 c 3] bus ab01 != ref ['0x8301', '0x8301', '0x8301', '0xcb01'] (ui 85, lag None)
+MUT M45 KILLED s01_reset_idle | ERROR    cocotb.c9_tb                       [edge 1 slot -1 c 0] uio_oe = 0
+MUT M46 KILLED d_fs01_div_codes | ERROR    cocotb.c9_tb                       [edge 197134 slot 2 c 0] fs_clk dut=1 ref=0
+MUT M47 KILLED d_fs01_div_codes | ERROR    cocotb.c9_tb                       [edge 227343 slot 9 c 4] bus 2008 != ref ['0x8', '0x8', '0x8', '0x8'] (ui 45, lag None)
+MUT M48 KILLED d_fs01_div_codes | ERROR    cocotb.c9_tb                       [edge 502 slot 0 c 3] fs_clk dut=0 ref=1
+MUT M49 KILLED d_cfg02_shift | ERROR    cocotb.c9_tb                       [edge 198712 slot 4 c 0] trim dut=0 ref=7
+MUT M50 KILLED d_cfg02_shift | ERROR    cocotb.c9_tb                       [edge 201880 slot 8 c 0] short dut=1 ref=0
+MUT M51 KILLED d_cfg02_shift | ERROR    cocotb.c9_tb                       [edge 197183 slot 2 c 4] bus 0801 != ref ['0x2801', '0x2801', '0x2801', '0x2801'] (ui 05, lag None)
+MUT M52 KILLED d_cfg02_shift | ERROR    cocotb.c9_tb                       [edge 198712 slot 4 c 0] short dut=1 ref=0
+MUT M38 KILLED d_cfg05_sequences | ERROR    cocotb.c9_tb                       [edge 1672272 slot 5 c 2] bus 3804 != ref ['0xf804', '0xf804', '0xf804', '0xf804'] (ui 05, lag None)
+MUT M53 KILLED a_rst01_async_mid | ERROR    cocotb.c9_tb                       [edge 1 slot -1 c 0] X/Z on outputs uo=XXXXXXXX uio=XXXXXXXX oe=11111111
+MUT M54 KILLED a_rst01_async_mid | ERROR    cocotb.c9_tb                       [edge 17 slot -1 c 0] X/Z on outputs uo=XXXXXXXX uio=XXXXXXXX oe=11111111
+MUT M55 KILLED d_inv02_each_field | ERROR    cocotb.c9_tb                       [edge 241286 slot 42 c 7] short dut=1 ref=0
+MUT M57 KILLED s02_reset_pair_golden | ERROR    cocotb.c9_tb                       [edge 496 slot 0 c 3] dac_y dut=1 ref=0
+MUT M56 KILLED d_cfg05_sequences | ERROR    cocotb.c9_tb                       [edge 98802 slot 1 c 1] bus 8800 != ref ['0xa800', '0xa800', '0xa800', '0xa800'] (ui 0d, lag None)
+MUT M57b KILLED a_seq01_trace_ctl | ERROR    cocotb.c9_tb                       [edge 544 slot 0 c 5] dac_y dut=1 ref=0
+MUT W2 KILLED d_dec03_streams | ERROR    cocotb.c9_tb                       [edge 246328 slot 3 c 2] host frame slot 2 ['0000', '1000', 'ffff', 'f800', '7102', '8902'] != ref ['0000', '1000', 
+MUT W1 KILLED d_dec03_streams | ERROR    cocotb.c9_tb                       [edge 246328 slot 3 c 2] host frame slot 2 ['ffff', 'f000', '007f', 'f800', '7102', '8902'] != ref ['0000', '1000', 
+MUT M58 KILLED s01_reset_idle | ERROR    cocotb.c9_tb                       [edge 80 slot -1 c 0] fs_clk dut=0 ref=1
+MUT M60 KILLED s01_reset_idle | ERROR    cocotb.c9_tb                       [edge 1 slot -1 c 0] rst_analog dut=0 ref=1
+MUT M61 KILLED a_seq01_trace_ctl | ERROR    cocotb.c9_tb                       [edge 568 slot 0 c 6] bit_valid dut=0 ref=1
+MUT M59 KILLED d_dec01_golden_vectors | ERROR    cocotb.c9_tb                       [edge 98801 slot 1 c 1] bus a801 != ref ['0xa800', '0xa800', '0xa800', '0xa800'] (ui 0d, lag None)
+MUT M62 KILLED d_fs01_div_codes | ERROR    cocotb.c9_tb                       [edge 40 slot -1 c 0] fs_clk dut=0 ref=1
+MUT M63 KILLED d_fs01_div_codes | ERROR    cocotb.c9_tb                       [edge 197134 slot 2 c 0] fs_clk dut=1 ref=0
+MUT M65 KILLED d_hold01_len | ERROR    cocotb.c9_tb                       [edge 280 slot -1 c 0] rst_analog dut=0 ref=1
+MUT M66 KILLED d_hold02_bias_late | ERROR    cocotb.c9_tb                       [edge 1109 slot -1 c 0] rst_analog dut=0 ref=1
+MUT M67 KILLED d_hold03_glitch | ERROR    cocotb.c9_tb                       [edge 635 slot 0 c 2] rst_analog dut=1 ref=0
+MUT M67b KILLED d_hold03_glitch | ERROR    cocotb.c9_tb                       [edge 635 slot 0 c 2] rst_analog dut=1 ref=0
+MUT M68 KILLED d_hold04_cfg_sticky | ERROR    cocotb.c9_tb                       [edge 364 slot 0 c 7] rst_analog dut=1 ref=0
+MUT M71 KILLED d_hold05_d88 | ERROR    cocotb.c9_tb                       [edge 472 slot 0 c 0] rst_analog dut=0 ref=1
+MUT M72 KILLED d_hold01_len | ERROR    cocotb.c9_tb                       [edge 472 slot 0 c 2] rst_analog dut=1 ref=0
+MUT M73 KILLED d_hold05_d88 | ERROR    cocotb.c9_tb                       [edge 496 slot 0 c 1] rst_analog dut=0 ref=1
+MUT M74 KILLED d_hold05_d88 | ERROR    cocotb.c9_tb                       [edge 1554 slot 0 c 2] rst_analog dut=1 ref=0
+MUT M69 KILLED d_hold02_bias_late | ERROR    cocotb.c9_tb                       [edge 472 slot -1 c 0] rst_analog dut=0 ref=1
+MUT M70 KILLED d_hold01_len | ERROR    cocotb.c9_tb                       [edge 88 slot -1 c 0] rst_analog dut=0 ref=1
+MUT O01 KILLED d_ovl01_sequences | ERROR    cocotb.c9_tb                       [edge 199505 slot 5 c 0] bus 8904 != ref ['0x803', '0x803', '0x8804', '0x8804'] (ui 05, lag None)
+MUT O02 KILLED d_ovl01_sequences | ERROR    cocotb.c9_tb                       [edge 201089 slot 7 c 0] bus 8806 != ref ['0x805', '0x805', '0x8906', '0x8906'] (ui 05, lag None)
+MUT O03 KILLED d_ovl01_sequences | ERROR    cocotb.c9_tb                       [edge 201905 slot 8 c 2] host frame slot 7 ['ffff', 'ffee', 'ffff', 'fdec', 'c807', '8807'] != ref ['ffff', 'ffee', 
+MUT O04 KILLED d_ovl01_sequences | ERROR    cocotb.c9_tb                       [edge 200897 slot 6 c 50] bus 0905 != ref ['0x805', '0x805', '0x805', '0x805'] (ui 05, lag None)
+MUT O05 KILLED d_ovl01_sequences | ERROR    cocotb.c9_tb                       [edge 611971 slot 6 c 0] bus 8905 != ref ['0x904', '0x904', '0x8805', '0x8805'] (ui 05, lag None)
+MUT O06 KILLED d_ovl01_sequences | ERROR    cocotb.c9_tb                       [edge 406926 slot 5 c 0] bus 8804 != ref ['0x803', '0x803', '0x8904', '0x8904'] (ui 05, lag None)
+MUT O07 KILLED d_ovl01_sequences | ERROR    cocotb.c9_tb                       [edge 611179 slot 5 c 0] bus 8804 != ref ['0x803', '0x803', '0x8904', '0x8904'] (ui 05, lag None)
+MUT O08 KILLED d_ovl01_sequences | ERROR    cocotb.c9_tb                       [edge 2388350 slot 8 c 0] bus 8907 != ref ['0x806', '0x806', '0x8807', '0x8807'] (ui 05, lag None)
+MUT O09 KILLED d_ovl01_sequences | ERROR    cocotb.c9_tb                       [edge 205049 slot 12 c 0] bus 880b != ref ['0x80a', '0x80a', '0x890b', '0x890b'] (ui 05, lag None)
+MUT O10 KILLED d_ovl01_sequences | ERROR    cocotb.c9_tb                       [edge 205841 slot 13 c 0] bus 890c != ref ['0x90b', '0x90b', '0x880c', '0x880c'] (ui 05, lag None)
+MUT O11 KILLED d_ovl01_sequences | ERROR    cocotb.c9_tb                       [edge 201089 slot 7 c 0] bus 8806 != ref ['0x805', '0x805', '0x8906', '0x8906'] (ui 05, lag None)
+MUT O12 KILLED d_ovl01_sequences | ERROR    cocotb.c9_tb                       [edge 98801 slot 1 c 1] host frame slot 0 ['ffff', 'ffe4', 'ffff', '1a74', '7c00', 'a800'] != ref ['ffff', 'ffe4', '
+MUT O13 KILLED d_ovl01_sequences | ERROR    cocotb.c9_tb                       [edge 201905 slot 8 c 2] host frame slot 7 ['ffff', 'ffee', 'ffff', 'fdec', 'ca07', '8807'] != ref ['ffff', 'ffee', 
+MUT O14 KILLED d_ovl01_sequences | ERROR    cocotb.c9_tb                       [edge 201089 slot 7 c 0] bus 8806 != ref ['0x805', '0x805', '0x8906', '0x8906'] (ui 05, lag None)
+MUT M12 SURVIVED  | 
+MUT S01 KILLED d_ovl02_status8 | ERROR    cocotb.c9_tb                       [edge 201089 slot 7 c 0] bus 8806 != ref ['0x805', '0x805', '0x8906', '0x8906'] (ui 05, lag None)
+MUT S02 KILLED d_ovl02_status8 | ERROR    cocotb.c9_tb                       [edge 98802 slot 1 c 1] bus a900 != ref ['0xa800', '0xa800', '0xa800', '0xa800'] (ui 0d, lag None)
+MUT S03 KILLED d_ovl02_status8 | ERROR    cocotb.c9_tb                       [edge 201089 slot 7 c 0] bus 8806 != ref ['0x805', '0x805', '0x8906', '0x8906'] (ui 05, lag None)
+MUT S04 KILLED d_ovl02_status8 | ERROR    cocotb.c9_tb                       [edge 98802 slot 1 c 1] bus a900 != ref ['0xa800', '0xa800', '0xa800', '0xa800'] (ui 0d, lag None)
+MUT S05 KILLED d_ovl02_status8 | ERROR    cocotb.c9_tb                       [edge 98802 slot 1 c 1] bus a900 != ref ['0xa800', '0xa800', '0xa800', '0xa800'] (ui 0d, lag None)
+MUT S06 KILLED d_ovl02_status8 | ERROR    cocotb.c9_tb                       [edge 201118 slot 7 c 2] bus 0806 != ref ['0x8906', '0x8906', '0x906', '0x906'] (ui 05, lag None)
+MUT O15 KILLED s01_reset_idle | ERROR    cocotb.c9_tb                       [edge 494 slot 0 c 1] bus 0900 != ref ['0x800', '0x800', '0x800', '0x800'] (ui 05, lag None)
+MUT M64 SURVIVED  | 

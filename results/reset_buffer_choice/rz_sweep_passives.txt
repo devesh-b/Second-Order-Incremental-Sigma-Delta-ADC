@@ -1,0 +1,50 @@
+R tt 27 L=34.5: R = 100.36 kOhm
+R tt 27 L=69.0: R = 200.31 kOhm
+R tt 27 L=103.5: R = 300.26 kOhm
+R tt 27 L=138.0: R = 400.21 kOhm
+R ss -40 L=34.5: R = 111.42 kOhm
+R ss -40 L=69.0: R = 222.42 kOhm
+R ss -40 L=103.5: R = 333.43 kOhm
+R ss -40 L=138.0: R = 444.43 kOhm
+R ss 125 L=34.5: R = 88.55 kOhm
+R ss 125 L=69.0: R = 176.70 kOhm
+R ss 125 L=103.5: R = 264.84 kOhm
+R ss 125 L=138.0: R = 352.99 kOhm
+R ff -40 L=34.5: R = 111.42 kOhm
+R ff -40 L=69.0: R = 222.42 kOhm
+R ff -40 L=103.5: R = 333.43 kOhm
+R ff -40 L=138.0: R = 444.43 kOhm
+R ff 125 L=34.5: R = 88.55 kOhm
+R ff 125 L=69.0: R = 176.70 kOhm
+R ff 125 L=103.5: R = 264.84 kOhm
+R ff 125 L=138.0: R = 352.99 kOhm
+R tt -40 L=34.5: R = 111.42 kOhm
+R tt -40 L=69.0: R = 222.42 kOhm
+R tt -40 L=103.5: R = 333.43 kOhm
+R tt -40 L=138.0: R = 444.43 kOhm
+R tt 125 L=34.5: R = 88.55 kOhm
+R tt 125 L=69.0: R = 176.70 kOhm
+R tt 125 L=103.5: R = 264.84 kOhm
+R tt 125 L=138.0: R = 352.99 kOhm
+C tt 27 n=1:  ['Doing analysis at TEMP = 27.000000 and TNOM = 27.000000', '-im(i(va)) = 1.566035e-06']
+C tt 27 n=6:  ['Doing analysis at TEMP = 27.000000 and TNOM = 27.000000', '-im(i(va)) = 9.396211e-06']
+C tt 27 n=80:  ['Doing analysis at TEMP = 27.000000 and TNOM = 27.000000', '-im(i(va)) = 1.252828e-04']
+C ss -40 n=1:  ['Doing analysis at TEMP = -40.000000 and TNOM = 27.000000', '-im(i(va)) = 1.566035e-06']
+C ss -40 n=6:  ['Doing analysis at TEMP = -40.000000 and TNOM = 27.000000', '-im(i(va)) = 9.396211e-06']
+C ss -40 n=80:  ['Doing analysis at TEMP = -40.000000 and TNOM = 27.000000', '-im(i(va)) = 1.252828e-04']
+C ff 125 n=1:  ['Doing analysis at TEMP = 125.000000 and TNOM = 27.000000', '-im(i(va)) = 1.566035e-06']
+C ff 125 n=6:  ['Doing analysis at TEMP = 125.000000 and TNOM = 27.000000', '-im(i(va)) = 9.396211e-06']
+C ff 125 n=80:  ['Doing analysis at TEMP = 125.000000 and TNOM = 27.000000', '-im(i(va)) = 1.252828e-04']
+rp: 45 jobs (0 done)
+R 1 x L103.5: 300.261 kOhm
+R 3 x L34.5 series: 301.161 kOhm
+R 2 x L51.75 series: 300.736 kOhm
+R 1 x L34.5: 100.361 kOhm
+R 4 x L34.5 series: 401.564 kOhm
+R 4 x L34.5 series + 3 jumper-free (L138 single): 400.211 kOhm
+MIM 6 units W11 L9.35: 1.2744 pF
+MIM 6 units W11 L11.0: 1.4955 pF
+MIM 6 units W11 L12.65: 1.7165 pF
+rp: 9 jobs (36 done)
+sweep: 322 jobs (56 done)
+fail: 72 jobs (0 done)

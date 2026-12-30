@@ -1,0 +1,17 @@
+{
+ "source": "../../../../regr-local/fcrt2/out/U_ssm40_33_a1/gbc_nom_ota2-ota2_ss-40_N16_O0_boost_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.csv",
+ "window_us": [
+  108.0,
+  140.0
+ ],
+ "slots": 5,
+ "periods_per_slot": 20,
+ "floors": {
+  "i(vm1ibtp)": 1.0532877149605843e-05,
+  "i(vm1ibn)": 1.4041630248014688e-05,
+  "i(vm1ibp)": 8.45314024390446e-06
+ },
+ "missing": [
+  "i(vm1ivbl0)"
+ ]
+}

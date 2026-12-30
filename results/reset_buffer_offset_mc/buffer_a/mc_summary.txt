@@ -1,0 +1,4 @@
+tt boost: n=100 nominal(bench) +10.77 mean +10.64 sd 2.88 m-3s +2.0 m+3s +19.3 min +3.6 max +19.2 skew +0.33 q0.135%/99.865% n/a  deck-means [10.38, 10.77, 10.79, 10.61]
+ss boost: n=100 nominal(bench) -13.82 mean -14.50 sd 2.60 m-3s -22.3 m+3s -6.7 min -22.1 max -7.9 skew +0.09 q0.135%/99.865% n/a  deck-means [-15.28, -14.37, -14.38, -13.97]
+ff boost: n=100 nominal(bench) +50.69 mean +50.55 sd 3.72 m-3s +39.4 m+3s +61.7 min +41.5 max +60.5 skew +0.03 q0.135%/99.865% n/a  deck-means [50.75, 50.61, 50.59, 50.24]
+ss base: n=100 nominal(bench) -10.06 mean -10.18 sd 3.43 m-3s -20.5 m+3s +0.1 min -17.7 max -2.1 skew -0.05 q0.135%/99.865% n/a  deck-means [-10.32, -11.0, -10.7, -8.69]

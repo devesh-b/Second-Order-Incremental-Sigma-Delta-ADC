@@ -1,0 +1,3 @@
+PASS PAIR base: down post-edge vs up pre-edge (limits 1e-2 currents / 5e-3 voltages: scorer choice) : i(vm1ibtp) 4.3e-04; i(vm1ibn) 8.5e-04; i(vm1ibp) 4.3e-04; i(vm1ivbl0) 4.3e-04; v(b1_ivbpc) 4.9e-04; v(b1_ivbnc) 7.6e-04; v(xota1.gbk) 1.1e-08
+PASS PAIR boost: up post-edge vs down pre-edge (limits 1e-2 currents / 5e-3 voltages: scorer choice) : i(vm1ibtp) 1.1e-03; i(vm1ibn) 1.4e-03; i(vm1ibp) 1.0e-03; i(vm1ivbl0) 1.0e-03; v(b1_ivbpc) 5.5e-04; v(b1_ivbnc) 6.0e-04; v(xota1.gbk) 5.5e-04
+PAIR_SCORE PASS

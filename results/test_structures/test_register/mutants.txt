@@ -1,0 +1,37 @@
+# id|exact unique source text|replacement   (single-line mutations of cz_test.v)
+M01_tsel_stuck0|(tsel == 3'd1) ? shift[15] :|(1'b0) ? shift[15] :
+M02_loop_wrong_bit|(tsel == 3'd1) ? shift[15] :|(tsel == 3'd1) ? shift[14] :
+M03_tog_wrong_bit|(tsel == 3'd2) ? cnt[TOG_K-1] :|(tsel == 3'd2) ? cnt[TOG_K-2] :
+M04_ring_for_ovl|(tsel == 3'd4) ? ovl_flag : y_raw;|(tsel == 3'd4) ? ring_div : y_raw;
+M05_code3_ovl|(tsel == 3'd3) ? ring_div :|(tsel == 3'd3) ? ovl_flag :
+M06_default_inverted|(tsel == 3'd4) ? ovl_flag : y_raw;|(tsel == 3'd4) ? ovl_flag : ~y_raw;
+M07_reserved_ovl|(tsel == 3'd4) ? ovl_flag : y_raw;|(tsel >= 3'd4) ? ovl_flag : y_raw;
+M08_act_reset_ones|shift <= 16'd0; act <= 16'd0;|shift <= 16'd0; act <= 16'hFFFF;
+M09_shift_reset_ones|shift <= 16'd0; act <= 16'd0;|shift <= 16'hFFFF; act <= 16'd0;
+M10_shift_lsb_first|if (ck_rise) shift <= {shift[14:0], dt2};|if (ck_rise) shift <= {dt2, shift[15:1]};
+M11_shift_on_fall|wire ck_rise = ck2 & ~ck_p;|wire ck_rise = ~ck2 & ck_p;
+M12_ld_on_fall|wire ld_rise = ld2 & ~ld_p;|wire ld_rise = ~ld2 & ld_p;
+M13_ld_always|if (ld_rise) act   <= shift;|act <= shift;
+M14_no_gate_bias|wire gate_ok = bias_ok & bs2 & rr3;|wire gate_ok = bs2 & rr3;
+M15_no_gate_bs|wire gate_ok = bias_ok & bs2 & rr3;|wire gate_ok = bias_ok & rr3;
+M16_no_gate_rr|wire gate_ok = bias_ok & bs2 & rr3;|wire gate_ok = bias_ok & bs2;
+M17_amon0_field|assign amon0_sel_o = act[5:3] & {3{gate_ok}};|assign amon0_sel_o = act[6:4] & {3{gate_ok}};
+M18_amon1_field|assign amon1_sel_o = act[8:6] & {3{gate_ok}};|assign amon1_sel_o = act[9:7] & {3{gate_ok}};
+M19_ring_field|assign ring_en_o   = act[9] & gate_ok;|assign ring_en_o   = act[10] & gate_ok;
+M20_amon0_ungated|assign amon0_sel_o = act[5:3] & {3{gate_ok}};|assign amon0_sel_o = act[5:3];
+M21_ring_ungated|assign ring_en_o   = act[9] & gate_ok;|assign ring_en_o   = act[9];
+M22_tstq_shift|assign tst_q       = act;|assign tst_q       = shift;
+M23_dat_nosync|if (ck_rise) shift <= {shift[14:0], dt2};|if (ck_rise) shift <= {shift[14:0], tst_dat};
+M24_cnt_record|cnt <= cnt + 1'b1;|cnt <= cnt;
+M25_tsel_bits|wire [2:0] tsel = act[2:0];|wire [2:0] tsel = act[3:1];
+# --- D130 review additions (N01-N05 real survivors of phase 1; N10/N11 became meaningful with C1/C3) + C3/C4 mutants
+N01_ld_level|if (ld_rise) act   <= shift;|if (ld2) act   <= shift;
+N02_ck_1ff|wire ck_rise = ck2 & ~ck_p;|wire ck_rise = ck1 & ~ck2;
+N03_ld_1ff|wire ld_rise = ld2 & ~ld_p;|wire ld_rise = ld1 & ~ld2;
+N04_dat_1ff|dt1 <= tst_dat; dt2 <= dt1;|dt1 <= tst_dat; dt2 <= tst_dat;
+N05_cnt_reset_ones|cnt <= {TOG_K{1'b0}};|cnt <= {TOG_K{1'b1}};
+N10_tog_inverted|(tsel == 3'd2) ? cnt[TOG_K-1] :|(tsel == 3'd2) ? ~cnt[TOG_K-1] :
+N11_shift_blocked_by_ld|if (ck_rise) shift <= {shift[14:0], dt2};|if (ck_rise & ~ld2) shift <= {shift[14:0], dt2};
+N20_cnt_ungated|if (tsel == 3'd2) cnt <= cnt + 1'b1;|cnt <= cnt + 1'b1;
+N21_async_release|wire rsq = rs;|wire rsq = rst_n;
+N22_cnt_gate_tsel1|if (tsel == 3'd2) cnt <= cnt + 1'b1;|if (tsel == 3'd1) cnt <= cnt + 1'b1;

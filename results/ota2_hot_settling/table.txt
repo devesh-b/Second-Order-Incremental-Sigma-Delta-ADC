@@ -1,0 +1,45 @@
+== repaired bench (rstb low for 2T at start), rows; * = REJECT
+tree corner mode   eps  kick_cm  coup1  coup2 | eps_ota1  sr_tran  valid
+T0 tt/27/3.3   base   0.000725   0.00299  2.45e-07  1.87e-06 | 0.00019 1.33e+07 True
+T1 tt/27/3.3   base   0.000725   0.00313  2.45e-07  1.87e-06 | 0.00019 1.33e+07 True
+T0 tt/27/3.3   boost  0.000343   0.00268  2.45e-07  1.86e-06 | 9.3e-05 2.69e+07 True
+T1 tt/27/3.3   boost  0.000343    0.0029  2.65e-07  1.85e-06 | 9.3e-05 2.69e+07 True
+T0 ss/125/3.0  base   0.000612   0.00278  5.31e-07  7.36e-06 | 0.00019 1.3e+07 True
+T1 ss/125/3.0  base   0.000612   0.00298  5.51e-07  7.35e-06 | 0.00019 1.3e+07 True
+T0 ss/125/3.0  boost  0.000175    0.0029  5.31e-07  8.71e-06 | 9.3e-05 2.6e+07 True
+T1 ss/125/3.0  boost  0.000174   0.00279   5.1e-07   8.7e-06 | 9.3e-05 2.6e+07 True
+T0 fs/125/3.0  base   0.000457   0.00269  5.31e-07  8.21e-06 | 0.00019 1.33e+07 True
+T1 fs/125/3.0  base   0.000457   0.00289  5.31e-07   8.2e-06 | 0.00019 1.33e+07 True
+T0 fs/125/3.0  boost  1.44e-05   0.00233  5.31e-07  9.25e-06 | 9.3e-05 2.63e+07 True
+T1 fs/125/3.0  boost   1.4e-05   0.00268  5.51e-07  9.25e-06 | 9.3e-05 2.63e+07 True
+T0 sf/125/3.0  base   0.000702   0.00287   4.9e-07  3.91e-06 | 0.00019 1.29e+07 True
+T1 sf/125/3.0  base   0.000702   0.00303  4.69e-07   3.9e-06 | 0.00019 1.29e+07 True
+T0 sf/125/3.0  boost  0.000284   0.00315  5.31e-07  4.76e-06 | 9.3e-05 2.64e+07 True
+T1 sf/125/3.0  boost  0.000284   0.00306  5.31e-07  4.76e-06 | 9.3e-05 2.59e+07 True
+T0 ff/125/3.6  base   0.000629   0.00274  5.51e-07  4.52e-06 | 0.00019 1.34e+07 True
+T1 ff/125/3.6  base   0.000629     0.003  5.31e-07  4.51e-06 | 0.00019 1.34e+07 True
+T0 ff/125/3.6  boost  0.000179   0.00213  5.71e-07  5.65e-06 | 9.3e-05 2.67e+07 True
+T1 ff/125/3.6  boost  0.000179   0.00256  5.51e-07  5.66e-06 | 9.3e-05 2.67e+07 True
+
+== must-fail copies on T1, repaired bench
+M_T1_cc_div4_c0_b1 eps=0.000374 kick_cm=0.013* coup1=2.24e-07 coup2=1.34e-07 valid True
+M_T1_cc_div4_c3_b0 eps=0.000691 kick_cm=0.00884 coup1=4.9e-07 coup2=2.1e-06 valid True
+M_T1_cc_div4_c6_b0 eps=0.000738 kick_cm=0.0101* coup1=4.9e-07 coup2=9.02e-07 valid True
+M_T1_cl4_c0_b1 eps=0.000343 kick_cm=0.0029 coup1=2.45e-07 coup2=1.86e-06 valid True
+M_T1_cl4_c6_b1 eps=0.000179 kick_cm=0.00256 coup1=5.51e-07 coup2=5.66e-06 valid True
+M_T1_cm_open_c0_b1 eps=0.000346 kick_cm=0.403* coup1=2.04e-07 coup2=5.8e-07 valid True
+M_T1_cm_open_c3_b0 eps=0.000544 kick_cm=0.23* coup1=3.67e-07 coup2=2e-05 valid True
+M_T1_cm_open_c6_b0 eps=0.0014 kick_cm=0.112* coup1=9.18e-07 coup2=6.72e-05 valid True
+M_T1_int_off_c0_b1 eps=0.000343 kick_cm=0.000548 coup1=2.45e-07 coup2=1.94e-06 valid True
+M_T1_int_off_c3_b0 eps=0.000457 kick_cm=0.000506 coup1=5.1e-07 coup2=8.36e-06 valid True
+M_T1_int_off_c6_b0 eps=0.000629 kick_cm=0.000555 coup1=5.31e-07 coup2=4.64e-06 valid True
+M_T1_kb_c0_b1 eps=0.000343 kick_cm=0.0029 coup1=5.46e-05* coup2=0.00354* valid True
+M_T1_kb_c3_b0 eps=0.000457 kick_cm=0.00287 coup1=6.84e-05* coup2=0.0085* valid True
+M_T1_kb_c6_b0 eps=0.000629 kick_cm=0.00299 coup1=6.51e-05* coup2=0.00774* valid True
+M_T1_nc_short_c0_b1 eps=8.22e-05 kick_cm=0.0028 coup1=1.63e-07 coup2=7.54e-06 valid True
+M_T1_nc_short_c3_b0 eps=0.000767 kick_cm=0.00277 coup1=1.43e-07 coup2=9.85e-05 valid True
+M_T1_nc_short_c6_b0 eps=0.000686 kick_cm=0.00284 coup1=1.84e-07 coup2=0.000101 valid True
+M_T1_tail_half_c0_b1 eps=0.277* kick_cm=0.00482 coup1=1.84e-07 coup2=0.00347* valid True
+M_T1_tail_half_c3_b0 eps=0.277* kick_cm=0.00376 coup1=3.47e-07 coup2=0.00227* valid True
+M_T1_tail_half_c6_b0 eps=0.277* kick_cm=0.00316 coup1=3.06e-07 coup2=0.00265* valid True
+M_T1_vocmm03_c0_b0 eps=0.000725 kick_cm=0.00313 coup1=2.45e-07 coup2=1.87e-06 valid True

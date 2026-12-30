@@ -1,0 +1,44 @@
+# Gate B: cases run, 25-28 Dec 2026
+
+Gate B in-loop INL on the tier-1 loop deck (design/tier1/) with transistor OTAs: x1 = OTA1 transistor, OTA2 behavioural; x2 = both transistor.
+Bench: gateb_cur.py OUT [--x2] --mode MODE --opt OPT --n N --m 21 --corner CORNER --copy COPY [--part i/K] --deck-timeout 40000
+(wraps design/c1_ota1/c1b_gateb.py); score with score_gateb.py. corner = index into CORNERS9 of design/c1_ota1/revc_check.py (0 tt/27/3.3, 1 ss/-40/3.0, 2 ss/125/3.0, 3 fs/125/3.0); parts = whole run or K parts run one after the other.
+O1 / O2 / O3 are the solver-accuracy settings of the convergence rule (see the glossary).
+
+case                                  cfg  mode   corner N     opt  parts  copy    note
+n256_x2_boost_c3_O1                   x2   boost  3      256   O1   whole  nom     
+n256_x1_boost_c3_O1_sr95_pwhole       x1   boost  3      256   O1   whole  sr95    
+n1024_x1_boost_c3_O1_nom_pwhole       x1   boost  3      1024  O1   whole  nom     
+n1024_x2_prec_c0_O1_nom_p2            x2   prec   0      1024  O1   2      nom     
+n1024_x1_boost_c3_O2_nom_pwhole       x1   boost  3      1024  O2   whole  nom     
+n1024_x2_prec_c0_O2_nom_p3            x2   prec   0      1024  O2   3      nom     
+n1024_x1_boost_c3_O1_sr95_pwhole      x1   boost  3      1024  O1   whole  sr95    
+n256_x1_prec_c3_O1_srdeep_pwhole      x1   prec   3      256   O1   whole  srdeep  
+n1024_x1_prec_c3_O1_nom_p2            x1   prec   3      1024  O1   2      nom     
+n1024_x1_prec_c3_O2_nom_p3            x1   prec   3      1024  O2   3      nom     
+n1024_x2_boost_c3_O1_nom_pwhole       x2   boost  3      1024  O1   whole  nom     
+n1024_x2_boost_c3_O2_nom_pwhole       x2   boost  3      1024  O2   whole  nom     
+n1024_x2_prec_c3_O1_nom_p2            x2   prec   3      1024  O1   2      nom     
+n1024_x2_prec_c3_O2_nom_p3            x2   prec   3      1024  O2   3      nom     
+n1024_x1_boost_c1_O1_nom_pwhole       x1   boost  1      1024  O1   whole  nom     
+n1024_x1_boost_c1_O2_nom_pwhole       x1   boost  1      1024  O2   whole  nom     
+n1024_x1_prec_c1_O1_nom_p2            x1   prec   1      1024  O1   2      nom     
+n1024_x1_prec_c1_O2_nom_p3            x1   prec   1      1024  O2   3      nom     
+n1024_x2_boost_c1_O1_nom_pwhole       x2   boost  1      1024  O1   whole  nom     
+n1024_x2_boost_c1_O2_nom_pwhole       x2   boost  1      1024  O2   whole  nom     
+n1024_x2_prec_c1_O1_nom_p2            x2   prec   1      1024  O1   2      nom     
+n1024_x2_prec_c1_O2_nom_p3            x2   prec   1      1024  O2   3      nom     
+n1024_x1_boost_c2_O1_nom_pwhole       x1   boost  2      1024  O1   whole  nom     
+n1024_x1_boost_c2_O2_nom_pwhole       x1   boost  2      1024  O2   whole  nom     
+n1024_x1_prec_c2_O1_nom_p2            x1   prec   2      1024  O1   2      nom     
+n1024_x1_prec_c2_O2_nom_p3            x1   prec   2      1024  O2   3      nom     
+n1024_x2_boost_c2_O1_nom_pwhole       x2   boost  2      1024  O1   whole  nom     
+n1024_x2_boost_c2_O2_nom_pwhole       x2   boost  2      1024  O2   whole  nom     
+n1024_x2_prec_c2_O1_nom_p2            x2   prec   2      1024  O1   2      nom     
+n1024_x2_prec_c2_O2_nom_p3            x2   prec   2      1024  O2   3      nom     
+n1024_x1_boost_c0_O1_nom_pwhole       x1   boost  0      1024  O1   whole  nom     
+n1024_x1_boost_c0_O2_nom_pwhole       x1   boost  0      1024  O2   whole  nom     
+n1024_x2_boost_c0_O1_nom_pwhole       x2   boost  0      1024  O1   whole  nom     
+n1024_x2_boost_c0_O2_nom_pwhole       x2   boost  0      1024  O2   whole  nom     
+n1024_x1_prec_c0_O1_nom_p2            x1   prec   0      1024  O1   2      nom     
+n1024_x1_prec_c0_O2_nom_p3            x1   prec   0      1024  O2   3      nom     

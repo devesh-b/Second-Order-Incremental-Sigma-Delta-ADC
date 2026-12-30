@@ -1,0 +1,8 @@
+nominal:   Of those cells 1016 are proven and 0 are unproven. rc-asserts-err=0
+mut1:   Of those cells 1016 are proven and 1 are unproven. 1 err
+mut2:   Of those cells 1015 are proven and 1 are unproven. 1 err
+mut3:   Of those cells 1015 are proven and 1 are unproven. 1 err
+mut4:   Of those cells 990 are proven and 26 are unproven. 1 err
+mut5:   Of those cells 1015 are proven and 1 are unproven. 1 err
+mut6:   Of those cells 1015 are proven and 1 are unproven. 1 err
+mut7:   Of those cells 1015 are proven and 2 are unproven. 1 err

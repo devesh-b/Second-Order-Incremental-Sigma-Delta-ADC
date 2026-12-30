@@ -1,0 +1,2 @@
+SBY bmc_rl1 rc=0 SBY  4:22:14 [c9_props_bmc_rl1] DONE (PASS, rc=0) covers_reached=0
+SBY cover_rl1(q6) STOPPED by me (same as q5: timeout, see q5)

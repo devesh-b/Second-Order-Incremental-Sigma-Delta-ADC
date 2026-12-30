@@ -1,0 +1,7 @@
+cz_pw0-10m-tog_ff_125_3.6_none     ACCEPT      {'PU': True, 'stress': True} final uA ibtp 2.277 ibp 1.408 ivbl0 0.469 ibn 2.997 t_in 5.85 ms bare 5.85 ms 
+cz_pw0-10m-tog_ff_125_3_none       ACCEPT      {'PU': True, 'stress': True} final uA ibtp 2.276 ibp 1.408 ivbl0 0.469 ibn 2.996 t_in 7.03 ms bare 7.03 ms 
+cz_pw0-10m-tog_ss_-40_3_none       ACCEPT      {'PU': True, 'stress': True} final uA ibtp 2.240 ibp 1.397 ivbl0 0.465 ibn 2.984 t_in 8.96 ms bare 8.96 ms 
+cz_pw0-1m-tog_ff_125_3.6_none      REJECT     no data: Command '['ngspice', '-b', '/foss/designs/tt-sd/regr-local/nextsims/out/c6pu/cz_pw0-1m-tog_ff_125_3.6_none_z.cir']' timed out after 5400 seconds {}   
+cz_pw0-1m-tog_ff_125_3.6_swapsel   REJECT     no data: z: transient stopped at 0.000170214 s of 0.016584 {}   
+cz_pw0-1m-tog_ss_-40_3_none        ACCEPT      {'PU': True, 'stress': True} final uA ibtp 2.240 ibp 1.397 ivbl0 0.465 ibn 2.984 t_in 0.89 ms bare 0.89 ms 
+cz_pw0-1m-tog_tt_27_3.3_none       ACCEPT      {'PU': True, 'stress': True} final uA ibtp 2.321 ibp 1.440 ivbl0 0.480 ibn 3.080 t_in 0.74 ms bare 0.74 ms 

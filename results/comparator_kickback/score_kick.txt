@@ -1,0 +1,17 @@
+deck                       peak mV (max of 2)  recovered mV (max of 2)  verdict
+one_chk_rec02                 1.818          0.445   ok   bench {'T5': 'REJECT'}
+one_ff+125_198_asym           3.097          0.512   OVER   bench {'T5': 'REJECT'}
+one_ff-40_198_asym            2.790          0.464   ok   bench {'T5': 'ACCEPT'}
+one_fs+125_198_asym           4.083          0.552   OVER   bench {'T5': 'REJECT'}
+one_fs-40_162_asym            2.399          0.447   ok   bench {'T5': 'ACCEPT'}
+one_sf+125_198_asym           2.600          0.509   OVER   bench {'T5': 'REJECT'}
+one_sf-40_162_asym            1.697          0.433   ok   bench {'T5': 'ACCEPT'}
+one_ss+125_162_asym           2.251          0.508   OVER   bench {'T5': 'REJECT'}
+one_ss-40_162_asym            1.818          0.445   ok   bench {'T5': 'ACCEPT'}
+one_ss40_asym                 1.818          0.445   ok   bench {'T5': 'ACCEPT'}
+one_ss40_asym10               8.926          1.309   OVER   bench {'T5': 'REJECT'}
+one_ss40_asym_r10c1           3.387          0.833   OVER   bench {'T5': 'REJECT'}
+one_ss40_asym_r6              2.049          0.523   OVER   bench {'T5': 'REJECT'}
+one_ss40_asym_r75             2.549          0.639   OVER   bench {'T5': 'REJECT'}
+one_tt+27_180_asym            2.595          0.487   ok   bench {'T5': 'ACCEPT'}
+MUST-FAIL one_chk_rec02: REJECT (good)

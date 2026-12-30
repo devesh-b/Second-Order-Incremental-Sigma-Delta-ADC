@@ -1,0 +1,214 @@
+BASE (before, 7620afa): toggle points 1978, hit 1883 (95.20 %), never hit 95
+NEW (after, with rl): toggle points 1996, hit 1901 (95.24 %), never hit 95
+
+signals of interest (rise 0->1 count / fall 1->0 count) in NEW; BASE value (n/a = point does not exist before the change):
+  c9_cfg.act[13]        NEW rise 72 fall 72   BASE rise n/a fall n/a   [c9_tb.u_wrap.u_core.u_cfg]
+  c9_cfg.act_n[13]      NEW rise 72 fall 72   BASE rise n/a fall n/a   [c9_tb.u_wrap.u_core.u_cfg]
+  c9_cfg.rl_n           NEW rise 72 fall 72   BASE rise n/a fall n/a   [c9_tb.u_wrap.u_core.u_cfg]
+  c9_cfg.shadow[13]     NEW rise 76 fall 76   BASE rise n/a fall n/a   [c9_tb.u_wrap.u_core.u_cfg]
+  c9_cfg.shadow_n[13]   NEW rise 76 fall 76   BASE rise n/a fall n/a   [c9_tb.u_wrap.u_core.u_cfg]
+  c9_cfg.shift[13]      NEW rise 117 fall 117   BASE rise 7 fall 7   [c9_tb.u_wrap.u_core.u_cfg]
+  c9_cfg.shift_eff[13]  NEW rise 117 fall 117   BASE rise n/a fall n/a   [c9_tb.u_wrap.u_core.u_cfg]
+  sd_adc_c9__P4_B2.act[13]        NEW rise 72 fall 72   BASE rise n/a fall n/a   [c9_tb.u_wrap.u_core]
+  sd_adc_c9__P4_B2.rl_n           NEW rise 72 fall 72   BASE rise n/a fall n/a   [c9_tb.u_wrap.u_core]
+  c9_seq__P4_B2.rl_n           NEW rise 72 fall 72   BASE rise n/a fall n/a   [c9_tb.u_wrap.u_core.u_seq]
+  c9_seq__P4_B2.w4             NEW rise 103 fall 103   BASE rise 47 fall 47   [c9_tb.u_wrap.u_core.u_seq]
+
+NEW toggle points never hit (count 0), RTL files only:
+   tt_um_sd_adc_c9 uio_in[0] 0->1
+   tt_um_sd_adc_c9 uio_in[0] 1->0
+   tt_um_sd_adc_c9 uio_in[1] 0->1
+   tt_um_sd_adc_c9 uio_in[1] 1->0
+   tt_um_sd_adc_c9 uio_in[2] 0->1
+   tt_um_sd_adc_c9 uio_in[2] 1->0
+   tt_um_sd_adc_c9 uio_in[3] 0->1
+   tt_um_sd_adc_c9 uio_in[3] 1->0
+   tt_um_sd_adc_c9 uio_in[4] 0->1
+   tt_um_sd_adc_c9 uio_in[4] 1->0
+   tt_um_sd_adc_c9 uio_in[5] 0->1
+   tt_um_sd_adc_c9 uio_in[5] 1->0
+   tt_um_sd_adc_c9 uio_in[6] 0->1
+   tt_um_sd_adc_c9 uio_in[6] 1->0
+   tt_um_sd_adc_c9 uio_in[7] 0->1
+   tt_um_sd_adc_c9 uio_in[7] 1->0
+   tt_um_sd_adc_c9 uio_oe[0] 1->0
+   tt_um_sd_adc_c9 uio_oe[1] 1->0
+   tt_um_sd_adc_c9 uio_oe[2] 1->0
+   tt_um_sd_adc_c9 uio_oe[3] 1->0
+   tt_um_sd_adc_c9 uio_oe[4] 1->0
+   tt_um_sd_adc_c9 uio_oe[5] 1->0
+   tt_um_sd_adc_c9 uio_oe[6] 1->0
+   tt_um_sd_adc_c9 uio_oe[7] 1->0
+   tt_um_sd_adc_c9 ena 1->0
+   sd_adc_c9__P4_B2 hold_acc1[0] 0->1
+   sd_adc_c9__P4_B2 hold_acc1[0] 1->0
+   sd_adc_c9__P4_B2 hold_acc2[0] 0->1
+   sd_adc_c9__P4_B2 hold_acc2[0] 1->0
+   c9_dec hold_acc1[0] 0->1
+   c9_dec hold_acc1[0] 1->0
+   c9_dec hold_acc2[0] 0->1
+   c9_dec hold_acc2[0] 1->0
+   c9_dec h1[0] 0->1
+   c9_dec h1[0] 1->0
+   c9_dec h2[0] 0->1
+   c9_dec h2[0] 1->0
+   c9_fsdiv tc_fs[0] 0->1
+   c9_fsdiv tc_fs[0] 1->0
+   c9_fsdiv tc_fs[1] 1->0
+   c9_fsdiv tc_half[0] 0->1
+   c9_fsdiv tc_half[0] 1->0
+   c9_fsdiv tc_half[7] 0->1
+   c9_fsdiv tc_half[7] 1->0
+   c9_fsdiv fs_c[0] 0->1
+   c9_fsdiv fs_c[0] 1->0
+   c9_fsdiv fs_c[1] 1->0
+   c9_fsdiv half_c[0] 0->1
+   c9_fsdiv half_c[0] 1->0
+   c9_fsdiv half_c[7] 0->1
+   c9_fsdiv half_c[7] 1->0
+   c9_rdbus hold_acc1[0] 0->1
+   c9_rdbus hold_acc1[0] 1->0
+   c9_rdbus hold_acc2[0] 0->1
+   c9_rdbus hold_acc2[0] 1->0
+   c9_seq__P4_B2 c_last[0] 1->0
+   c9_seq__P4_B2 c_last[11] 0->1
+   c9_seq__P4_B2 c_last[11] 1->0
+   c9_seq__P4_B2 c_last[2] 0->1
+   c9_seq__P4_B2 c_last[2] 1->0
+   c9_seq__P4_B2 c_last[3] 0->1
+   c9_seq__P4_B2 c_last[3] 1->0
+   c9_seq__P4_B2 c_last[4] 0->1
+   c9_seq__P4_B2 c_last[4] 1->0
+   c9_seq__P4_B2 c_last[5] 0->1
+   c9_seq__P4_B2 c_last[5] 1->0
+   c9_seq__P4_B2 c_last[7] 0->1
+   c9_seq__P4_B2 c_last[7] 1->0
+   c9_seq__P4_B2 c_last[9] 0->1
+   c9_seq__P4_B2 c_last[9] 1->0
+   c9_tb uio_oe[0] 1->0
+   c9_tb uio_oe[1] 1->0
+   c9_tb uio_oe[2] 1->0
+   c9_tb uio_oe[3] 1->0
+   c9_tb uio_oe[4] 1->0
+   c9_tb uio_oe[5] 1->0
+   c9_tb uio_oe[6] 1->0
+   c9_tb uio_oe[7] 1->0
+   c9_tb ena 1->0
+   c9_tb uio_in[0] 0->1
+   c9_tb uio_in[0] 1->0
+   c9_tb uio_in[1] 0->1
+   c9_tb uio_in[1] 1->0
+   c9_tb uio_in[2] 0->1
+   c9_tb uio_in[2] 1->0
+   c9_tb uio_in[3] 0->1
+   c9_tb uio_in[3] 1->0
+   c9_tb uio_in[4] 0->1
+   c9_tb uio_in[4] 1->0
+   c9_tb uio_in[5] 0->1
+   c9_tb uio_in[5] 1->0
+   c9_tb uio_in[6] 0->1
+   c9_tb uio_in[6] 1->0
+   c9_tb uio_in[7] 0->1
+   c9_tb uio_in[7] 1->0
+
+BASE toggle points never hit, RTL only:
+   tt_um_sd_adc_c9 uio_in[0] 0->1
+   tt_um_sd_adc_c9 uio_in[0] 1->0
+   tt_um_sd_adc_c9 uio_in[1] 0->1
+   tt_um_sd_adc_c9 uio_in[1] 1->0
+   tt_um_sd_adc_c9 uio_in[2] 0->1
+   tt_um_sd_adc_c9 uio_in[2] 1->0
+   tt_um_sd_adc_c9 uio_in[3] 0->1
+   tt_um_sd_adc_c9 uio_in[3] 1->0
+   tt_um_sd_adc_c9 uio_in[4] 0->1
+   tt_um_sd_adc_c9 uio_in[4] 1->0
+   tt_um_sd_adc_c9 uio_in[5] 0->1
+   tt_um_sd_adc_c9 uio_in[5] 1->0
+   tt_um_sd_adc_c9 uio_in[6] 0->1
+   tt_um_sd_adc_c9 uio_in[6] 1->0
+   tt_um_sd_adc_c9 uio_in[7] 0->1
+   tt_um_sd_adc_c9 uio_in[7] 1->0
+   tt_um_sd_adc_c9 uio_oe[0] 1->0
+   tt_um_sd_adc_c9 uio_oe[1] 1->0
+   tt_um_sd_adc_c9 uio_oe[2] 1->0
+   tt_um_sd_adc_c9 uio_oe[3] 1->0
+   tt_um_sd_adc_c9 uio_oe[4] 1->0
+   tt_um_sd_adc_c9 uio_oe[5] 1->0
+   tt_um_sd_adc_c9 uio_oe[6] 1->0
+   tt_um_sd_adc_c9 uio_oe[7] 1->0
+   tt_um_sd_adc_c9 ena 1->0
+   sd_adc_c9__P4_B2 hold_acc1[0] 0->1
+   sd_adc_c9__P4_B2 hold_acc1[0] 1->0
+   sd_adc_c9__P4_B2 hold_acc2[0] 0->1
+   sd_adc_c9__P4_B2 hold_acc2[0] 1->0
+   c9_dec hold_acc1[0] 0->1
+   c9_dec hold_acc1[0] 1->0
+   c9_dec hold_acc2[0] 0->1
+   c9_dec hold_acc2[0] 1->0
+   c9_dec h1[0] 0->1
+   c9_dec h1[0] 1->0
+   c9_dec h2[0] 0->1
+   c9_dec h2[0] 1->0
+   c9_fsdiv tc_fs[0] 0->1
+   c9_fsdiv tc_fs[0] 1->0
+   c9_fsdiv tc_fs[1] 1->0
+   c9_fsdiv tc_half[0] 0->1
+   c9_fsdiv tc_half[0] 1->0
+   c9_fsdiv tc_half[7] 0->1
+   c9_fsdiv tc_half[7] 1->0
+   c9_fsdiv fs_c[0] 0->1
+   c9_fsdiv fs_c[0] 1->0
+   c9_fsdiv fs_c[1] 1->0
+   c9_fsdiv half_c[0] 0->1
+   c9_fsdiv half_c[0] 1->0
+   c9_fsdiv half_c[7] 0->1
+   c9_fsdiv half_c[7] 1->0
+   c9_rdbus hold_acc1[0] 0->1
+   c9_rdbus hold_acc1[0] 1->0
+   c9_rdbus hold_acc2[0] 0->1
+   c9_rdbus hold_acc2[0] 1->0
+   c9_seq__P4_B2 c_last[0] 1->0
+   c9_seq__P4_B2 c_last[11] 0->1
+   c9_seq__P4_B2 c_last[11] 1->0
+   c9_seq__P4_B2 c_last[2] 0->1
+   c9_seq__P4_B2 c_last[2] 1->0
+   c9_seq__P4_B2 c_last[3] 0->1
+   c9_seq__P4_B2 c_last[3] 1->0
+   c9_seq__P4_B2 c_last[4] 0->1
+   c9_seq__P4_B2 c_last[4] 1->0
+   c9_seq__P4_B2 c_last[5] 0->1
+   c9_seq__P4_B2 c_last[5] 1->0
+   c9_seq__P4_B2 c_last[7] 0->1
+   c9_seq__P4_B2 c_last[7] 1->0
+   c9_seq__P4_B2 c_last[9] 0->1
+   c9_seq__P4_B2 c_last[9] 1->0
+   c9_tb uio_oe[0] 1->0
+   c9_tb uio_oe[1] 1->0
+   c9_tb uio_oe[2] 1->0
+   c9_tb uio_oe[3] 1->0
+   c9_tb uio_oe[4] 1->0
+   c9_tb uio_oe[5] 1->0
+   c9_tb uio_oe[6] 1->0
+   c9_tb uio_oe[7] 1->0
+   c9_tb ena 1->0
+   c9_tb uio_in[0] 0->1
+   c9_tb uio_in[0] 1->0
+   c9_tb uio_in[1] 0->1
+   c9_tb uio_in[1] 1->0
+   c9_tb uio_in[2] 0->1
+   c9_tb uio_in[2] 1->0
+   c9_tb uio_in[3] 0->1
+   c9_tb uio_in[3] 1->0
+   c9_tb uio_in[4] 0->1
+   c9_tb uio_in[4] 1->0
+   c9_tb uio_in[5] 0->1
+   c9_tb uio_in[5] 1->0
+   c9_tb uio_in[6] 0->1
+   c9_tb uio_in[6] 1->0
+   c9_tb uio_in[7] 0->1
+   c9_tb uio_in[7] 1->0
+
+NOTES (2026-12-23)
+- Source: Verilator coverage.dat of the full quick cocotb suite, seed 1: regr-local/c9rl/base (RTL 7620afa) and regr-local/c9rl/q3 (RTL e379ad4 logic). Produced by toggle_extract.py in the parent folder.
+- Why cov_new.txt / cov_base.txt show "COV toggle:" and "COV branch:" empty: the stock cov_merge.sh asks `verilator_coverage --filter-type toggle|branch` and greps a line containing "total"; for these .dat files that filter returns no matching summary line, so the field is blank. It is not that no toggle data exists: the .dat files hold toggle points (type tag "toggle", page v_toggle), counted here directly. Verilator has no separate "branch" type in these files (branches appear as line points), so the branch field has nothing to report.
+- Result: act[13] toggles 72 times each way, shadow[13] 76, shift[13] 117 (was 7 before: bit 13 of the shift register held the reserved bit), w4 103 (was 47), rl_n 72. All new bit-13 points are hit in both directions. The set of 95 never-hit toggle points is the same list before and after (inherited, e.g. hold_acc1[0], hold_acc2[0] always 0 for even N, fs-divider constants, c_last bits); the rl change adds no never-hit point.

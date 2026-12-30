@@ -1,0 +1,29 @@
+# new decks 38, pairs 703, rms r 0.197 (null 0.20 for n=25), max |r| 0.583, pairs |r|>0.6: 0, independent components 38
+top -0.583 mc_record/s4_sec1/mc_tt27_162_0 mc_record/s5_sec2/mc_sf125_198_0
+top -0.546 mc_record/s1_tt/mc_tt27_180_4 mc_record/s3_fs125/mc_brk_x6_fs125_162_0
+top +0.532 mc_record/s1_tt/mc_tt27_180_5 mc_record/s5_sec2/mc_sf125_198_1
+top -0.522 mc_record/s1_tt/mc_tt27_180_3 mc_record/s1_tt/mc_tt27_180_4
+top -0.521 mc_record/s2_ff125/mc_ff125_198_2 mc_record/s5_sec2/mc_sf-40_162_1
+top -0.515 mc_record/s1_tt/mc_tt27_180_2 mc_record/s1_tt/mc_tt27_180_7
+top -0.512 mc_record/s1_tt/mc_tt27_180_6 mc_record/s4_sec1/mc_ff-40_198_1
+top -0.510 mc_record/s3_fs125/mc_fs125_162r_3 mc_record/s4_sec1/mc_tt27_162_0
+# new vs old mc_pair55/fin (W5.5 n200 fs/ss), plus W6.0 check below: 684 pairs, max |r| 0.631, |r|>0.6: [(np.float64(-0.6314167317423309), 'mc_record/s5_sec2/mc_fs125_198_0', 'mc_pair55/fin/mc_fs125_162_5')]
+# new vs superseded W6.0 mc_pair6/fin: 684 pairs, max |r| 0.550, |r|>0.6: []
+| group | N | mean mV | sigma mV (chi2 95% CI) | abs(mu)+3 sigma | CI chi2 of that | worst abs | n>60 | margin agg / worst | verdict |
+|---|---|---|---|---|---|---|---|---|---|
+| mc_brk_x6_fs125_162 | 50 | -2.88 | 33.62 (28.09-41.90) | 103.75 | 84.3-138.1 | 88.82 | 3 | -43.7 / -28.8 | REJECT (expected) |
+| mc_ff-40_162 | 50 | 0.53 | 15.33 (12.81-19.11) | 46.53 | 38.4-62.2 | 32.57 | 0 | +13.5 / +27.4 | PASS |
+| mc_ff-40_198 | 50 | 0.35 | 16.38 (13.68-20.41) | 49.49 | 41.0-66.2 | 37.45 | 0 | +10.5 / +22.5 | PASS |
+| mc_ff125_198 | 200 | 0.84 | 15.51 (14.13-17.20) | 47.38 | 42.4-54.6 | 50.73 | 0 | +12.6 / +9.3 | PASS |
+| mc_fs-40_162 | 50 | 1.78 | 15.85 (13.24-19.75) | 49.34 | 39.7-65.5 | 43.51 | 0 | +10.7 / +16.5 | PASS |
+| mc_fs125_162r | 100 | 0.46 | 18.03 (15.83-20.95) | 54.56 | 47.5-66.9 | 54.05 | 0 | +5.4 / +5.9 | PASS |
+| mc_fs125_198 | 50 | 1.21 | 16.11 (13.46-20.08) | 49.55 | 40.4-66.0 | 33.94 | 0 | +10.4 / +26.1 | PASS |
+| mc_sf-40_162 | 50 | 2.20 | 14.17 (11.84-17.66) | 44.73 | 35.5-59.2 | 43.80 | 0 | +15.3 / +16.2 | PASS |
+| mc_sf125_198 | 50 | 2.26 | 15.58 (13.01-19.41) | 49.00 | 39.0-64.9 | 39.40 | 0 | +11.0 / +20.6 | PASS |
+| mc_ss-40_162 | 50 | 0.51 | 11.94 (9.98-14.88) | 36.34 | 29.9-48.6 | 31.88 | 0 | +23.7 / +28.1 | PASS |
+| mc_tt27_162 | 50 | 1.03 | 17.61 (14.71-21.95) | 53.87 | 44.1-71.9 | 39.21 | 0 | +6.1 / +20.8 | PASS |
+| mc_tt27_180 | 200 | -0.21 | 14.01 (12.76-15.53) | 42.23 | 38.3-48.8 | 51.61 | 0 | +17.8 / +8.4 | PASS |
+
+pooled with old recorded-design n200 (mc_pair55/fin (W5.5 n200 fs/ss), plus W6.0 check below), only if independent of the new decks:
+| mc_fs125_162r+old pair6 | 300 | -0.69 | 16.59 (15.36-18.03) | 50.45 | 46.1-56.7 | 54.05 | 0 | +9.5 / +5.9 | PASS |
+mc_ss125_162r not pooled, clash: []

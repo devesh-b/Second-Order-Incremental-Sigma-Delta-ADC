@@ -1,0 +1,1027 @@
+{
+ "ff_125_vd1.98_tr0.0001_def_none_4M": {
+  "id": "ff_125_vd1.98_tr0.0001_def_none_4M",
+  "harmful": [],
+  "notes": [
+   "1.8 V pair excursion 2.424 V (lfn.X6), 0.55 ns longest; normal start 2.424 V / 88.5 ns: pre-existing, not worse",
+   "VIN pad mean current after release +7.7 uA over normal start (33.9); same offset in the pre-release VREF means: time-step (1 ns vs 0.5 ns) effect on the spike integral, below the 35 % scorer tolerance",
+   "C4 bench row 'safe' FAILS in the ramp: nets ['ie_t', 'il_t', 'se_t', 'sl_t', 'pas_t', 'dh_t', 'dl_t', 'kh_t', 'k0_t'] up to 3.63 V for 68.89 us (VDPWR < 1.0 V; pwrok first high at VDPWR 0.58 V)",
+   "in the ramp window crowbar 214 fC per period (>50, bounded to the ramp; peak 375 uA)",
+   "dh x dl (VREF+ to VREF-) overlap in ramp 0.20 ns, 0.7 fC on VREF+"
+  ],
+  "verdict": "NOT SHOWN HARMFUL",
+  "sig_mismatch_max": 0.0,
+  "numbers": {
+   "crowbar_peak_uA_ramp": 375.22676426898585,
+   "crowbar_qT_max_ramp_fC": 213.9967450634962,
+   "crowbar_q_ramp_fC": 31827.227447641497,
+   "vrefp_peak_uA_ramp": 871.8222468304116,
+   "vrefm_peak_uA_ramp": 1862.1969768454342,
+   "vrefp_q_abs_ramp_fC": 153548.08887260972,
+   "vrefm_q_abs_ramp_fC": 159942.05136928687,
+   "vrefp_q_net_ramp_fC": -147651.01647808825,
+   "vdd_i_peak_uA_ramp": 5622.381432480061,
+   "vin_pad_peak_uA_ramp": 1330.4620942792417,
+   "stuck_on_time_us_ramp": 68.88714040101084,
+   "pwrok_first_high_vdl_V": 0.5763401103836495,
+   "lv_pair_max_V": 2.4236281177788284,
+   "v18_over_max_V": 0.008327215238314922,
+   "opt": "base"
+  }
+ },
+ "ff_125_vd1.98_tr1e-06_b1197_none_4M": {
+  "id": "ff_125_vd1.98_tr1e-06_b1197_none_4M",
+  "harmful": [],
+  "notes": [
+   "1.8 V pair excursion 2.424 V (lfn.X6), 0.55 ns longest; normal start 2.424 V / 88.5 ns: pre-existing, not worse",
+   "C4 bench row 'safe' FAILS in the ramp: nets ['ie_t', 'il_t', 'se_t', 'sl_t', 'pas_t', 'dh_t', 'dl_t', 'kh_t', 'k0_t'] up to 3.63 V for 0.68 us (VDPWR < 1.0 V; pwrok first high at VDPWR 0.60 V)",
+   "in the ramp window crowbar 312 fC per period (>50, bounded to the ramp; peak 376 uA)",
+   "dh x dl (VREF+ to VREF-) overlap in ramp 0.20 ns, 0.8 fC on VREF+"
+  ],
+  "verdict": "NOT SHOWN HARMFUL",
+  "sig_mismatch_max": 0.0,
+  "numbers": {
+   "crowbar_peak_uA_ramp": 375.9005087293866,
+   "crowbar_qT_max_ramp_fC": 311.91101190389946,
+   "crowbar_q_ramp_fC": 455.82919953296397,
+   "vrefp_peak_uA_ramp": 871.7374422239632,
+   "vrefm_peak_uA_ramp": 1862.3310338791007,
+   "vrefp_q_abs_ramp_fC": 1221.1854402161787,
+   "vrefm_q_abs_ramp_fC": 3462.8929868876967,
+   "vrefp_q_net_ramp_fC": -1097.089589091716,
+   "vdd_i_peak_uA_ramp": 5397.537683845321,
+   "vin_pad_peak_uA_ramp": 1323.4282598036245,
+   "stuck_on_time_us_ramp": 0.677798834170276,
+   "pwrok_first_high_vdl_V": 0.5963442317555435,
+   "lv_pair_max_V": 2.4237018871370943,
+   "v18_over_max_V": 0.007382513539106128,
+   "opt": "base"
+  }
+ },
+ "ff_125_vd1.98_tr1e-06_b504_none_4M": {
+  "id": "ff_125_vd1.98_tr1e-06_b504_none_4M",
+  "harmful": [
+   "I: C4 bench row 'safe' isl part FAILS: island shunt open (isl margin -2.90 V below 0.8 VAPWR) while VDPWR < 1.0 V and pwrok first high at VDPWR 0.60 V"
+  ],
+  "notes": [
+   "1.8 V pair excursion 2.424 V (lfn.X6), 0.55 ns longest; normal start 2.424 V / 88.5 ns: pre-existing, not worse",
+   "C4 bench row 'safe' FAILS in the ramp: nets ['ie_t', 'il_t', 'se_t', 'sl_t', 'pas_t', 'dl_t', 'k0_t'] up to 3.63 V for 2.98 us (VDPWR < 1.0 V; pwrok first high at VDPWR 0.60 V)",
+   "in the ramp window crowbar 234 fC per period (>50, bounded to the ramp; peak 208 uA)"
+  ],
+  "verdict": "HARMFUL",
+  "sig_mismatch_max": 0.0,
+  "numbers": {
+   "crowbar_peak_uA_ramp": 208.34860775095473,
+   "crowbar_qT_max_ramp_fC": 234.19666812269966,
+   "crowbar_q_ramp_fC": 378.0577304270614,
+   "vrefp_peak_uA_ramp": 871.7346921517932,
+   "vrefm_peak_uA_ramp": 993.216799666587,
+   "vrefp_q_abs_ramp_fC": 1164.9912976986402,
+   "vrefm_q_abs_ramp_fC": 2366.644431924292,
+   "vrefp_q_net_ramp_fC": -1121.7280025651698,
+   "vdd_i_peak_uA_ramp": 5239.863061817118,
+   "vin_pad_peak_uA_ramp": 1343.7677525361125,
+   "stuck_on_time_us_ramp": 2.980317937753031,
+   "pwrok_first_high_vdl_V": 0.5962948973683944,
+   "lv_pair_max_V": 2.423616713974823,
+   "v18_over_max_V": 0.007465769819270163,
+   "opt": "base"
+  }
+ },
+ "ff_125_vd1.98_tr1e-06_def_none_4M": {
+  "id": "ff_125_vd1.98_tr1e-06_def_none_4M",
+  "harmful": [],
+  "notes": [
+   "1.8 V pair excursion 2.424 V (lfn.X6), 0.56 ns longest; normal start 2.424 V / 88.5 ns: pre-existing, not worse",
+   "C4 bench row 'safe' FAILS in the ramp: nets ['ie_t', 'il_t', 'se_t', 'sl_t', 'pas_t', 'dh_t', 'dl_t', 'kh_t', 'k0_t'] up to 3.63 V for 0.68 us (VDPWR < 1.0 V; pwrok first high at VDPWR 0.60 V)",
+   "in the ramp window crowbar 312 fC per period (>50, bounded to the ramp; peak 376 uA)",
+   "dh x dl (VREF+ to VREF-) overlap in ramp 0.20 ns, 0.7 fC on VREF+"
+  ],
+  "verdict": "NOT SHOWN HARMFUL",
+  "sig_mismatch_max": 0.0,
+  "numbers": {
+   "crowbar_peak_uA_ramp": 375.57279052187766,
+   "crowbar_qT_max_ramp_fC": 312.0145404004121,
+   "crowbar_q_ramp_fC": 455.84951801235525,
+   "vrefp_peak_uA_ramp": 871.7401217356868,
+   "vrefm_peak_uA_ramp": 1862.5039343453054,
+   "vrefp_q_abs_ramp_fC": 1221.3946734542722,
+   "vrefm_q_abs_ramp_fC": 3462.9447035299913,
+   "vrefp_q_net_ramp_fC": -1097.0335350389298,
+   "vdd_i_peak_uA_ramp": 5397.699721675142,
+   "vin_pad_peak_uA_ramp": 1323.474137463046,
+   "stuck_on_time_us_ramp": 0.6780683774293824,
+   "pwrok_first_high_vdl_V": 0.5963442172276927,
+   "lv_pair_max_V": 2.4236976100891976,
+   "v18_over_max_V": 0.007386958005914046,
+   "opt": "base"
+  }
+ },
+ "ff_125_vd1.98_trnormal_def_none_4M": {
+  "id": "ff_125_vd1.98_trnormal_def_none_4M",
+  "verdict": "REFERENCE",
+  "numbers": {
+   "lv_pair_max_V": 2.423683317152372,
+   "lv_over_198_longest_ns": 88.4999999998942,
+   "crowbar_qT_max_postrelease_fC": 135.4769964282911,
+   "vdd_i_peak_uA_all": 5033.84671548357
+  }
+ },
+ "ff_125_vd1.98_trstair_def_none_4M": {
+  "id": "ff_125_vd1.98_trstair_def_none_4M",
+  "harmful": [],
+  "notes": [
+   "1.8 V pair excursion 2.424 V (lfn.X6), 0.55 ns longest; normal start 2.424 V / 88.5 ns: pre-existing, not worse",
+   "C4 bench row 'safe' FAILS in the ramp: nets ['ie_t', 'il_t', 'se_t', 'sl_t', 'pas_t', 'dh_t', 'dl_t', 'kh_t', 'k0_t'] up to 3.63 V for 13.98 us (VDPWR < 1.0 V; pwrok first high at VDPWR 0.60 V)",
+   "in the ramp window crowbar 327 fC per period (>50, bounded to the ramp; peak 372 uA)",
+   "dh x dl (VREF+ to VREF-) overlap in ramp 0.20 ns, 0.8 fC on VREF+"
+  ],
+  "verdict": "NOT SHOWN HARMFUL",
+  "sig_mismatch_max": 0.0,
+  "numbers": {
+   "crowbar_peak_uA_ramp": 371.56768602342163,
+   "crowbar_qT_max_ramp_fC": 327.38996357085546,
+   "crowbar_q_ramp_fC": 6414.071509989623,
+   "vrefp_peak_uA_ramp": 871.7898227437182,
+   "vrefm_peak_uA_ramp": 1861.6501143378102,
+   "vrefp_q_abs_ramp_fC": 30269.90892588351,
+   "vrefm_q_abs_ramp_fC": 33001.46235473627,
+   "vrefp_q_net_ramp_fC": -29102.24579286218,
+   "vdd_i_peak_uA_ramp": 5364.602321933365,
+   "vin_pad_peak_uA_ramp": 1329.1856113976376,
+   "stuck_on_time_us_ramp": 13.984018574463743,
+   "pwrok_first_high_vdl_V": 0.5999962208639377,
+   "lv_pair_max_V": 2.4236547632691896,
+   "v18_over_max_V": 0.008185791741436521,
+   "opt": "base"
+  }
+ },
+ "sf_m40_hi_vd1.98_tr0.0001_def_none_4M": {
+  "id": "sf_m40_hi_vd1.98_tr0.0001_def_none_4M",
+  "harmful": [],
+  "notes": [
+   "1.8 V pair excursion 2.422 V (lfn.X6), 1.40 ns longest; normal start 2.422 V / 84.6 ns: pre-existing, not worse",
+   "VIN pad mean current after release +7.5 uA over normal start (37.8); same offset in the pre-release VREF means: time-step (1 ns vs 0.5 ns) effect on the spike integral, below the 35 % scorer tolerance",
+   "C4 bench row 'safe' FAILS in the ramp: nets ['ie_t', 'il_t', 'dh_t', 'dl_t', 'kh_t', 'k0_t'] up to 3.64 V for 59.98 us (VDPWR < 1.0 V; pwrok first high at VDPWR 0.75 V)",
+   "in the ramp window crowbar 576 fC per period (>50, bounded to the ramp; peak 595 uA)",
+   "dh x dl (VREF+ to VREF-) overlap in ramp 2.20 ns, 922090.9 fC on VREF+"
+  ],
+  "verdict": "NOT SHOWN HARMFUL",
+  "sig_mismatch_max": 0.0,
+  "numbers": {
+   "crowbar_peak_uA_ramp": 595.1933926549658,
+   "crowbar_qT_max_ramp_fC": 576.2800092809512,
+   "crowbar_q_ramp_fC": 29614.49172220963,
+   "vrefp_peak_uA_ramp": 1758.1303104814149,
+   "vrefm_peak_uA_ramp": 2492.5470076778165,
+   "vrefp_q_abs_ramp_fC": 123678.65852435704,
+   "vrefm_q_abs_ramp_fC": 130220.92493929353,
+   "vrefp_q_net_ramp_fC": -118523.35220235385,
+   "vdd_i_peak_uA_ramp": 6224.8279902492595,
+   "vin_pad_peak_uA_ramp": 1688.9625337141306,
+   "stuck_on_time_us_ramp": 59.984552573926415,
+   "pwrok_first_high_vdl_V": 0.7526738128578968,
+   "lv_pair_max_V": 2.421802776900866,
+   "v18_over_max_V": 0.011888828326616085,
+   "opt": "base"
+  }
+ },
+ "sf_m40_hi_vd1.98_tr1e-06_b1197_none_4M": {
+  "id": "sf_m40_hi_vd1.98_tr1e-06_b1197_none_4M",
+  "harmful": [],
+  "notes": [
+   "1.8 V pair excursion 2.422 V (lfn.X6), 1.40 ns longest; normal start 2.422 V / 84.6 ns: pre-existing, not worse",
+   "C4 bench row 'safe' FAILS in the ramp: nets ['ie_t', 'il_t', 'dh_t', 'kh_t'] up to 3.60 V for 0.59 us (VDPWR < 1.0 V; pwrok first high at VDPWR 0.77 V)",
+   "in the ramp window crowbar 215 fC per period (>50, bounded to the ramp; peak 323 uA)"
+  ],
+  "verdict": "NOT SHOWN HARMFUL",
+  "sig_mismatch_max": 0.0,
+  "numbers": {
+   "crowbar_peak_uA_ramp": 323.4616369108458,
+   "crowbar_qT_max_ramp_fC": 215.20961559095952,
+   "crowbar_q_ramp_fC": 192.8552789390994,
+   "vrefp_peak_uA_ramp": 190.65756097727538,
+   "vrefm_peak_uA_ramp": 1331.5240565775082,
+   "vrefp_q_abs_ramp_fC": 244.3342297842257,
+   "vrefm_q_abs_ramp_fC": 1218.54990243471,
+   "vrefp_q_net_ramp_fC": 203.84854755525208,
+   "vdd_i_peak_uA_ramp": 6032.902114342153,
+   "vin_pad_peak_uA_ramp": 1688.4297344949978,
+   "stuck_on_time_us_ramp": 0.5919406871342616,
+   "pwrok_first_high_vdl_V": 0.7670304546333396,
+   "lv_pair_max_V": 2.421781472002613,
+   "v18_over_max_V": 0.011436177307380335,
+   "opt": "base"
+  }
+ },
+ "sf_m40_hi_vd1.98_tr1e-06_b504_none_4M": {
+  "id": "sf_m40_hi_vd1.98_tr1e-06_b504_none_4M",
+  "harmful": [
+   "I: C4 bench row 'safe' isl part FAILS: island shunt open (isl margin -2.88 V below 0.8 VAPWR) while VDPWR < 1.0 V and pwrok first high at VDPWR 0.77 V"
+  ],
+  "notes": [
+   "1.8 V pair excursion 2.422 V (lfn.X6), 1.40 ns longest; normal start 2.422 V / 84.6 ns: pre-existing, not worse",
+   "C4 bench row 'safe' FAILS in the ramp: nets ['se_t', 'sl_t', 'pas_t', 'k0_t'] up to 3.60 V for 2.98 us (VDPWR < 1.0 V; pwrok first high at VDPWR 0.77 V)",
+   "in the ramp window crowbar 255 fC per period (>50, bounded to the ramp; peak 323 uA)"
+  ],
+  "verdict": "HARMFUL",
+  "sig_mismatch_max": 0.0,
+  "numbers": {
+   "crowbar_peak_uA_ramp": 323.43417089865727,
+   "crowbar_qT_max_ramp_fC": 255.19139454693203,
+   "crowbar_q_ramp_fC": 301.2793421805065,
+   "vrefp_peak_uA_ramp": 888.783468155463,
+   "vrefm_peak_uA_ramp": 1331.275116109396,
+   "vrefp_q_abs_ramp_fC": 1171.4178296398181,
+   "vrefm_q_abs_ramp_fC": 1218.575763614074,
+   "vrefp_q_net_ramp_fC": -1123.5622943132323,
+   "vdd_i_peak_uA_ramp": 5546.064264653872,
+   "vin_pad_peak_uA_ramp": 1682.7509023284033,
+   "stuck_on_time_us_ramp": 2.980033494435026,
+   "pwrok_first_high_vdl_V": 0.7670214059459388,
+   "lv_pair_max_V": 2.4218095543363596,
+   "v18_over_max_V": 0.011435173482381877,
+   "opt": "base"
+  }
+ },
+ "sf_m40_hi_vd1.98_tr1e-06_def_none_4M": {
+  "id": "sf_m40_hi_vd1.98_tr1e-06_def_none_4M",
+  "harmful": [],
+  "notes": [
+   "1.8 V pair excursion 2.422 V (lfn.X6), 1.40 ns longest; normal start 2.422 V / 84.6 ns: pre-existing, not worse",
+   "C4 bench row 'safe' FAILS in the ramp: nets ['ie_t', 'il_t', 'dh_t', 'kh_t'] up to 3.60 V for 0.59 us (VDPWR < 1.0 V; pwrok first high at VDPWR 0.77 V)",
+   "in the ramp window crowbar 203 fC per period (>50, bounded to the ramp; peak 323 uA)"
+  ],
+  "verdict": "NOT SHOWN HARMFUL",
+  "sig_mismatch_max": 0.0,
+  "numbers": {
+   "crowbar_peak_uA_ramp": 323.44244812231983,
+   "crowbar_qT_max_ramp_fC": 203.1516967792852,
+   "crowbar_q_ramp_fC": 184.44319082586853,
+   "vrefp_peak_uA_ramp": 147.56194970821923,
+   "vrefm_peak_uA_ramp": 1331.3245385289654,
+   "vrefp_q_abs_ramp_fC": 154.76359564097638,
+   "vrefm_q_abs_ramp_fC": 1218.4949515836026,
+   "vrefp_q_net_ramp_fC": 111.30507382457179,
+   "vdd_i_peak_uA_ramp": 6033.437184357115,
+   "vin_pad_peak_uA_ramp": 1674.7107338103833,
+   "stuck_on_time_us_ramp": 0.5919510648690066,
+   "pwrok_first_high_vdl_V": 0.7670288665924394,
+   "lv_pair_max_V": 2.421811437780427,
+   "v18_over_max_V": 0.011432735349876877,
+   "opt": "base"
+  }
+ },
+ "sf_m40_hi_vd1.98_trnormal_def_none_4M": {
+  "id": "sf_m40_hi_vd1.98_trnormal_def_none_4M",
+  "verdict": "REFERENCE",
+  "numbers": {
+   "lv_pair_max_V": 2.421811128447537,
+   "lv_over_198_longest_ns": 84.56183135445633,
+   "crowbar_qT_max_postrelease_fC": 172.17324116077737,
+   "vdd_i_peak_uA_all": 5466.926258405724
+  }
+ },
+ "sf_m40_hi_vd1.98_trstair_def_none_4M": {
+  "id": "sf_m40_hi_vd1.98_trstair_def_none_4M",
+  "harmful": [],
+  "notes": [
+   "1.8 V pair excursion 2.422 V (lfn.X6), 1.40 ns longest; normal start 2.422 V / 84.6 ns: pre-existing, not worse",
+   "C4 bench row 'safe' FAILS in the ramp: nets ['ie_t', 'il_t', 'se_t', 'sl_t', 'pas_t', 'dh_t', 'dl_t', 'kh_t', 'k0_t'] up to 3.64 V for 11.99 us (VDPWR < 1.0 V; pwrok first high at VDPWR 0.78 V)",
+   "in the ramp window crowbar 555 fC per period (>50, bounded to the ramp; peak 605 uA)",
+   "dh x dl (VREF+ to VREF-) overlap in ramp 0.60 ns, 206556.6 fC on VREF+"
+  ],
+  "verdict": "NOT SHOWN HARMFUL",
+  "sig_mismatch_max": 0.0,
+  "numbers": {
+   "crowbar_peak_uA_ramp": 605.1453712791217,
+   "crowbar_qT_max_ramp_fC": 554.6022709091676,
+   "crowbar_q_ramp_fC": 6222.244068686361,
+   "vrefp_peak_uA_ramp": 1564.1712501501536,
+   "vrefm_peak_uA_ramp": 2492.480852026926,
+   "vrefp_q_abs_ramp_fC": 25668.403852773434,
+   "vrefm_q_abs_ramp_fC": 27525.189034880237,
+   "vrefp_q_net_ramp_fC": -24406.258787232346,
+   "vdd_i_peak_uA_ramp": 6019.698365257842,
+   "vin_pad_peak_uA_ramp": 1688.6277765707432,
+   "stuck_on_time_us_ramp": 11.992763220864308,
+   "pwrok_first_high_vdl_V": 0.7822273628994584,
+   "lv_pair_max_V": 2.421811498790742,
+   "v18_over_max_V": 0.011742384474474399,
+   "opt": "base"
+  }
+ },
+ "sf_m40_ls_vd1.62_tr0.0001_b1197_none_4M": {
+  "id": "sf_m40_ls_vd1.62_tr0.0001_b1197_none_4M",
+  "harmful": [],
+  "notes": [
+   "1.8 V pair excursion 2.061 V (lfn.X6), 0.11 ns longest; normal start 2.067 V / 0.3 ns: pre-existing, not worse",
+   "VIN pad mean current after release +6.0 uA over normal start (36.5); same offset in the pre-release VREF means: time-step (1 ns vs 0.5 ns) effect on the spike integral, below the 35 % scorer tolerance",
+   "C4 bench row 'safe' FAILS in the ramp: nets ['ie_t', 'il_t', 'dh_t', 'dl_t', 'kh_t', 'k0_t'] up to 3.64 V for 51.54 us (VDPWR < 1.0 V; pwrok first high at VDPWR 0.75 V)",
+   "in the ramp window crowbar 476 fC per period (>50, bounded to the ramp; peak 595 uA)",
+   "dh x dl (VREF+ to VREF-) overlap in ramp 2.70 ns, 1145.3 fC on VREF+"
+  ],
+  "verdict": "NOT SHOWN HARMFUL",
+  "sig_mismatch_max": 0.0,
+  "numbers": {
+   "crowbar_peak_uA_ramp": 595.4000201751076,
+   "crowbar_qT_max_ramp_fC": 476.4834774989526,
+   "crowbar_q_ramp_fC": 23631.819773002975,
+   "vrefp_peak_uA_ramp": 1757.8999031790943,
+   "vrefm_peak_uA_ramp": 2492.6929375562963,
+   "vrefp_q_abs_ramp_fC": 100511.73203539362,
+   "vrefm_q_abs_ramp_fC": 104454.45852193798,
+   "vrefp_q_net_ramp_fC": -96113.09612850209,
+   "vdd_i_peak_uA_ramp": 6234.630879508707,
+   "vin_pad_peak_uA_ramp": 1688.968326148163,
+   "stuck_on_time_us_ramp": 51.540648195281115,
+   "pwrok_first_high_vdl_V": 0.7526158050195135,
+   "lv_pair_max_V": 2.0606318095118388,
+   "v18_over_max_V": 0.011899832952332101,
+   "opt": "base"
+  }
+ },
+ "sf_m40_ls_vd1.62_tr0.0001_b504_none_4M": {
+  "id": "sf_m40_ls_vd1.62_tr0.0001_b504_none_4M",
+  "harmful": [
+   "I: C4 bench row 'safe' isl part FAILS: island shunt open (isl margin -2.91 V below 0.8 VAPWR) while VDPWR < 1.0 V and pwrok first high at VDPWR 0.75 V"
+  ],
+  "notes": [
+   "1.8 V pair excursion 2.062 V (lfp.X6), 0.11 ns longest; normal start 2.067 V / 0.3 ns: pre-existing, not worse",
+   "VIN pad mean current after release +4.7 uA over normal start (36.5); same offset in the pre-release VREF means: time-step (1 ns vs 0.5 ns) effect on the spike integral, below the 35 % scorer tolerance",
+   "C4 bench row 'safe' FAILS in the ramp: nets ['ie_t', 'il_t', 'se_t', 'sl_t', 'pas_t', 'dh_t', 'dl_t', 'k0_t'] up to 3.64 V for 100.00 us (VDPWR < 1.0 V; pwrok first high at VDPWR 0.75 V)",
+   "in the ramp window crowbar 578 fC per period (>50, bounded to the ramp; peak 595 uA)",
+   "dh x dl (VREF+ to VREF-) overlap in ramp 2.40 ns, 1597.1 fC on VREF+"
+  ],
+  "verdict": "HARMFUL",
+  "sig_mismatch_max": 0.0,
+  "numbers": {
+   "crowbar_peak_uA_ramp": 595.148429756975,
+   "crowbar_qT_max_ramp_fC": 578.2128077563323,
+   "crowbar_q_ramp_fC": 23027.543645762817,
+   "vrefp_peak_uA_ramp": 1757.3103894806263,
+   "vrefm_peak_uA_ramp": 2492.713046619584,
+   "vrefp_q_abs_ramp_fC": 97249.60380925516,
+   "vrefm_q_abs_ramp_fC": 101964.97653031032,
+   "vrefp_q_net_ramp_fC": -93473.18008404846,
+   "vdd_i_peak_uA_ramp": 6382.627209605474,
+   "vin_pad_peak_uA_ramp": 1689.1256010377124,
+   "stuck_on_time_us_ramp": 99.99935253883419,
+   "pwrok_first_high_vdl_V": 0.7526125162901469,
+   "lv_pair_max_V": 2.062072911586446,
+   "v18_over_max_V": 0.011860605387369771,
+   "opt": "base"
+  }
+ },
+ "sf_m40_ls_vd1.62_tr0.0001_def_none_4M": {
+  "id": "sf_m40_ls_vd1.62_tr0.0001_def_none_4M",
+  "harmful": [],
+  "notes": [
+   "1.8 V pair excursion 2.065 V (lfp.X6), 0.11 ns longest; normal start 2.067 V / 0.3 ns: pre-existing, not worse",
+   "VIN pad mean current after release +7.0 uA over normal start (36.5); same offset in the pre-release VREF means: time-step (1 ns vs 0.5 ns) effect on the spike integral, below the 35 % scorer tolerance",
+   "C4 bench row 'safe' FAILS in the ramp: nets ['ie_t', 'il_t', 'dh_t', 'dl_t', 'kh_t', 'k0_t'] up to 3.64 V for 51.54 us (VDPWR < 1.0 V; pwrok first high at VDPWR 0.75 V)",
+   "in the ramp window crowbar 478 fC per period (>50, bounded to the ramp; peak 595 uA)",
+   "dh x dl (VREF+ to VREF-) overlap in ramp 2.40 ns, 951142.3 fC on VREF+"
+  ],
+  "verdict": "NOT SHOWN HARMFUL",
+  "sig_mismatch_max": 0.0,
+  "numbers": {
+   "crowbar_peak_uA_ramp": 595.339705610723,
+   "crowbar_qT_max_ramp_fC": 477.7669765992073,
+   "crowbar_q_ramp_fC": 23495.518036964215,
+   "vrefp_peak_uA_ramp": 1757.9605171063606,
+   "vrefm_peak_uA_ramp": 2492.563700322757,
+   "vrefp_q_abs_ramp_fC": 99220.8973290538,
+   "vrefm_q_abs_ramp_fC": 103453.68953716596,
+   "vrefp_q_net_ramp_fC": -95052.82890334715,
+   "vdd_i_peak_uA_ramp": 6444.8462167190355,
+   "vin_pad_peak_uA_ramp": 1689.0833962764918,
+   "stuck_on_time_us_ramp": 51.540552575869626,
+   "pwrok_first_high_vdl_V": 0.7526158380599453,
+   "lv_pair_max_V": 2.0645842655724413,
+   "v18_over_max_V": 0.01187456945270604,
+   "opt": "base"
+  }
+ },
+ "sf_m40_ls_vd1.62_tr1e-06_b1197_none_4M": {
+  "id": "sf_m40_ls_vd1.62_tr1e-06_b1197_none_4M",
+  "harmful": [],
+  "notes": [
+   "1.8 V pair excursion 2.061 V (lfn.X6), 0.11 ns longest; normal start 2.067 V / 0.3 ns: pre-existing, not worse",
+   "C4 bench row 'safe' FAILS in the ramp: nets ['ie_t', 'il_t', 'dh_t', 'kh_t'] up to 3.60 V for 0.51 us (VDPWR < 1.0 V; pwrok first high at VDPWR 0.76 V)",
+   "in the ramp window crowbar 250 fC per period (>50, bounded to the ramp; peak 323 uA)"
+  ],
+  "verdict": "NOT SHOWN HARMFUL",
+  "sig_mismatch_max": 0.0,
+  "numbers": {
+   "crowbar_peak_uA_ramp": 323.4613771531088,
+   "crowbar_qT_max_ramp_fC": 249.78029842456178,
+   "crowbar_q_ramp_fC": 192.78454037506006,
+   "vrefp_peak_uA_ramp": 190.4481039683714,
+   "vrefm_peak_uA_ramp": 1331.5097489728307,
+   "vrefp_q_abs_ramp_fC": 244.3172761211628,
+   "vrefm_q_abs_ramp_fC": 1218.1779521881606,
+   "vrefp_q_net_ramp_fC": 203.81721328118826,
+   "vdd_i_peak_uA_ramp": 6039.431309968535,
+   "vin_pad_peak_uA_ramp": 1678.2900568843088,
+   "stuck_on_time_us_ramp": 0.5069552859080726,
+   "pwrok_first_high_vdl_V": 0.7648557778152374,
+   "lv_pair_max_V": 2.060817670297388,
+   "v18_over_max_V": 0.01178448606240523,
+   "opt": "base"
+  }
+ },
+ "sf_m40_ls_vd1.62_tr1e-06_b504_none_4M": {
+  "id": "sf_m40_ls_vd1.62_tr1e-06_b504_none_4M",
+  "harmful": [
+   "I: C4 bench row 'safe' isl part FAILS: island shunt open (isl margin -2.88 V below 0.8 VAPWR) while VDPWR < 1.0 V and pwrok first high at VDPWR 0.76 V"
+  ],
+  "notes": [
+   "1.8 V pair excursion 2.065 V (lfp.X6), 0.11 ns longest; normal start 2.067 V / 0.3 ns: pre-existing, not worse",
+   "C4 bench row 'safe' FAILS in the ramp: nets ['se_t', 'sl_t', 'pas_t', 'k0_t'] up to 3.60 V for 2.98 us (VDPWR < 1.0 V; pwrok first high at VDPWR 0.76 V)",
+   "in the ramp window crowbar 248 fC per period (>50, bounded to the ramp; peak 323 uA)"
+  ],
+  "verdict": "HARMFUL",
+  "sig_mismatch_max": 0.0,
+  "numbers": {
+   "crowbar_peak_uA_ramp": 323.4306055458899,
+   "crowbar_qT_max_ramp_fC": 248.06065155994875,
+   "crowbar_q_ramp_fC": 159.32349962479466,
+   "vrefp_peak_uA_ramp": 0.6641063349521747,
+   "vrefm_peak_uA_ramp": 1331.260240787687,
+   "vrefp_q_abs_ramp_fC": 1.1398236342059545,
+   "vrefm_q_abs_ramp_fC": 1218.1049763876222,
+   "vrefp_q_net_ramp_fC": -0.0004872255826490255,
+   "vdd_i_peak_uA_ramp": 5547.123589793035,
+   "vin_pad_peak_uA_ramp": 1240.9354334154307,
+   "stuck_on_time_us_ramp": 2.9803034905472705,
+   "pwrok_first_high_vdl_V": 0.7648361110851885,
+   "lv_pair_max_V": 2.065007817435916,
+   "v18_over_max_V": 0.011782241987016606,
+   "opt": "base"
+  }
+ },
+ "sf_m40_ls_vd1.62_tr1e-06_def_none_4M": {
+  "id": "sf_m40_ls_vd1.62_tr1e-06_def_none_4M",
+  "harmful": [],
+  "notes": [
+   "1.8 V pair excursion 2.062 V (lfn.X6), 0.11 ns longest; normal start 2.067 V / 0.3 ns: pre-existing, not worse",
+   "C4 bench row 'safe' FAILS in the ramp: nets ['ie_t', 'il_t', 'dh_t', 'kh_t'] up to 3.60 V for 0.51 us (VDPWR < 1.0 V; pwrok first high at VDPWR 0.76 V)",
+   "in the ramp window crowbar 248 fC per period (>50, bounded to the ramp; peak 323 uA)"
+  ],
+  "verdict": "NOT SHOWN HARMFUL",
+  "sig_mismatch_max": 0.0,
+  "numbers": {
+   "crowbar_peak_uA_ramp": 323.49048129458413,
+   "crowbar_qT_max_ramp_fC": 247.7174579342371,
+   "crowbar_q_ramp_fC": 184.51772472798365,
+   "vrefp_peak_uA_ramp": 147.68236177112314,
+   "vrefm_peak_uA_ramp": 1331.2401214082558,
+   "vrefp_q_abs_ramp_fC": 154.78740462142554,
+   "vrefm_q_abs_ramp_fC": 1218.1409581339983,
+   "vrefp_q_net_ramp_fC": 111.3274453387351,
+   "vdd_i_peak_uA_ramp": 6039.545949613867,
+   "vin_pad_peak_uA_ramp": 1688.6171073338812,
+   "stuck_on_time_us_ramp": 0.5070159235295564,
+   "pwrok_first_high_vdl_V": 0.7648515068473163,
+   "lv_pair_max_V": 2.0619855697058584,
+   "v18_over_max_V": 0.01177673857984285,
+   "opt": "base"
+  }
+ },
+ "sf_m40_ls_vd1.62_trnormal_def_none_4M": {
+  "id": "sf_m40_ls_vd1.62_trnormal_def_none_4M",
+  "verdict": "REFERENCE",
+  "numbers": {
+   "lv_pair_max_V": 2.066648156162182,
+   "lv_over_198_longest_ns": 0.338066200506715,
+   "crowbar_qT_max_postrelease_fC": 171.83293258160322,
+   "vdd_i_peak_uA_all": 5466.497618037191
+  }
+ },
+ "sf_m40_ls_vd1.62_trstair_b1197_none_4M": {
+  "id": "sf_m40_ls_vd1.62_trstair_b1197_none_4M",
+  "harmful": [],
+  "notes": [
+   "1.8 V pair excursion 2.064 V (lfp.X6), 0.11 ns longest; normal start 2.067 V / 0.3 ns: pre-existing, not worse",
+   "C4 bench row 'safe' FAILS in the ramp: nets ['ie_t', 'il_t', 'dh_t', 'dl_t', 'kh_t', 'k0_t'] up to 3.64 V for 8.00 us (VDPWR < 1.0 V; pwrok first high at VDPWR 0.78 V)",
+   "in the ramp window crowbar 578 fC per period (>50, bounded to the ramp; peak 595 uA)",
+   "dh x dl (VREF+ to VREF-) overlap in ramp 0.90 ns, 249855.6 fC on VREF+"
+  ],
+  "verdict": "NOT SHOWN HARMFUL",
+  "sig_mismatch_max": 0.0,
+  "numbers": {
+   "crowbar_peak_uA_ramp": 595.2012049239589,
+   "crowbar_qT_max_ramp_fC": 578.3084920552554,
+   "crowbar_q_ramp_fC": 3766.0487256121255,
+   "vrefp_peak_uA_ramp": 1757.8499430140891,
+   "vrefm_peak_uA_ramp": 2492.3009924886096,
+   "vrefp_q_abs_ramp_fC": 15511.193397173713,
+   "vrefm_q_abs_ramp_fC": 18082.728531320365,
+   "vrefp_q_net_ramp_fC": -14540.881534155356,
+   "vdd_i_peak_uA_ramp": 6018.886704882931,
+   "vin_pad_peak_uA_ramp": 1688.603260073099,
+   "stuck_on_time_us_ramp": 8.000263809139,
+   "pwrok_first_high_vdl_V": 0.7822331475094659,
+   "lv_pair_max_V": 2.064183683863763,
+   "v18_over_max_V": 0.01178461974406897,
+   "opt": "base"
+  }
+ },
+ "sf_m40_ls_vd1.62_trstair_b504_none_4M": {
+  "id": "sf_m40_ls_vd1.62_trstair_b504_none_4M",
+  "harmful": [
+   "I: C4 bench row 'safe' isl part FAILS: island shunt open (isl margin -2.91 V below 0.8 VAPWR) while VDPWR < 1.0 V and pwrok first high at VDPWR 0.78 V"
+  ],
+  "notes": [
+   "1.8 V pair excursion 2.065 V (lfp.X6), 0.11 ns longest; normal start 2.067 V / 0.3 ns: pre-existing, not worse",
+   "C4 bench row 'safe' FAILS in the ramp: nets ['ie_t', 'il_t', 'se_t', 'sl_t', 'pas_t', 'dh_t', 'dl_t', 'k0_t'] up to 3.64 V for 15.02 us (VDPWR < 1.0 V; pwrok first high at VDPWR 0.78 V)",
+   "in the ramp window crowbar 577 fC per period (>50, bounded to the ramp; peak 595 uA)",
+   "dh x dl (VREF+ to VREF-) overlap in ramp 0.90 ns, 511738.2 fC on VREF+"
+  ],
+  "verdict": "HARMFUL",
+  "sig_mismatch_max": 0.0,
+  "numbers": {
+   "crowbar_peak_uA_ramp": 594.9747791301925,
+   "crowbar_qT_max_ramp_fC": 576.7014639212883,
+   "crowbar_q_ramp_fC": 4300.163674399535,
+   "vrefp_peak_uA_ramp": 1757.1850490850084,
+   "vrefm_peak_uA_ramp": 2492.4577646046164,
+   "vrefp_q_abs_ramp_fC": 18774.986827878925,
+   "vrefm_q_abs_ramp_fC": 19301.95220676438,
+   "vrefp_q_net_ramp_fC": -18111.725518426865,
+   "vdd_i_peak_uA_ramp": 5564.936566292644,
+   "vin_pad_peak_uA_ramp": 1688.6070446486754,
+   "stuck_on_time_us_ramp": 15.017668000000153,
+   "pwrok_first_high_vdl_V": 0.7822241446632954,
+   "lv_pair_max_V": 2.0649515335147184,
+   "v18_over_max_V": 0.011784699964413115,
+   "opt": "base"
+  }
+ },
+ "sf_m40_ls_vd1.62_trstair_def_none_4M": {
+  "id": "sf_m40_ls_vd1.62_trstair_def_none_4M",
+  "harmful": [],
+  "notes": [
+   "1.8 V pair excursion 2.061 V (lfn.X6), 0.11 ns longest; normal start 2.067 V / 0.3 ns: pre-existing, not worse",
+   "C4 bench row 'safe' FAILS in the ramp: nets ['ie_t', 'il_t', 'se_t', 'sl_t', 'pas_t', 'dh_t', 'dl_t', 'kh_t', 'k0_t'] up to 3.64 V for 8.00 us (VDPWR < 1.0 V; pwrok first high at VDPWR 0.78 V)",
+   "in the ramp window crowbar 555 fC per period (>50, bounded to the ramp; peak 605 uA)",
+   "dh x dl (VREF+ to VREF-) overlap in ramp 0.60 ns, 206556.6 fC on VREF+"
+  ],
+  "verdict": "NOT SHOWN HARMFUL",
+  "sig_mismatch_max": 0.0,
+  "numbers": {
+   "crowbar_peak_uA_ramp": 605.1453712791217,
+   "crowbar_qT_max_ramp_fC": 554.6022709091676,
+   "crowbar_q_ramp_fC": 3946.27190424645,
+   "vrefp_peak_uA_ramp": 1564.1712501501536,
+   "vrefm_peak_uA_ramp": 2492.480852026926,
+   "vrefp_q_abs_ramp_fC": 16290.212086103005,
+   "vrefm_q_abs_ramp_fC": 17766.405069866545,
+   "vrefp_q_net_ramp_fC": -15408.229829170594,
+   "vdd_i_peak_uA_ramp": 6019.698365257842,
+   "vin_pad_peak_uA_ramp": 1688.6277765707432,
+   "stuck_on_time_us_ramp": 8.00026322086433,
+   "pwrok_first_high_vdl_V": 0.7822273628994584,
+   "lv_pair_max_V": 2.060642665883538,
+   "v18_over_max_V": 0.01175552286264292,
+   "opt": "base"
+  }
+ },
+ "ss_m40_vd1.62_tr0.0001_def_none_4M": {
+  "id": "ss_m40_vd1.62_tr0.0001_def_none_4M",
+  "harmful": [],
+  "notes": [
+   "1.8 V pair excursion 2.075 V (lst.X6), 0.21 ns longest; normal start 2.075 V / 0.5 ns: pre-existing, not worse",
+   "VIN pad mean current after release +5.1 uA over normal start (26.3); same offset in the pre-release VREF means: time-step (1 ns vs 0.5 ns) effect on the spike integral, below the 35 % scorer tolerance",
+   "C4 bench row 'safe' FAILS in the ramp: nets ['ie_t', 'il_t', 'dh_t', 'kh_t'] up to 3.00 V for 38.49 us (VDPWR < 1.0 V; pwrok first high at VDPWR 0.96 V)",
+   "in the ramp window crowbar 389 fC per period (>50, bounded to the ramp; peak 380 uA)",
+   "dh x dl (VREF+ to VREF-) overlap in ramp 0.10 ns, 0.9 fC on VREF+"
+  ],
+  "verdict": "NOT SHOWN HARMFUL",
+  "sig_mismatch_max": 0.0,
+  "numbers": {
+   "crowbar_peak_uA_ramp": 380.01795651700434,
+   "crowbar_qT_max_ramp_fC": 389.2218529136012,
+   "crowbar_q_ramp_fC": 20327.421635228402,
+   "vrefp_peak_uA_ramp": 618.4437169199919,
+   "vrefm_peak_uA_ramp": 1858.2384039952594,
+   "vrefp_q_abs_ramp_fC": 77886.58224261219,
+   "vrefm_q_abs_ramp_fC": 82867.46728295798,
+   "vrefp_q_net_ramp_fC": -75042.12960134978,
+   "vdd_i_peak_uA_ramp": 3401.2967354120074,
+   "vin_pad_peak_uA_ramp": 1330.6827332484963,
+   "stuck_on_time_us_ramp": 38.49050491079689,
+   "pwrok_first_high_vdl_V": 0.964024672340766,
+   "lv_pair_max_V": 2.0746080851837627,
+   "v18_over_max_V": 0.013124139692255676,
+   "opt": "base"
+  }
+ },
+ "ss_m40_vd1.62_tr1e-06_b1197_none_4M": {
+  "id": "ss_m40_vd1.62_tr1e-06_b1197_none_4M",
+  "harmful": [],
+  "notes": [
+   "1.8 V pair excursion 2.075 V (lst.X6), 0.21 ns longest; normal start 2.075 V / 0.5 ns: pre-existing, not worse",
+   "C4 bench row 'safe' FAILS in the ramp: nets ['ie_t', 'il_t', 'dh_t', 'kh_t'] up to 3.00 V for 0.37 us (VDPWR < 1.0 V; pwrok first high at VDPWR 0.98 V)",
+   "in the ramp window crowbar 261 fC per period (>50, bounded to the ramp; peak 219 uA)"
+  ],
+  "verdict": "NOT SHOWN HARMFUL",
+  "sig_mismatch_max": 0.0,
+  "numbers": {
+   "crowbar_peak_uA_ramp": 219.17674081727532,
+   "crowbar_qT_max_ramp_fC": 260.88897307738785,
+   "crowbar_q_ramp_fC": 204.83222316369682,
+   "vrefp_peak_uA_ramp": 109.83141354919957,
+   "vrefm_peak_uA_ramp": 1012.7246763198154,
+   "vrefp_q_abs_ramp_fC": 201.63040006751032,
+   "vrefm_q_abs_ramp_fC": 1219.0334065984,
+   "vrefp_q_net_ramp_fC": 176.09460178892175,
+   "vdd_i_peak_uA_ramp": 3338.7116702354724,
+   "vin_pad_peak_uA_ramp": 1330.4035182480773,
+   "stuck_on_time_us_ramp": 0.3728453881758033,
+   "pwrok_first_high_vdl_V": 0.9819636304394713,
+   "lv_pair_max_V": 2.074658705548784,
+   "v18_over_max_V": 0.013124293579910296,
+   "opt": "base"
+  }
+ },
+ "ss_m40_vd1.62_tr1e-06_b504_none_4M": {
+  "id": "ss_m40_vd1.62_tr1e-06_b504_none_4M",
+  "harmful": [
+   "I: C4 bench row 'safe' isl part FAILS: island shunt open (isl margin -2.40 V below 0.8 VAPWR) while VDPWR < 1.0 V and pwrok first high at VDPWR 0.98 V"
+  ],
+  "notes": [
+   "1.8 V pair excursion 2.075 V (lst.X6), 0.21 ns longest; normal start 2.075 V / 0.5 ns: pre-existing, not worse",
+   "C4 bench row 'safe' FAILS in the ramp: nets ['se_t', 'sl_t', 'pas_t', 'k0_t'] up to 3.00 V for 2.98 us (VDPWR < 1.0 V; pwrok first high at VDPWR 0.98 V)",
+   "in the ramp window crowbar 248 fC per period (>50, bounded to the ramp; peak 219 uA)"
+  ],
+  "verdict": "HARMFUL",
+  "sig_mismatch_max": 0.0,
+  "numbers": {
+   "crowbar_peak_uA_ramp": 219.2480967414599,
+   "crowbar_qT_max_ramp_fC": 247.90022769431255,
+   "crowbar_q_ramp_fC": 167.64451838895215,
+   "vrefp_peak_uA_ramp": 0.34536567303233845,
+   "vrefm_peak_uA_ramp": 1011.7904343615858,
+   "vrefp_q_abs_ramp_fC": 0.7484211742754694,
+   "vrefm_q_abs_ramp_fC": 1219.0689298371499,
+   "vrefp_q_net_ramp_fC": -0.001790347136967127,
+   "vdd_i_peak_uA_ramp": 3298.7062386231614,
+   "vin_pad_peak_uA_ramp": 884.1962005536539,
+   "stuck_on_time_us_ramp": 2.9800773822245787,
+   "pwrok_first_high_vdl_V": 0.9819475143128759,
+   "lv_pair_max_V": 2.074574641271023,
+   "v18_over_max_V": 0.013138587330814522,
+   "opt": "base"
+  }
+ },
+ "ss_m40_vd1.62_tr1e-06_def_none_4M": {
+  "id": "ss_m40_vd1.62_tr1e-06_def_none_4M",
+  "harmful": [],
+  "notes": [
+   "1.8 V pair excursion 2.075 V (lst.X6), 0.21 ns longest; normal start 2.075 V / 0.5 ns: pre-existing, not worse",
+   "C4 bench row 'safe' FAILS in the ramp: nets ['ie_t', 'il_t', 'dh_t', 'kh_t'] up to 3.00 V for 0.37 us (VDPWR < 1.0 V; pwrok first high at VDPWR 0.98 V)",
+   "in the ramp window crowbar 248 fC per period (>50, bounded to the ramp; peak 219 uA)"
+  ],
+  "verdict": "NOT SHOWN HARMFUL",
+  "sig_mismatch_max": 0.0,
+  "numbers": {
+   "crowbar_peak_uA_ramp": 219.2048273277022,
+   "crowbar_qT_max_ramp_fC": 247.986368330744,
+   "crowbar_q_ramp_fC": 194.5248026203704,
+   "vrefp_peak_uA_ramp": 96.97809412653746,
+   "vrefm_peak_uA_ramp": 1011.9417215409072,
+   "vrefp_q_abs_ramp_fC": 115.28137799439516,
+   "vrefm_q_abs_ramp_fC": 1219.136066878919,
+   "vrefp_q_net_ramp_fC": -72.92070276780206,
+   "vdd_i_peak_uA_ramp": 3338.038282991729,
+   "vin_pad_peak_uA_ramp": 1330.2356615797137,
+   "stuck_on_time_us_ramp": 0.37273988263758995,
+   "pwrok_first_high_vdl_V": 0.9819637160471711,
+   "lv_pair_max_V": 2.074662848733367,
+   "v18_over_max_V": 0.013121380616591516,
+   "opt": "base"
+  }
+ },
+ "ss_m40_vd1.62_trnormal_def_none_4M": {
+  "id": "ss_m40_vd1.62_trnormal_def_none_4M",
+  "verdict": "REFERENCE",
+  "numbers": {
+   "lv_pair_max_V": 2.074644133487977,
+   "lv_over_198_longest_ns": 0.47364246431988355,
+   "crowbar_qT_max_postrelease_fC": 184.67302360137165,
+   "vdd_i_peak_uA_all": 3159.2253678387474
+  }
+ },
+ "ss_m40_vd1.62_trstair_def_none_4M": {
+  "id": "ss_m40_vd1.62_trstair_def_none_4M",
+  "harmful": [],
+  "notes": [
+   "1.8 V pair excursion 2.075 V (lst.X6), 0.21 ns longest; normal start 2.075 V / 0.5 ns: pre-existing, not worse",
+   "C4 bench row 'safe' FAILS in the ramp: nets ['ie_t', 'il_t', 'dh_t', 'kh_t'] up to 3.00 V for 6.00 us (VDPWR < 1.0 V; pwrok first high at VDPWR 1.00 V)",
+   "in the ramp window crowbar 505 fC per period (>50, bounded to the ramp; peak 378 uA)",
+   "dh x dl (VREF+ to VREF-) overlap in ramp 0.50 ns, 298.7 fC on VREF+"
+  ],
+  "verdict": "NOT SHOWN HARMFUL",
+  "sig_mismatch_max": 0.0,
+  "numbers": {
+   "crowbar_peak_uA_ramp": 378.2686475912113,
+   "crowbar_qT_max_ramp_fC": 504.51451903510934,
+   "crowbar_q_ramp_fC": 3402.113256121718,
+   "vrefp_peak_uA_ramp": 1259.6395348947742,
+   "vrefm_peak_uA_ramp": 1857.837446668464,
+   "vrefp_q_abs_ramp_fC": 13086.346163670769,
+   "vrefm_q_abs_ramp_fC": 14545.266602772093,
+   "vrefp_q_net_ramp_fC": -12623.066869641278,
+   "vdd_i_peak_uA_ramp": 3692.9982394462436,
+   "vin_pad_peak_uA_ramp": 1330.4433844162286,
+   "stuck_on_time_us_ramp": 5.995478250099725,
+   "pwrok_first_high_vdl_V": 0.999996529108959,
+   "lv_pair_max_V": 2.074600461957136,
+   "v18_over_max_V": 0.013121441520518973,
+   "opt": "base"
+  }
+ },
+ "tt_27_vd1.8_tr0.0001_b504_none_4M": {
+  "id": "tt_27_vd1.8_tr0.0001_b504_none_4M",
+  "harmful": [
+   "I: C4 bench row 'safe' isl part FAILS: island shunt open (isl margin -2.67 V below 0.8 VAPWR) while VDPWR < 1.0 V and pwrok first high at VDPWR 0.80 V"
+  ],
+  "notes": [
+   "1.8 V pair excursion 2.331 V (lfn.X6), 0.18 ns longest; normal start 2.331 V / 207.8 ns: pre-existing, not worse",
+   "VIN pad mean current after release +5.0 uA over normal start (30.7); same offset in the pre-release VREF means: time-step (1 ns vs 0.5 ns) effect on the spike integral, below the 35 % scorer tolerance",
+   "C4 bench row 'safe' FAILS in the ramp: nets ['ie_t', 'il_t', 'se_t', 'sl_t', 'pas_t', 'dh_t', 'dl_t', 'k0_t'] up to 3.34 V for 100.00 us (VDPWR < 1.0 V; pwrok first high at VDPWR 0.80 V)",
+   "in the ramp window crowbar 243 fC per period (>50, bounded to the ramp; peak 227 uA)"
+  ],
+  "verdict": "HARMFUL",
+  "sig_mismatch_max": 0.0,
+  "numbers": {
+   "crowbar_peak_uA_ramp": 227.47888701855467,
+   "crowbar_qT_max_ramp_fC": 243.28310579118428,
+   "crowbar_q_ramp_fC": 26482.438509456697,
+   "vrefp_peak_uA_ramp": 755.6053152558695,
+   "vrefm_peak_uA_ramp": 1041.85384640754,
+   "vrefp_q_abs_ramp_fC": 113519.46763559147,
+   "vrefm_q_abs_ramp_fC": 117625.61584120744,
+   "vrefp_q_net_ramp_fC": -109508.45326791666,
+   "vdd_i_peak_uA_ramp": 4300.975411803521,
+   "vin_pad_peak_uA_ramp": 1427.572084108736,
+   "stuck_on_time_us_ramp": 99.99909138161419,
+   "pwrok_first_high_vdl_V": 0.7955032681009032,
+   "lv_pair_max_V": 2.3311689262013484,
+   "v18_over_max_V": 0.011351916308727894,
+   "opt": "base"
+  }
+ },
+ "tt_27_vd1.8_tr0.0001_def_none_4M": {
+  "id": "tt_27_vd1.8_tr0.0001_def_none_4M",
+  "harmful": [],
+  "notes": [
+   "1.8 V pair excursion 2.331 V (lfp.X6), 0.18 ns longest; normal start 2.331 V / 207.8 ns: pre-existing, not worse",
+   "VIN pad mean current after release +6.5 uA over normal start (30.7); same offset in the pre-release VREF means: time-step (1 ns vs 0.5 ns) effect on the spike integral, below the 35 % scorer tolerance",
+   "C4 bench row 'safe' FAILS in the ramp: nets ['ie_t', 'il_t', 'se_t', 'sl_t', 'pas_t', 'dh_t', 'dl_t', 'kh_t', 'k0_t'] up to 3.34 V for 53.80 us (VDPWR < 1.0 V; pwrok first high at VDPWR 0.80 V)",
+   "in the ramp window crowbar 419 fC per period (>50, bounded to the ramp; peak 406 uA)",
+   "dh x dl (VREF+ to VREF-) overlap in ramp 0.60 ns, 2230.6 fC on VREF+"
+  ],
+  "verdict": "NOT SHOWN HARMFUL",
+  "sig_mismatch_max": 0.0,
+  "numbers": {
+   "crowbar_peak_uA_ramp": 406.1263880107851,
+   "crowbar_qT_max_ramp_fC": 418.8896412882701,
+   "crowbar_q_ramp_fC": 27048.17715323795,
+   "vrefp_peak_uA_ramp": 1517.1281056517162,
+   "vrefm_peak_uA_ramp": 1939.524557045143,
+   "vrefp_q_abs_ramp_fC": 117093.55756678339,
+   "vrefm_q_abs_ramp_fC": 119916.49175529137,
+   "vrefp_q_net_ramp_fC": -112784.88829936522,
+   "vdd_i_peak_uA_ramp": 4598.350231899584,
+   "vin_pad_peak_uA_ramp": 1377.6513991741526,
+   "stuck_on_time_us_ramp": 53.80337885923131,
+   "pwrok_first_high_vdl_V": 0.7955038078214928,
+   "lv_pair_max_V": 2.33126224816621,
+   "v18_over_max_V": 0.011438050687738954,
+   "opt": "base"
+  }
+ },
+ "tt_27_vd1.8_tr1e-06_b1197_nodet_4M": {
+  "id": "tt_27_vd1.8_tr1e-06_b1197_nodet_4M",
+  "harmful": [
+   "P: pwrok high at VDPWR 0.00 V (< 0.5 V, scorer choice)"
+  ],
+  "notes": [
+   "1.8 V pair excursion 2.331 V (lfp.X6), 0.18 ns longest; normal start 2.331 V / 207.8 ns: pre-existing, not worse",
+   "C4 bench row 'safe' FAILS in the ramp: nets ['ie_t', 'il_t', 'se_t', 'sl_t', 'pas_t', 'dh_t', 'dl_t', 'kh_t', 'k0_t'] up to 3.34 V for 2.98 us (VDPWR < 1.0 V; pwrok first high at VDPWR 0.00 V)",
+   "in the ramp window crowbar 373 fC per period (>50, bounded to the ramp; peak 402 uA)",
+   "dh x dl (VREF+ to VREF-) overlap in ramp 0.20 ns, 1.2 fC on VREF+"
+  ],
+  "verdict": "HARMFUL",
+  "sig_mismatch_max": 0.0,
+  "numbers": {
+   "crowbar_peak_uA_ramp": 401.5014301102873,
+   "crowbar_qT_max_ramp_fC": 372.94236148684547,
+   "crowbar_q_ramp_fC": 508.3153618715749,
+   "vrefp_peak_uA_ramp": 755.6054015099844,
+   "vrefm_peak_uA_ramp": 1938.7765304433249,
+   "vrefp_q_abs_ramp_fC": 1190.4756354330752,
+   "vrefm_q_abs_ramp_fC": 3370.928355623396,
+   "vrefp_q_net_ramp_fC": -1110.82243942747,
+   "vdd_i_peak_uA_ramp": 7524.912163488384,
+   "vin_pad_peak_uA_ramp": 1377.4480355723053,
+   "stuck_on_time_us_ramp": 2.9800665082484445,
+   "pwrok_first_high_vdl_V": 1.1357801016202725e-08,
+   "lv_pair_max_V": 2.3312704329344602,
+   "v18_over_max_V": 0.011315011542693654,
+   "opt": "base"
+  }
+ },
+ "tt_27_vd1.8_tr1e-06_b1197_none_4M": {
+  "id": "tt_27_vd1.8_tr1e-06_b1197_none_4M",
+  "harmful": [],
+  "notes": [
+   "1.8 V pair excursion 2.331 V (lfp.X6), 0.18 ns longest; normal start 2.331 V / 207.8 ns: pre-existing, not worse",
+   "C4 bench row 'safe' FAILS in the ramp: nets ['ie_t', 'il_t', 'se_t', 'sl_t', 'pas_t', 'dh_t', 'dl_t', 'kh_t', 'k0_t'] up to 3.34 V for 0.53 us (VDPWR < 1.0 V; pwrok first high at VDPWR 0.81 V)",
+   "in the ramp window crowbar 383 fC per period (>50, bounded to the ramp; peak 402 uA)",
+   "dh x dl (VREF+ to VREF-) overlap in ramp 0.20 ns, 1.1 fC on VREF+"
+  ],
+  "verdict": "NOT SHOWN HARMFUL",
+  "sig_mismatch_max": 0.0,
+  "numbers": {
+   "crowbar_peak_uA_ramp": 401.9994312127824,
+   "crowbar_qT_max_ramp_fC": 383.0332678121722,
+   "crowbar_q_ramp_fC": 518.5076539155591,
+   "vrefp_peak_uA_ramp": 755.4410373295794,
+   "vrefm_peak_uA_ramp": 1938.5945329686572,
+   "vrefp_q_abs_ramp_fC": 1287.359183316765,
+   "vrefm_q_abs_ramp_fC": 3371.9019895712195,
+   "vrefp_q_net_ramp_fC": -1038.3863574420589,
+   "vdd_i_peak_uA_ramp": 7556.745314800662,
+   "vin_pad_peak_uA_ramp": 1372.2059533631746,
+   "stuck_on_time_us_ramp": 0.5270464208873098,
+   "pwrok_first_high_vdl_V": 0.8133925508919054,
+   "lv_pair_max_V": 2.3312689325901275,
+   "v18_over_max_V": 0.011326446340628182,
+   "opt": "base"
+  }
+ },
+ "tt_27_vd1.8_tr1e-06_b504_nodet_4M": {
+  "id": "tt_27_vd1.8_tr1e-06_b504_nodet_4M",
+  "harmful": [
+   "I: C4 bench row 'safe' isl part FAILS: island shunt open (isl margin -2.67 V below 0.8 VAPWR) while VDPWR < 1.0 V and pwrok first high at VDPWR 0.00 V",
+   "P: pwrok high at VDPWR 0.00 V (< 0.5 V, scorer choice)"
+  ],
+  "notes": [
+   "1.8 V pair excursion 2.331 V (lfp.X6), 0.18 ns longest; normal start 2.331 V / 207.8 ns: pre-existing, not worse",
+   "C4 bench row 'safe' FAILS in the ramp: nets ['ie_t', 'il_t', 'se_t', 'sl_t', 'pas_t', 'dh_t', 'k0_t'] up to 3.34 V for 2.98 us (VDPWR < 1.0 V; pwrok first high at VDPWR 0.00 V)",
+   "in the ramp window crowbar 243 fC per period (>50, bounded to the ramp; peak 227 uA)"
+  ],
+  "verdict": "HARMFUL",
+  "sig_mismatch_max": 0.0,
+  "numbers": {
+   "crowbar_peak_uA_ramp": 227.4103459915522,
+   "crowbar_qT_max_ramp_fC": 243.22397986646644,
+   "crowbar_q_ramp_fC": 271.40595531988976,
+   "vrefp_peak_uA_ramp": 755.545786214229,
+   "vrefm_peak_uA_ramp": 1041.7409446278248,
+   "vrefp_q_abs_ramp_fC": 1169.990371975139,
+   "vrefm_q_abs_ramp_fC": 1200.423912947965,
+   "vrefp_q_net_ramp_fC": -1129.4842815882628,
+   "vdd_i_peak_uA_ramp": 4171.167310989432,
+   "vin_pad_peak_uA_ramp": 1366.9869734569754,
+   "stuck_on_time_us_ramp": 2.9801060510510418,
+   "pwrok_first_high_vdl_V": 1.1229203136530734e-08,
+   "lv_pair_max_V": 2.3311777933058417,
+   "v18_over_max_V": 0.011317683817596791,
+   "opt": "base"
+  }
+ },
+ "tt_27_vd1.8_tr1e-06_b504_none_4M": {
+  "id": "tt_27_vd1.8_tr1e-06_b504_none_4M",
+  "harmful": [
+   "I: C4 bench row 'safe' isl part FAILS: island shunt open (isl margin -2.67 V below 0.8 VAPWR) while VDPWR < 1.0 V and pwrok first high at VDPWR 0.81 V"
+  ],
+  "notes": [
+   "1.8 V pair excursion 2.331 V (lfp.X6), 0.18 ns longest; normal start 2.331 V / 207.8 ns: pre-existing, not worse",
+   "C4 bench row 'safe' FAILS in the ramp: nets ['ie_t', 'il_t', 'se_t', 'sl_t', 'pas_t', 'dh_t', 'k0_t'] up to 3.34 V for 2.98 us (VDPWR < 1.0 V; pwrok first high at VDPWR 0.81 V)",
+   "in the ramp window crowbar 243 fC per period (>50, bounded to the ramp; peak 227 uA)"
+  ],
+  "verdict": "HARMFUL",
+  "sig_mismatch_max": 0.0,
+  "numbers": {
+   "crowbar_peak_uA_ramp": 227.37019622425794,
+   "crowbar_qT_max_ramp_fC": 243.21063015986067,
+   "crowbar_q_ramp_fC": 295.8279868669351,
+   "vrefp_peak_uA_ramp": 755.427635145467,
+   "vrefm_peak_uA_ramp": 1041.681319752658,
+   "vrefp_q_abs_ramp_fC": 1170.2520409144302,
+   "vrefm_q_abs_ramp_fC": 1200.475717339016,
+   "vrefp_q_net_ramp_fC": -1129.4437327250396,
+   "vdd_i_peak_uA_ramp": 4325.443782209337,
+   "vin_pad_peak_uA_ramp": 1428.4077403694112,
+   "stuck_on_time_us_ramp": 2.980104166108873,
+   "pwrok_first_high_vdl_V": 0.813399922663808,
+   "lv_pair_max_V": 2.331269258038851,
+   "v18_over_max_V": 0.0113274116638169,
+   "opt": "base"
+  }
+ },
+ "tt_27_vd1.8_tr1e-06_def_isopen_4M": {
+  "id": "tt_27_vd1.8_tr1e-06_def_isopen_4M",
+  "harmful": [
+   "K: isl open (-0.00 V) while rst asserted and VDPWR valid",
+   "I: C4 bench row 'safe' isl part FAILS: island shunt open (isl margin -2.64 V below 0.8 VAPWR) while VDPWR < 1.0 V and pwrok first high at VDPWR 0.81 V"
+  ],
+  "notes": [
+   "1.8 V pair excursion 2.331 V (lfn.X6), 0.18 ns longest; normal start 2.331 V / 207.8 ns: pre-existing, not worse",
+   "C4 bench row 'safe' FAILS in the ramp: nets ['ie_t', 'il_t', 'se_t', 'sl_t', 'pas_t', 'dh_t', 'dl_t', 'kh_t', 'k0_t'] up to 3.34 V for 0.53 us (VDPWR < 1.0 V; pwrok first high at VDPWR 0.81 V)",
+   "in the ramp window crowbar 387 fC per period (>50, bounded to the ramp; peak 403 uA)",
+   "dh x dl (VREF+ to VREF-) overlap in ramp 0.20 ns, 0.9 fC on VREF+"
+  ],
+  "verdict": "HARMFUL",
+  "sig_mismatch_max": 0.0,
+  "numbers": {
+   "crowbar_peak_uA_ramp": 402.58473406767786,
+   "crowbar_qT_max_ramp_fC": 386.98830964635533,
+   "crowbar_q_ramp_fC": 522.4514026124049,
+   "vrefp_peak_uA_ramp": 755.5492612528469,
+   "vrefm_peak_uA_ramp": 1939.278813713517,
+   "vrefp_q_abs_ramp_fC": 1287.414944616905,
+   "vrefm_q_abs_ramp_fC": 3503.9757072846205,
+   "vrefp_q_net_ramp_fC": -1038.2944952021242,
+   "vdd_i_peak_uA_ramp": 6420.524838648412,
+   "vin_pad_peak_uA_ramp": 1377.434443822441,
+   "stuck_on_time_us_ramp": 0.5272564848116204,
+   "pwrok_first_high_vdl_V": 0.8134775557615299,
+   "lv_pair_max_V": 2.3311698518854933,
+   "v18_over_max_V": 0.011327227488237668,
+   "opt": "base"
+  }
+ },
+ "tt_27_vd1.8_tr1e-06_def_none_4M": {
+  "id": "tt_27_vd1.8_tr1e-06_def_none_4M",
+  "harmful": [],
+  "notes": [
+   "1.8 V pair excursion 2.331 V (lfn.X6), 0.18 ns longest; normal start 2.331 V / 207.8 ns: pre-existing, not worse",
+   "C4 bench row 'safe' FAILS in the ramp: nets ['ie_t', 'il_t', 'se_t', 'sl_t', 'pas_t', 'dh_t', 'dl_t', 'kh_t', 'k0_t'] up to 3.34 V for 0.53 us (VDPWR < 1.0 V; pwrok first high at VDPWR 0.81 V)",
+   "in the ramp window crowbar 387 fC per period (>50, bounded to the ramp; peak 403 uA)",
+   "dh x dl (VREF+ to VREF-) overlap in ramp 0.20 ns, 0.9 fC on VREF+"
+  ],
+  "verdict": "NOT SHOWN HARMFUL",
+  "sig_mismatch_max": 0.0,
+  "numbers": {
+   "crowbar_peak_uA_ramp": 402.5662557993054,
+   "crowbar_qT_max_ramp_fC": 387.0038371855107,
+   "crowbar_q_ramp_fC": 522.4837368734463,
+   "vrefp_peak_uA_ramp": 755.5422238496312,
+   "vrefm_peak_uA_ramp": 1939.2878262907795,
+   "vrefp_q_abs_ramp_fC": 1287.449941024489,
+   "vrefm_q_abs_ramp_fC": 3503.9551305685004,
+   "vrefp_q_net_ramp_fC": -1038.2374751996194,
+   "vdd_i_peak_uA_ramp": 6405.041834421255,
+   "vin_pad_peak_uA_ramp": 1374.4065378957644,
+   "stuck_on_time_us_ramp": 0.5272488779622556,
+   "pwrok_first_high_vdl_V": 0.8133926218066065,
+   "lv_pair_max_V": 2.331166979929262,
+   "v18_over_max_V": 0.011317464324066995,
+   "opt": "base"
+  }
+ },
+ "tt_27_vd1.8_trnormal_def_none_4M": {
+  "id": "tt_27_vd1.8_trnormal_def_none_4M",
+  "verdict": "REFERENCE",
+  "numbers": {
+   "lv_pair_max_V": 2.331258429207752,
+   "lv_over_198_longest_ns": 207.81235649531635,
+   "crowbar_qT_max_postrelease_fC": 157.50953399332604,
+   "vdd_i_peak_uA_all": 4139.579291787765
+  }
+ },
+ "tt_27_vd1.8_trstair_def_none_4M": {
+  "id": "tt_27_vd1.8_trstair_def_none_4M",
+  "harmful": [],
+  "notes": [
+   "1.8 V pair excursion 2.331 V (lfp.X6), 0.18 ns longest; normal start 2.331 V / 207.8 ns: pre-existing, not worse",
+   "C4 bench row 'safe' FAILS in the ramp: nets ['ie_t', 'il_t', 'se_t', 'sl_t', 'pas_t', 'dh_t', 'dl_t', 'kh_t', 'k0_t'] up to 3.34 V for 9.97 us (VDPWR < 1.0 V; pwrok first high at VDPWR 0.80 V)",
+   "in the ramp window crowbar 243 fC per period (>50, bounded to the ramp; peak 227 uA)"
+  ],
+  "verdict": "NOT SHOWN HARMFUL",
+  "sig_mismatch_max": 0.0,
+  "numbers": {
+   "crowbar_peak_uA_ramp": 227.45294243539095,
+   "crowbar_qT_max_ramp_fC": 242.82581105934025,
+   "crowbar_q_ramp_fC": 4787.810897848292,
+   "vrefp_peak_uA_ramp": 755.6018594673808,
+   "vrefm_peak_uA_ramp": 1041.750644261055,
+   "vrefp_q_abs_ramp_fC": 20024.272742055582,
+   "vrefm_q_abs_ramp_fC": 21588.770714664734,
+   "vrefp_q_net_ramp_fC": -19126.272059110095,
+   "vdd_i_peak_uA_ramp": 4487.279240251052,
+   "vin_pad_peak_uA_ramp": 1377.6366655245536,
+   "stuck_on_time_us_ramp": 9.971129296792503,
+   "pwrok_first_high_vdl_V": 0.7999993942338643,
+   "lv_pair_max_V": 2.331182339739743,
+   "v18_over_max_V": 0.011304318244964362,
+   "opt": "base"
+  }
+ }
+}

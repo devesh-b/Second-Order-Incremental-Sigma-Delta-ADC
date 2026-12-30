@@ -1,0 +1,9 @@
+Annotation Summary:
+  lines with all attached points covered : 93.00%  (296/315)
+See lines with '%00' in /foss/designs/regr/c9rl/q3/design/c9_digital/tb/../cov/annot
+COV line: 
+COV toggle: 
+COV branch: 
+== un-hit points (file:line text)
+/foss/designs/regr/c9rl/q3/design/c9_digital/tb/../cov/annot/c9_tb.v:9:%000000 input wire [7:0] uio_in,
+/foss/designs/regr/c9rl/q3/design/c9_digital/tb/../cov/annot/c9_tb_wrap_4_2.v:7:%000000 input wire [7:0] uio_in,

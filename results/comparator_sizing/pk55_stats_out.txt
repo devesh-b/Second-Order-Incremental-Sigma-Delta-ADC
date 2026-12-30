@@ -1,0 +1,11 @@
+| group | N | mean mV | sigma mV | min | max | max abs | abs(mu)+3 sigma | CI bootstrap 95 % | CI chi-square 95 % | clipped | n > 60 mV | verdict |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| mc_brk_x6_fs125_162 | 50 | 3.84 (se 4.81) | 34.02 (chi2 28.42-42.40) | -74.07 | 65.67 | 74.07 | 105.91 | 88.3-122.6 | 85.3-140.7 | 0 | 4 | REJECT (expected) |
+| mc_fs125_162 | 200 | -1.27 (se 1.12) | 15.83 (chi2 14.41-17.55) | -48.39 | 34.91 | 48.39 | 48.76 | 44.1-53.5 | 43.2-56.1 | 0 | 0 | PASS |
+| mc_ss125_162 | 200 | 1.41 (se 1.09) | 15.47 (chi2 14.09-17.16) | -34.52 | 43.41 | 43.41 | 47.82 | 43.6-52.2 | 42.3-55.0 | 0 | 0 | PASS |
+
+pairwise correlation of deck results (25 samples per deck; null sd about 0.2):
+- mc_fs125_162 deck j vs mc_ss125_162 deck j (same slot, the pid-collision case): +0.19 -0.02 +0.22 +0.33 +0.16 +0.10 -0.61 +0.08  (max abs 0.61)
+- all 64 fs-vs-ss pairs: mean +0.033, sd 0.191, max abs 0.61
+- all 56 within-set pairs: mean +0.023, sd 0.194, max abs 0.64
+- Fisher z (x sqrt(22)) over all 120 pairs: sd 0.95 (1.0 expected for independent decks), max abs 3.56

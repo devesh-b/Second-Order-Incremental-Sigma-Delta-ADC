@@ -1,0 +1,4 @@
+gate area (W*L*m) on b1_ibn : 2736.0 um2 -> 6.8 pF at 2.5 fF/um2 (ASSUMED)
+    1314.0 um2 (5 dev) /Xota1
+    1314.0 um2 (5 dev) /Xota2
+     108.0 um2 (3 dev) /Xvbuf

@@ -1,0 +1,4 @@
+TIGHTENED sustained limit 1.5
+ss-40_on_base HARMFUL (device limit) [('Vds', 1.862), ('Vds', 1.862)]
+ss-40_off_base INCONCLUSIVE (still drifting) []
+ss-40_on_stronghold HARMFUL (device limit) [('Vds', 1.782), ('Vds', 1.782)]

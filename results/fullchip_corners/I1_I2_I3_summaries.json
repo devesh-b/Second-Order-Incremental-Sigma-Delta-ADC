@@ -1,0 +1,2329 @@
+{
+ "fullchip_confirm_2026-12-24/raw/I1_ff_boost_100us/summary.json": {
+  "dir": "/foss/designs/tt-sd/regr-local/fcc/out/I1_ff_boost_100us",
+  "healthy": true,
+  "pass_gate": true,
+  "problems": [],
+  "runtime_s": 4591,
+  "t_end_us": 209.375,
+  "ok_rises_us": [
+   109.171548
+  ],
+  "ok_drops_us": [],
+  "checks": {
+   "ok_up_at_rel": true,
+   "no_ok_drop_after_rel": true,
+   "ib_settled_at_rel": true,
+   "ib_steady": true,
+   "cm_ok": true,
+   "first_conv_ok": true,
+   "second_conv_ok": true
+  },
+  "nodes": {
+   "vocm_rst": {
+    "whole_trace_longest_over_1p981_ns": 151.6,
+    "peak": 2.2193,
+    "t_us": 109.157,
+    "longest_over_1p981_ns": 151.6,
+    "total_over_ns": 151.6,
+    "minv": 0.4976
+   },
+   "o1p": {
+    "whole_trace_longest_over_1p981_ns": 141.6,
+    "peak": 2.2566,
+    "t_us": 109.132,
+    "longest_over_1p981_ns": 141.6,
+    "total_over_ns": 186.8,
+    "minv": 0.5004
+   },
+   "o1n": {
+    "whole_trace_longest_over_1p981_ns": 141.6,
+    "peak": 2.2494,
+    "t_us": 109.129,
+    "longest_over_1p981_ns": 141.6,
+    "total_over_ns": 174.6,
+    "minv": 0.5004
+   },
+   "o2p": {
+    "whole_trace_longest_over_1p981_ns": 151.6,
+    "peak": 2.377,
+    "t_us": 109.132,
+    "longest_over_1p981_ns": 151.6,
+    "total_over_ns": 151.7,
+    "minv": 0.5099
+   },
+   "o2n": {
+    "whole_trace_longest_over_1p981_ns": 151.6,
+    "peak": 2.3771,
+    "t_us": 109.132,
+    "longest_over_1p981_ns": 151.6,
+    "total_over_ns": 151.7,
+    "minv": 0.5099
+   },
+   "b2p": {
+    "whole_trace_longest_over_1p981_ns": 151.6,
+    "peak": 2.266,
+    "t_us": 109.129,
+    "longest_over_1p981_ns": 151.6,
+    "total_over_ns": 153.2,
+    "minv": 0.4961
+   },
+   "b2n": {
+    "whole_trace_longest_over_1p981_ns": 107.8,
+    "peak": 2.266,
+    "t_us": 109.129,
+    "longest_over_1p981_ns": 107.8,
+    "total_over_ns": 153.0,
+    "minv": 0.4961
+   },
+   "vdd": {
+    "whole_trace_longest_over_1p981_ns": 154970.6,
+    "peak": 3.6,
+    "t_us": 106.251,
+    "longest_over_1p981_ns": 154970.6,
+    "total_over_ns": 154970.6,
+    "minv": 0.0577
+   },
+   "vocm": {
+    "whole_trace_longest_over_1p981_ns": 0.0,
+    "peak": 1.6059,
+    "t_us": 109.134,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 0.5755
+   }
+  },
+  "stress2": [
+   "== /foss/designs/tt-sd/regr-local/fcc/out/I1_ff_boost_100us/ga_nom_ota2-ota2_ff125_N16_O0_boost.csv  verdict ACCEPT (0 OVER)"
+  ],
+  "stress2_rc": 0,
+  "stress2_worst": [
+   "OTA1 Xmin1 pfet_01v8   Vgs              peak  1.024 V at  203.383 us  longest>1.981     0.0 ns  total     0.0 ns  OK",
+   "OTA1 Xmin1 pfet_01v8   Vgd              peak  1.156 V at  205.388 us  longest>1.981     0.0 ns  total     0.0 ns  OK",
+   "OTA1 Xmin1 pfet_01v8   Vds              peak  1.251 V at  201.643 us  longest>1.981     0.0 ns  total     0.0 ns  OK"
+  ],
+  "solver_notes": [
+   "Note: Dynamic gmin stepping completed",
+   "Note: Starting dynamic gmin stepping"
+  ],
+  "digital": {
+   "c6_env": {
+    "min": -0.0,
+    "max": 3.6,
+    "crossings_half_vdd": [
+     109.172
+    ]
+   },
+   "xc6.okc": {
+    "min": -0.003,
+    "max": 3.616,
+    "crossings_half_vdd": [
+     9.405,
+     28.951,
+     108.292
+    ]
+   },
+   "xc6.dv": {
+    "min": -0.005,
+    "max": 3.644,
+    "crossings_half_vdd": [
+     109.166
+    ]
+   },
+   "ok": {
+    "min": -0.003,
+    "max": 3.6,
+    "crossings_half_vdd": [
+     109.174
+    ]
+   }
+  }
+ },
+ "fullchip_confirm_2026-12-24/raw/I1_ss_boost_100us/summary.json": {
+  "dir": "/foss/designs/tt-sd/regr-local/fcc/out/I1_ss_boost_100us",
+  "healthy": true,
+  "pass_gate": true,
+  "problems": [],
+  "runtime_s": 5010,
+  "t_end_us": 209.375,
+  "ok_rises_us": [
+   135.874221
+  ],
+  "ok_drops_us": [],
+  "checks": {
+   "ok_up_at_rel": true,
+   "no_ok_drop_after_rel": true,
+   "ib_settled_at_rel": true,
+   "ib_steady": true,
+   "cm_ok": true,
+   "first_conv_ok": true,
+   "second_conv_ok": true
+  },
+  "nodes": {
+   "vocm_rst": {
+    "whole_trace_longest_over_1p981_ns": 0.0,
+    "peak": 1.893,
+    "t_us": 135.884,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 0.4392
+   },
+   "o1p": {
+    "whole_trace_longest_over_1p981_ns": 8.7,
+    "peak": 2.0269,
+    "t_us": 204.388,
+    "longest_over_1p981_ns": 8.7,
+    "total_over_ns": 8.7,
+    "minv": 0.4159
+   },
+   "o1n": {
+    "whole_trace_longest_over_1p981_ns": 4.0,
+    "peak": 1.9896,
+    "t_us": 208.889,
+    "longest_over_1p981_ns": 4.0,
+    "total_over_ns": 4.0,
+    "minv": 0.4113
+   },
+   "o2p": {
+    "whole_trace_longest_over_1p981_ns": 0.4,
+    "peak": 1.9871,
+    "t_us": 135.884,
+    "longest_over_1p981_ns": 0.4,
+    "total_over_ns": 0.4,
+    "minv": 0.4164
+   },
+   "o2n": {
+    "whole_trace_longest_over_1p981_ns": 0.5,
+    "peak": 1.9871,
+    "t_us": 135.884,
+    "longest_over_1p981_ns": 0.5,
+    "total_over_ns": 0.5,
+    "minv": 0.4165
+   },
+   "b2p": {
+    "whole_trace_longest_over_1p981_ns": 3.4,
+    "peak": 2.17,
+    "t_us": 204.384,
+    "longest_over_1p981_ns": 3.4,
+    "total_over_ns": 5.2,
+    "minv": 0.2555
+   },
+   "b2n": {
+    "whole_trace_longest_over_1p981_ns": 0.2,
+    "peak": 2.0697,
+    "t_us": 142.759,
+    "longest_over_1p981_ns": 0.2,
+    "total_over_ns": 1.3,
+    "minv": 0.1193
+   },
+   "vdd": {
+    "whole_trace_longest_over_1p981_ns": 143897.4,
+    "peak": 3.0,
+    "t_us": 100.376,
+    "longest_over_1p981_ns": 143897.4,
+    "total_over_ns": 143897.4,
+    "minv": 0.0524
+   },
+   "vocm": {
+    "whole_trace_longest_over_1p981_ns": 0.0,
+    "peak": 1.55,
+    "t_us": 135.889,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 0.8397
+   }
+  },
+  "stress2": [
+   "== /foss/designs/tt-sd/regr-local/fcc/out/I1_ss_boost_100us/ga_nom_ota2-ota2_ss-40_N16_O0_boost.csv  verdict ACCEPT (0 OVER)"
+  ],
+  "stress2_rc": 0,
+  "stress2_worst": [
+   "OTA1 Xmin1 pfet_01v8   Vgs              peak  1.332 V at  201.385 us  longest>1.981     0.0 ns  total     0.0 ns  OK",
+   "OTA1 Xmin1 pfet_01v8   Vgd              peak  1.268 V at  201.385 us  longest>1.981     0.0 ns  total     0.0 ns  OK",
+   "OTA1 Xmin1 pfet_01v8   Vds              peak  1.223 V at  204.397 us  longest>1.981     0.0 ns  total     0.0 ns  OK"
+  ],
+  "solver_notes": [
+   "Note: Dynamic gmin stepping completed",
+   "Note: Starting dynamic gmin stepping"
+  ],
+  "digital": {
+   "c6_env": {
+    "min": -0.0,
+    "max": 3.0,
+    "crossings_half_vdd": [
+     0.012,
+     32.25,
+     135.873
+    ]
+   },
+   "xc6.okc": {
+    "min": -0.001,
+    "max": 3.025,
+    "crossings_half_vdd": [
+     0.014,
+     38.349,
+     134.913
+    ]
+   },
+   "xc6.dv": {
+    "min": -0.005,
+    "max": 3.052,
+    "crossings_half_vdd": [
+     135.867
+    ]
+   },
+   "ok": {
+    "min": -0.004,
+    "max": 3.001,
+    "crossings_half_vdd": [
+     0.917,
+     25.858,
+     135.875
+    ]
+   }
+  }
+ },
+ "fullchip_confirm_2026-12-24/raw/I1_ss_boost_1ms/summary.json": {
+  "dir": "/foss/designs/tt-sd/regr-local/fcc/out/I1_ss_boost_1ms",
+  "healthy": true,
+  "pass_gate": true,
+  "problems": [],
+  "runtime_s": 26012,
+  "t_end_us": 1109.375,
+  "ok_rises_us": [
+   722.33853
+  ],
+  "ok_drops_us": [],
+  "checks": {
+   "ok_up_at_rel": true,
+   "no_ok_drop_after_rel": true,
+   "ib_settled_at_rel": true,
+   "ib_steady": true,
+   "cm_ok": true,
+   "first_conv_ok": true,
+   "second_conv_ok": true
+  },
+  "nodes": {
+   "vocm_rst": {
+    "whole_trace_longest_over_1p981_ns": 0.0,
+    "peak": 1.6674,
+    "t_us": 722.185,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 0.8286
+   },
+   "o1p": {
+    "whole_trace_longest_over_1p981_ns": 8.7,
+    "peak": 2.0269,
+    "t_us": 1104.388,
+    "longest_over_1p981_ns": 8.7,
+    "total_over_ns": 8.7,
+    "minv": 0.6379
+   },
+   "o1n": {
+    "whole_trace_longest_over_1p981_ns": 4.0,
+    "peak": 1.9896,
+    "t_us": 1108.889,
+    "longest_over_1p981_ns": 4.0,
+    "total_over_ns": 4.0,
+    "minv": 0.7787
+   },
+   "o2p": {
+    "whole_trace_longest_over_1p981_ns": 0.0,
+    "peak": 1.9378,
+    "t_us": 1104.384,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 0.8305
+   },
+   "o2n": {
+    "whole_trace_longest_over_1p981_ns": 0.0,
+    "peak": 1.9248,
+    "t_us": 1108.884,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 0.8305
+   },
+   "b2p": {
+    "whole_trace_longest_over_1p981_ns": 3.4,
+    "peak": 2.17,
+    "t_us": 1104.384,
+    "longest_over_1p981_ns": 3.4,
+    "total_over_ns": 5.2,
+    "minv": 0.7105
+   },
+   "b2n": {
+    "whole_trace_longest_over_1p981_ns": 0.2,
+    "peak": 2.06,
+    "t_us": 1108.884,
+    "longest_over_1p981_ns": 0.2,
+    "total_over_ns": 0.3,
+    "minv": 0.6509
+   },
+   "vdd": {
+    "whole_trace_longest_over_1p981_ns": 454608.5,
+    "peak": 2.9998,
+    "t_us": 1104.75,
+    "longest_over_1p981_ns": 454608.5,
+    "total_over_ns": 454779.0,
+    "minv": 0.0524
+   },
+   "vocm": {
+    "whole_trace_longest_over_1p981_ns": 0.0,
+    "peak": 1.4973,
+    "t_us": 722.141,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 0.8397
+   }
+  },
+  "stress2": [
+   "== /foss/designs/tt-sd/regr-local/fcc/out/I1_ss_boost_1ms/ga_nom_ota2-ota2_ss-40_N16_O0_boost.csv  verdict ACCEPT (0 OVER)"
+  ],
+  "stress2_rc": 0,
+  "stress2_worst": [
+   "OTA1 Xmin1 pfet_01v8   Vgs              peak  1.332 V at 1101.385 us  longest>1.981     0.0 ns  total     0.0 ns  OK",
+   "OTA1 Xmin1 pfet_01v8   Vgd              peak  1.268 V at 1101.385 us  longest>1.981     0.0 ns  total     0.0 ns  OK",
+   "OTA1 Xmin1 pfet_01v8   Vds              peak  1.447 V at  763.882 us  longest>1.981     0.0 ns  total     0.0 ns  OK"
+  ],
+  "solver_notes": [
+   "Note: Dynamic gmin stepping completed",
+   "Note: Starting dynamic gmin stepping"
+  ],
+  "digital": {
+   "c6_env": {
+    "min": -0.0,
+    "max": 3.0,
+    "crossings_half_vdd": [
+     0.018,
+     201.177,
+     722.339
+    ]
+   },
+   "xc6.okc": {
+    "min": -0.005,
+    "max": 3.0,
+    "crossings_half_vdd": [
+     0.036,
+     280.308,
+     711.295
+    ]
+   },
+   "xc6.dv": {
+    "min": -0.005,
+    "max": 2.22,
+    "crossings_half_vdd": [
+     722.309
+    ]
+   },
+   "ok": {
+    "min": -0.002,
+    "max": 3.001,
+    "crossings_half_vdd": [
+     722.339
+    ]
+   }
+  }
+ },
+ "fullchip_confirm_2026-12-24/raw/I1_tt_boost_100us/summary.json": {
+  "dir": "/foss/designs/tt-sd/regr-local/fcc/out/I1_tt_boost_100us",
+  "healthy": true,
+  "pass_gate": true,
+  "problems": [],
+  "runtime_s": 4638,
+  "t_end_us": 209.375,
+  "ok_rises_us": [
+   119.995116
+  ],
+  "ok_drops_us": [],
+  "checks": {
+   "ok_up_at_rel": true,
+   "no_ok_drop_after_rel": true,
+   "ib_settled_at_rel": true,
+   "ib_steady": true,
+   "cm_ok": true,
+   "first_conv_ok": true,
+   "second_conv_ok": true
+  },
+  "nodes": {
+   "vocm_rst": {
+    "whole_trace_longest_over_1p981_ns": 58.8,
+    "peak": 2.0802,
+    "t_us": 119.998,
+    "longest_over_1p981_ns": 58.8,
+    "total_over_ns": 58.8,
+    "minv": 0.6194
+   },
+   "o1p": {
+    "whole_trace_longest_over_1p981_ns": 72.3,
+    "peak": 2.1262,
+    "t_us": 119.981,
+    "longest_over_1p981_ns": 72.3,
+    "total_over_ns": 91.3,
+    "minv": 0.5858
+   },
+   "o1n": {
+    "whole_trace_longest_over_1p981_ns": 72.3,
+    "peak": 2.1283,
+    "t_us": 201.136,
+    "longest_over_1p981_ns": 72.3,
+    "total_over_ns": 94.6,
+    "minv": 0.5859
+   },
+   "o2p": {
+    "whole_trace_longest_over_1p981_ns": 57.0,
+    "peak": 2.1031,
+    "t_us": 119.981,
+    "longest_over_1p981_ns": 57.0,
+    "total_over_ns": 63.3,
+    "minv": 0.59
+   },
+   "o2n": {
+    "whole_trace_longest_over_1p981_ns": 57.0,
+    "peak": 2.1031,
+    "t_us": 119.981,
+    "longest_over_1p981_ns": 57.0,
+    "total_over_ns": 63.3,
+    "minv": 0.5741
+   },
+   "b2p": {
+    "whole_trace_longest_over_1p981_ns": 35.8,
+    "peak": 2.1829,
+    "t_us": 204.382,
+    "longest_over_1p981_ns": 35.8,
+    "total_over_ns": 56.1,
+    "minv": 0.442
+   },
+   "b2n": {
+    "whole_trace_longest_over_1p981_ns": 35.8,
+    "peak": 2.3182,
+    "t_us": 120.007,
+    "longest_over_1p981_ns": 35.8,
+    "total_over_ns": 53.6,
+    "minv": 0.5211
+   },
+   "vdd": {
+    "whole_trace_longest_over_1p981_ns": 149947.1,
+    "peak": 3.3,
+    "t_us": 114.251,
+    "longest_over_1p981_ns": 149947.1,
+    "total_over_ns": 149947.1,
+    "minv": 0.0532
+   },
+   "vocm": {
+    "whole_trace_longest_over_1p981_ns": 0.0,
+    "peak": 1.5521,
+    "t_us": 125.385,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 0.7458
+   }
+  },
+  "stress2": [
+   "== /foss/designs/tt-sd/regr-local/fcc/out/I1_tt_boost_100us/ga_nom_ota2-ota2_tt27_N16_O0_boost.csv  verdict ACCEPT (0 OVER)"
+  ],
+  "stress2_rc": 0,
+  "stress2_worst": [
+   "OTA1 Xmin1 pfet_01v8   Vgs              peak  1.210 V at  201.383 us  longest>1.981     0.0 ns  total     0.0 ns  OK",
+   "OTA1 Xmin1 pfet_01v8   Vgd              peak  1.149 V at  201.135 us  longest>1.981     0.0 ns  total     0.0 ns  OK",
+   "OTA1 Xmin1 pfet_01v8   Vds              peak  1.235 V at  208.666 us  longest>1.981     0.0 ns  total     0.0 ns  OK"
+  ],
+  "solver_notes": [
+   "Note: Dynamic gmin stepping completed",
+   "Note: Starting dynamic gmin stepping"
+  ],
+  "digital": {
+   "c6_env": {
+    "min": -0.001,
+    "max": 3.3,
+    "crossings_half_vdd": [
+     0.106,
+     18.591,
+     119.995
+    ]
+   },
+   "xc6.okc": {
+    "min": -0.002,
+    "max": 3.324,
+    "crossings_half_vdd": [
+     0.291,
+     18.571,
+     25.64,
+     36.444,
+     119.096
+    ]
+   },
+   "xc6.dv": {
+    "min": -0.006,
+    "max": 3.341,
+    "crossings_half_vdd": [
+     119.991
+    ]
+   },
+   "ok": {
+    "min": -0.006,
+    "max": 3.3,
+    "crossings_half_vdd": [
+     0.982,
+     13.271,
+     119.998
+    ]
+   }
+  }
+ },
+ "fullchip_confirm_2026-12-24/raw/I2_ff_basePU_1us/summary.json": {
+  "dir": "/foss/designs/tt-sd/regr-local/fcc/out/I2_ff_basePU_1us",
+  "healthy": true,
+  "pass_gate": true,
+  "problems": [],
+  "runtime_s": 1474,
+  "t_end_us": 118.75,
+  "ok_rises_us": [
+   42.236593299999996
+  ],
+  "ok_drops_us": [],
+  "checks": {
+   "ok_up_at_rel": true,
+   "no_ok_drop_after_rel": true,
+   "ib_settled_at_rel": true,
+   "ib_steady": true,
+   "cm_ok": true,
+   "first_conv_ok": true,
+   "second_conv_ok": true
+  },
+  "nodes": {
+   "vocm_rst": {
+    "whole_trace_longest_over_1p981_ns": 0.0,
+    "peak": 1.8313,
+    "t_us": 42.196,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 0.4979
+   },
+   "o1p": {
+    "whole_trace_longest_over_1p981_ns": 19.1,
+    "peak": 2.0927,
+    "t_us": 108.759,
+    "longest_over_1p981_ns": 19.1,
+    "total_over_ns": 94.4,
+    "minv": 0.5006
+   },
+   "o1n": {
+    "whole_trace_longest_over_1p981_ns": 31.4,
+    "peak": 2.2194,
+    "t_us": 102.26,
+    "longest_over_1p981_ns": 31.4,
+    "total_over_ns": 80.0,
+    "minv": 0.5006
+   },
+   "o2p": {
+    "whole_trace_longest_over_1p981_ns": 0.2,
+    "peak": 2.018,
+    "t_us": 103.257,
+    "longest_over_1p981_ns": 0.2,
+    "total_over_ns": 0.2,
+    "minv": 0.5101
+   },
+   "o2n": {
+    "whole_trace_longest_over_1p981_ns": 4.1,
+    "peak": 2.0389,
+    "t_us": 111.257,
+    "longest_over_1p981_ns": 4.1,
+    "total_over_ns": 8.9,
+    "minv": 0.5101
+   },
+   "b2p": {
+    "whole_trace_longest_over_1p981_ns": 0.3,
+    "peak": 2.2255,
+    "t_us": 108.757,
+    "longest_over_1p981_ns": 0.3,
+    "total_over_ns": 1.8,
+    "minv": 0.4726
+   },
+   "b2n": {
+    "whole_trace_longest_over_1p981_ns": 0.2,
+    "peak": 2.135,
+    "t_us": 117.757,
+    "longest_over_1p981_ns": 0.2,
+    "total_over_ns": 1.1,
+    "minv": 0.353
+   },
+   "vdd": {
+    "whole_trace_longest_over_1p981_ns": 118191.0,
+    "peak": 3.6,
+    "t_us": 7.501,
+    "longest_over_1p981_ns": 118191.0,
+    "total_over_ns": 118191.0,
+    "minv": 0.0577
+   },
+   "vocm": {
+    "whole_trace_longest_over_1p981_ns": 0.0,
+    "peak": 1.5407,
+    "t_us": 48.759,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 0.5755
+   }
+  },
+  "stress2": [
+   "== /foss/designs/tt-sd/regr-local/fcc/out/I2_ff_basePU_1us/ga_nom_ota2-ota2_ff125_N16_O0.csv  verdict ACCEPT (0 OVER)"
+  ],
+  "stress2_rc": 0,
+  "stress2_worst": [
+   "OTA1 Xmin1 pfet_01v8   Vgs              peak  1.007 V at  108.258 us  longest>1.981     0.0 ns  total     0.0 ns  OK",
+   "OTA1 Xmin1 pfet_01v8   Vgd              peak  1.228 V at  110.765 us  longest>1.981     0.0 ns  total     0.0 ns  OK",
+   "OTA1 Xmin1 pfet_01v8   Vds              peak  1.258 V at  101.781 us  longest>1.981     0.0 ns  total     0.0 ns  OK"
+  ],
+  "solver_notes": [],
+  "digital": {
+   "c6_env": {
+    "min": -0.0,
+    "max": 3.6,
+    "crossings_half_vdd": [
+     0.039,
+     0.23,
+     42.237
+    ]
+   },
+   "xc6.okc": {
+    "min": -0.0,
+    "max": 3.614,
+    "crossings_half_vdd": [
+     0.252,
+     1.216,
+     40.655
+    ]
+   },
+   "xc6.dv": {
+    "min": -0.006,
+    "max": 3.651,
+    "crossings_half_vdd": [
+     0.29,
+     1.213,
+     42.226
+    ]
+   },
+   "ok": {
+    "min": -0.004,
+    "max": 3.601,
+    "crossings_half_vdd": [
+     0.039,
+     0.198,
+     42.239
+    ]
+   }
+  }
+ },
+ "fullchip_confirm_2026-12-24/raw/I2_ff_bdown_control/summary.json": {
+  "dir": "/foss/designs/tt-sd/regr-local/fcc/out/I2_ff_bdown_control",
+  "healthy": true,
+  "pass_gate": false,
+  "problems": [],
+  "runtime_s": 4094,
+  "t_end_us": 115.0,
+  "ok_rises_us": [
+   41.5092938
+  ],
+  "ok_drops_us": [],
+  "checks": {
+   "ok_up_at_rel": true,
+   "no_ok_drop_after_rel": true,
+   "ib_settled_at_rel": false,
+   "ib_steady": false,
+   "cm_ok": false,
+   "first_conv_ok": true,
+   "second_conv_ok": true
+  },
+  "nodes": {
+   "vocm_rst": {
+    "whole_trace_longest_over_1p981_ns": 72.8,
+    "peak": 1.5597,
+    "t_us": 106.261,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 1.2046
+   },
+   "o1p": {
+    "whole_trace_longest_over_1p981_ns": 76.6,
+    "peak": 2.0759,
+    "t_us": 104.383,
+    "longest_over_1p981_ns": 9.2,
+    "total_over_ns": 41.0,
+    "minv": 0.6361
+   },
+   "o1n": {
+    "whole_trace_longest_over_1p981_ns": 76.6,
+    "peak": 2.1956,
+    "t_us": 101.134,
+    "longest_over_1p981_ns": 21.4,
+    "total_over_ns": 130.8,
+    "minv": 0.5047
+   },
+   "o2p": {
+    "whole_trace_longest_over_1p981_ns": 55.6,
+    "peak": 1.9872,
+    "t_us": 101.632,
+    "longest_over_1p981_ns": 0.1,
+    "total_over_ns": 0.1,
+    "minv": 0.7763
+   },
+   "o2n": {
+    "whole_trace_longest_over_1p981_ns": 55.6,
+    "peak": 1.9796,
+    "t_us": 101.132,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 0.9133
+   },
+   "b2p": {
+    "whole_trace_longest_over_1p981_ns": 44.6,
+    "peak": 2.2232,
+    "t_us": 104.382,
+    "longest_over_1p981_ns": 0.3,
+    "total_over_ns": 1.6,
+    "minv": 0.6886
+   },
+   "b2n": {
+    "whole_trace_longest_over_1p981_ns": 44.6,
+    "peak": 2.1302,
+    "t_us": 113.132,
+    "longest_over_1p981_ns": 0.2,
+    "total_over_ns": 1.4,
+    "minv": 0.9491
+   },
+   "vdd": {
+    "whole_trace_longest_over_1p981_ns": 114442.5,
+    "peak": 3.5999,
+    "t_us": 108.367,
+    "longest_over_1p981_ns": 15000.0,
+    "total_over_ns": 15000.0,
+    "minv": 3.596
+   },
+   "vocm": {
+    "whole_trace_longest_over_1p981_ns": 0.0,
+    "peak": 1.499,
+    "t_us": 101.132,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 1.4408
+   }
+  },
+  "stress2": [
+   "== /foss/designs/tt-sd/regr-local/fcc/out/I2_ff_bdown_control/ga_nom_ota2-ota2_ff125_N16_O0_boost.csv  verdict ACCEPT (0 OVER)"
+  ],
+  "stress2_rc": 0,
+  "stress2_worst": [
+   "OTA1 Xmin1 pfet_01v8   Vgs              peak  1.024 V at  103.383 us  longest>1.981     0.0 ns  total     0.0 ns  OK",
+   "OTA1 Xmin1 pfet_01v8   Vgd              peak  1.469 V at  106.642 us  longest>1.981     0.0 ns  total     0.0 ns  OK",
+   "OTA1 Xmin1 pfet_01v8   Vds              peak  1.513 V at  114.448 us  longest>1.981     0.0 ns  total     0.0 ns  OK"
+  ],
+  "solver_notes": [
+   "Note: Dynamic gmin stepping completed",
+   "Note: Starting dynamic gmin stepping"
+  ],
+  "digital": {
+   "c6_env": {
+    "min": 3.596,
+    "max": 3.6,
+    "crossings_half_vdd": [
+     0.033,
+     0.23,
+     41.506
+    ]
+   },
+   "xc6.okc": {
+    "min": 3.596,
+    "max": 3.6,
+    "crossings_half_vdd": [
+     0.252,
+     1.217,
+     40.59
+    ]
+   },
+   "xc6.dv": {
+    "min": -0.007,
+    "max": 0.011,
+    "crossings_half_vdd": [
+     0.291,
+     1.215,
+     41.5
+    ]
+   },
+   "ok": {
+    "min": 3.596,
+    "max": 3.601,
+    "crossings_half_vdd": [
+     0.038,
+     0.198,
+     41.51
+    ]
+   }
+  }
+ },
+ "fullchip_confirm_2026-12-24/raw/I2_ff_bdown_keeper/summary.json": {
+  "dir": "/foss/designs/tt-sd/regr-local/fcc/out/I2_ff_bdown_keeper",
+  "healthy": true,
+  "pass_gate": false,
+  "problems": [],
+  "runtime_s": 4085,
+  "t_end_us": 115.0,
+  "ok_rises_us": [
+   41.5091698
+  ],
+  "ok_drops_us": [],
+  "checks": {
+   "ok_up_at_rel": true,
+   "no_ok_drop_after_rel": true,
+   "ib_settled_at_rel": false,
+   "ib_steady": false,
+   "cm_ok": false,
+   "first_conv_ok": true,
+   "second_conv_ok": true
+  },
+  "nodes": {
+   "vocm_rst": {
+    "whole_trace_longest_over_1p981_ns": 72.9,
+    "peak": 1.5426,
+    "t_us": 105.542,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 1.3077
+   },
+   "o1p": {
+    "whole_trace_longest_over_1p981_ns": 76.8,
+    "peak": 2.0758,
+    "t_us": 104.383,
+    "longest_over_1p981_ns": 9.2,
+    "total_over_ns": 53.1,
+    "minv": 0.6946
+   },
+   "o1n": {
+    "whole_trace_longest_over_1p981_ns": 76.8,
+    "peak": 2.1956,
+    "t_us": 101.134,
+    "longest_over_1p981_ns": 20.1,
+    "total_over_ns": 140.4,
+    "minv": 0.5861
+   },
+   "o2p": {
+    "whole_trace_longest_over_1p981_ns": 55.4,
+    "peak": 1.9872,
+    "t_us": 101.632,
+    "longest_over_1p981_ns": 0.1,
+    "total_over_ns": 0.1,
+    "minv": 0.8271
+   },
+   "o2n": {
+    "whole_trace_longest_over_1p981_ns": 55.4,
+    "peak": 1.9796,
+    "t_us": 101.132,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 0.9585
+   },
+   "b2p": {
+    "whole_trace_longest_over_1p981_ns": 44.5,
+    "peak": 2.2232,
+    "t_us": 104.382,
+    "longest_over_1p981_ns": 0.3,
+    "total_over_ns": 1.6,
+    "minv": 0.7766
+   },
+   "b2n": {
+    "whole_trace_longest_over_1p981_ns": 44.5,
+    "peak": 2.1435,
+    "t_us": 113.132,
+    "longest_over_1p981_ns": 0.2,
+    "total_over_ns": 1.6,
+    "minv": 0.9767
+   },
+   "vdd": {
+    "whole_trace_longest_over_1p981_ns": 114442.5,
+    "peak": 3.5999,
+    "t_us": 106.867,
+    "longest_over_1p981_ns": 15000.0,
+    "total_over_ns": 15000.0,
+    "minv": 3.596
+   },
+   "vocm": {
+    "whole_trace_longest_over_1p981_ns": 0.0,
+    "peak": 1.499,
+    "t_us": 101.132,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 1.4552
+   }
+  },
+  "stress2": [
+   "== /foss/designs/tt-sd/regr-local/fcc/out/I2_ff_bdown_keeper/ga_nom_ota2-ota2_ff125_N16_O0_boost.csv  verdict ACCEPT (0 OVER)"
+  ],
+  "stress2_rc": 0,
+  "stress2_worst": [
+   "OTA1 Xmin1 pfet_01v8   Vgs              peak  1.024 V at  103.383 us  longest>1.981     0.0 ns  total     0.0 ns  OK",
+   "OTA1 Xmin1 pfet_01v8   Vgd              peak  1.398 V at  106.641 us  longest>1.981     0.0 ns  total     0.0 ns  OK",
+   "OTA1 Xmin1 pfet_01v8   Vds              peak  1.439 V at  106.695 us  longest>1.981     0.0 ns  total     0.0 ns  OK"
+  ],
+  "solver_notes": [
+   "Note: Dynamic gmin stepping completed",
+   "Note: Starting dynamic gmin stepping"
+  ],
+  "digital": {
+   "c6_env": {
+    "min": 3.596,
+    "max": 3.6,
+    "crossings_half_vdd": [
+     0.033,
+     0.23,
+     41.506
+    ]
+   },
+   "xc6.okc": {
+    "min": 3.596,
+    "max": 3.6,
+    "crossings_half_vdd": [
+     0.252,
+     1.217,
+     40.589
+    ]
+   },
+   "xc6.dv": {
+    "min": -0.006,
+    "max": 0.01,
+    "crossings_half_vdd": [
+     0.292,
+     1.215,
+     41.5
+    ]
+   },
+   "ok": {
+    "min": 3.596,
+    "max": 3.601,
+    "crossings_half_vdd": [
+     0.038,
+     0.198,
+     41.51
+    ]
+   }
+  }
+ },
+ "fullchip_confirm_2026-12-24/raw/I2_ss_basePU_1us/summary.json": {
+  "dir": "/foss/designs/tt-sd/regr-local/fcc/out/I2_ss_basePU_1us",
+  "healthy": true,
+  "pass_gate": true,
+  "problems": [],
+  "runtime_s": 2049,
+  "t_end_us": 118.75,
+  "ok_rises_us": [
+   60.8374084
+  ],
+  "ok_drops_us": [],
+  "checks": {
+   "ok_up_at_rel": true,
+   "no_ok_drop_after_rel": true,
+   "ib_settled_at_rel": true,
+   "ib_steady": true,
+   "cm_ok": true,
+   "first_conv_ok": true,
+   "second_conv_ok": true
+  },
+  "nodes": {
+   "vocm_rst": {
+    "whole_trace_longest_over_1p981_ns": 0.0,
+    "peak": 1.7193,
+    "t_us": 60.834,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 0.4745
+   },
+   "o1p": {
+    "whole_trace_longest_over_1p981_ns": 16.1,
+    "peak": 2.0575,
+    "t_us": 108.763,
+    "longest_over_1p981_ns": 16.1,
+    "total_over_ns": 43.2,
+    "minv": 0.4515
+   },
+   "o1n": {
+    "whole_trace_longest_over_1p981_ns": 12.5,
+    "peak": 2.0161,
+    "t_us": 117.764,
+    "longest_over_1p981_ns": 12.5,
+    "total_over_ns": 12.5,
+    "minv": 0.4515
+   },
+   "o2p": {
+    "whole_trace_longest_over_1p981_ns": 0.0,
+    "peak": 1.9736,
+    "t_us": 103.259,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 0.4521
+   },
+   "o2n": {
+    "whole_trace_longest_over_1p981_ns": 0.0,
+    "peak": 1.9569,
+    "t_us": 102.261,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 0.4522
+   },
+   "b2p": {
+    "whole_trace_longest_over_1p981_ns": 3.4,
+    "peak": 2.1834,
+    "t_us": 108.759,
+    "longest_over_1p981_ns": 3.4,
+    "total_over_ns": 5.4,
+    "minv": 0.3216
+   },
+   "b2n": {
+    "whole_trace_longest_over_1p981_ns": 0.2,
+    "peak": 2.0723,
+    "t_us": 117.759,
+    "longest_over_1p981_ns": 0.2,
+    "total_over_ns": 0.6,
+    "minv": 0.3777
+   },
+   "vdd": {
+    "whole_trace_longest_over_1p981_ns": 118083.5,
+    "peak": 3.0,
+    "t_us": 7.751,
+    "longest_over_1p981_ns": 118083.5,
+    "total_over_ns": 118083.5,
+    "minv": 0.0524
+   },
+   "vocm": {
+    "whole_trace_longest_over_1p981_ns": 0.0,
+    "peak": 1.5186,
+    "t_us": 66.765,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 0.8397
+   }
+  },
+  "stress2": [
+   "== /foss/designs/tt-sd/regr-local/fcc/out/I2_ss_basePU_1us/ga_nom_ota2-ota2_ss-40_N16_O0.csv  verdict ACCEPT (0 OVER)"
+  ],
+  "stress2_rc": 0,
+  "stress2_worst": [
+   "OTA1 Xmin1 pfet_01v8   Vgs              peak  1.318 V at  106.760 us  longest>1.981     0.0 ns  total     0.0 ns  OK",
+   "OTA1 Xmin1 pfet_01v8   Vgd              peak  1.243 V at  104.760 us  longest>1.981     0.0 ns  total     0.0 ns  OK",
+   "OTA1 Xmin1 pfet_01v8   Vds              peak  1.208 V at  110.836 us  longest>1.981     0.0 ns  total     0.0 ns  OK"
+  ],
+  "solver_notes": [
+   "Note: Dynamic gmin stepping completed",
+   "Note: Starting dynamic gmin stepping"
+  ],
+  "digital": {
+   "c6_env": {
+    "min": -0.0,
+    "max": 3.0,
+    "crossings_half_vdd": [
+     0.011,
+     0.599,
+     60.834
+    ]
+   },
+   "xc6.okc": {
+    "min": -0.001,
+    "max": 3.017,
+    "crossings_half_vdd": [
+     0.011,
+     0.569,
+     58.924
+    ]
+   },
+   "xc6.dv": {
+    "min": -0.006,
+    "max": 3.123,
+    "crossings_half_vdd": [
+     0.579,
+     0.676,
+     60.818
+    ]
+   },
+   "ok": {
+    "min": -0.003,
+    "max": 3.001,
+    "crossings_half_vdd": [
+     0.026,
+     0.569,
+     60.842
+    ]
+   }
+  }
+ },
+ "fullchip_confirm_2026-12-24/raw/I2_ss_basePU_1us_hold1_MF/summary.json": {
+  "dir": "/foss/designs/tt-sd/regr-local/fcc/out/I2_ss_basePU_1us_hold1_MF",
+  "healthy": true,
+  "pass_gate": true,
+  "problems": [],
+  "runtime_s": 2071,
+  "t_end_us": 118.75,
+  "ok_rises_us": [
+   60.856460899999995
+  ],
+  "ok_drops_us": [],
+  "checks": {
+   "ok_up_at_rel": true,
+   "no_ok_drop_after_rel": true,
+   "ib_settled_at_rel": true,
+   "ib_steady": true,
+   "cm_ok": true,
+   "first_conv_ok": true,
+   "second_conv_ok": true
+  },
+  "nodes": {
+   "vocm_rst": {
+    "whole_trace_longest_over_1p981_ns": 60343.9,
+    "peak": 2.8515,
+    "t_us": 60.876,
+    "longest_over_1p981_ns": 60343.9,
+    "total_over_ns": 60343.9,
+    "minv": 0.8286
+   },
+   "o1p": {
+    "whole_trace_longest_over_1p981_ns": 60317.0,
+    "peak": 2.8535,
+    "t_us": 60.866,
+    "longest_over_1p981_ns": 60317.0,
+    "total_over_ns": 60360.2,
+    "minv": 0.616
+   },
+   "o1n": {
+    "whole_trace_longest_over_1p981_ns": 60317.0,
+    "peak": 2.8535,
+    "t_us": 60.866,
+    "longest_over_1p981_ns": 60317.0,
+    "total_over_ns": 60329.5,
+    "minv": 0.7533
+   },
+   "o2p": {
+    "whole_trace_longest_over_1p981_ns": 60327.0,
+    "peak": 2.8524,
+    "t_us": 60.866,
+    "longest_over_1p981_ns": 60327.0,
+    "total_over_ns": 60327.0,
+    "minv": 0.8305
+   },
+   "o2n": {
+    "whole_trace_longest_over_1p981_ns": 60327.0,
+    "peak": 2.8524,
+    "t_us": 60.866,
+    "longest_over_1p981_ns": 60327.0,
+    "total_over_ns": 60327.0,
+    "minv": 0.8305
+   },
+   "b2p": {
+    "whole_trace_longest_over_1p981_ns": 60240.9,
+    "peak": 2.8515,
+    "t_us": 60.876,
+    "longest_over_1p981_ns": 60240.9,
+    "total_over_ns": 60351.3,
+    "minv": 0.6874
+   },
+   "b2n": {
+    "whole_trace_longest_over_1p981_ns": 60240.2,
+    "peak": 2.8515,
+    "t_us": 60.876,
+    "longest_over_1p981_ns": 60240.2,
+    "total_over_ns": 60346.6,
+    "minv": 0.5234
+   },
+   "vdd": {
+    "whole_trace_longest_over_1p981_ns": 118079.7,
+    "peak": 3.0,
+    "t_us": 8.512,
+    "longest_over_1p981_ns": 118079.7,
+    "total_over_ns": 118079.7,
+    "minv": 0.0524
+   },
+   "vocm": {
+    "whole_trace_longest_over_1p981_ns": 0.0,
+    "peak": 1.6859,
+    "t_us": 60.765,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 0.8397
+   }
+  },
+  "stress2": [
+   "== /foss/designs/tt-sd/regr-local/fcc/out/I2_ss_basePU_1us_hold1_MF/ga_vb_hold1_ota2-ota2_ss-40_N16_O0.csv  verdict ACCEPT (0 OVER)"
+  ],
+  "stress2_rc": 0,
+  "stress2_worst": [
+   "OTA1 Xmin1 pfet_01v8   Vgs              peak  1.318 V at  106.760 us  longest>1.981     0.0 ns  total     0.0 ns  OK",
+   "OTA1 Xmin1 pfet_01v8   Vgd              peak  1.243 V at  104.760 us  longest>1.981     0.0 ns  total     0.0 ns  OK",
+   "OTA1 Xmin1 pfet_01v8   Vds              peak  1.208 V at  110.836 us  longest>1.981     0.0 ns  total     0.0 ns  OK"
+  ],
+  "solver_notes": [
+   "Note: Dynamic gmin stepping completed",
+   "Note: Starting dynamic gmin stepping"
+  ],
+  "digital": {
+   "c6_env": {
+    "min": -0.0,
+    "max": 3.0,
+    "crossings_half_vdd": [
+     0.011,
+     0.59,
+     60.856
+    ]
+   },
+   "xc6.okc": {
+    "min": -0.002,
+    "max": 3.027,
+    "crossings_half_vdd": [
+     0.011,
+     0.57,
+     58.922
+    ]
+   },
+   "xc6.dv": {
+    "min": -0.006,
+    "max": 3.091,
+    "crossings_half_vdd": [
+     0.58,
+     0.68,
+     60.829
+    ]
+   },
+   "ok": {
+    "min": -0.004,
+    "max": 3.001,
+    "crossings_half_vdd": [
+     0.026,
+     0.57,
+     60.861
+    ]
+   }
+  }
+ },
+ "fullchip_confirm_2026-12-24/raw/I2_ss_bdown_control/summary.json": {
+  "dir": "/foss/designs/tt-sd/regr-local/fcc/out/I2_ss_bdown_control",
+  "healthy": true,
+  "pass_gate": false,
+  "problems": [],
+  "runtime_s": 3150,
+  "t_end_us": 115.0,
+  "ok_rises_us": [
+   59.890809399999995
+  ],
+  "ok_drops_us": [],
+  "checks": {
+   "ok_up_at_rel": true,
+   "no_ok_drop_after_rel": true,
+   "ib_settled_at_rel": false,
+   "ib_steady": false,
+   "cm_ok": false,
+   "first_conv_ok": true,
+   "second_conv_ok": true
+  },
+  "nodes": {
+   "vocm_rst": {
+    "whole_trace_longest_over_1p981_ns": 0.0,
+    "peak": 1.5748,
+    "t_us": 105.57,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 1.3045
+   },
+   "o1p": {
+    "whole_trace_longest_over_1p981_ns": 8.7,
+    "peak": 2.0269,
+    "t_us": 104.388,
+    "longest_over_1p981_ns": 8.7,
+    "total_over_ns": 8.7,
+    "minv": 0.6379
+   },
+   "o1n": {
+    "whole_trace_longest_over_1p981_ns": 14.0,
+    "peak": 2.0223,
+    "t_us": 113.143,
+    "longest_over_1p981_ns": 14.0,
+    "total_over_ns": 39.0,
+    "minv": 0.5952
+   },
+   "o2p": {
+    "whole_trace_longest_over_1p981_ns": 1.3,
+    "peak": 1.9378,
+    "t_us": 104.384,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 0.9691
+   },
+   "o2n": {
+    "whole_trace_longest_over_1p981_ns": 0.7,
+    "peak": 1.964,
+    "t_us": 113.134,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 1.0369
+   },
+   "b2p": {
+    "whole_trace_longest_over_1p981_ns": 3.4,
+    "peak": 2.17,
+    "t_us": 104.384,
+    "longest_over_1p981_ns": 3.4,
+    "total_over_ns": 5.2,
+    "minv": 0.8687
+   },
+   "b2n": {
+    "whole_trace_longest_over_1p981_ns": 0.2,
+    "peak": 2.0855,
+    "t_us": 113.134,
+    "longest_over_1p981_ns": 0.2,
+    "total_over_ns": 1.8,
+    "minv": 0.9372
+   },
+   "vdd": {
+    "whole_trace_longest_over_1p981_ns": 114333.8,
+    "peak": 2.9999,
+    "t_us": 107.368,
+    "longest_over_1p981_ns": 15000.0,
+    "total_over_ns": 15000.0,
+    "minv": 2.9977
+   },
+   "vocm": {
+    "whole_trace_longest_over_1p981_ns": 0.0,
+    "peak": 1.4914,
+    "t_us": 100.884,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 1.4567
+   }
+  },
+  "stress2": [
+   "== /foss/designs/tt-sd/regr-local/fcc/out/I2_ss_bdown_control/ga_nom_ota2-ota2_ss-40_N16_O0_boost.csv  verdict ACCEPT (0 OVER)"
+  ],
+  "stress2_rc": 0,
+  "stress2_worst": [
+   "OTA1 Xmin1 pfet_01v8   Vgs              peak  1.332 V at  101.385 us  longest>1.981     0.0 ns  total     0.0 ns  OK",
+   "OTA1 Xmin1 pfet_01v8   Vgd              peak  1.268 V at  101.385 us  longest>1.981     0.0 ns  total     0.0 ns  OK",
+   "OTA1 Xmin1 pfet_01v8   Vds              peak  1.399 V at  110.956 us  longest>1.981     0.0 ns  total     0.0 ns  OK"
+  ],
+  "solver_notes": [
+   "Note: Dynamic gmin stepping completed",
+   "Note: Starting dynamic gmin stepping"
+  ],
+  "digital": {
+   "c6_env": {
+    "min": 2.998,
+    "max": 3.0,
+    "crossings_half_vdd": [
+     0.011,
+     0.598,
+     59.89
+    ]
+   },
+   "xc6.okc": {
+    "min": 2.998,
+    "max": 3.0,
+    "crossings_half_vdd": [
+     0.011,
+     0.568,
+     58.906
+    ]
+   },
+   "xc6.dv": {
+    "min": -0.005,
+    "max": 0.013,
+    "crossings_half_vdd": [
+     0.588,
+     0.681,
+     59.881
+    ]
+   },
+   "ok": {
+    "min": 2.998,
+    "max": 3.001,
+    "crossings_half_vdd": [
+     0.026,
+     0.568,
+     59.892
+    ]
+   }
+  }
+ },
+ "fullchip_confirm_2026-12-24/raw/I2_ss_bdown_keeper/summary.json": {
+  "dir": "/foss/designs/tt-sd/regr-local/fcc/out/I2_ss_bdown_keeper",
+  "healthy": true,
+  "pass_gate": false,
+  "problems": [],
+  "runtime_s": 3146,
+  "t_end_us": 115.0,
+  "ok_rises_us": [
+   59.8908154
+  ],
+  "ok_drops_us": [],
+  "checks": {
+   "ok_up_at_rel": true,
+   "no_ok_drop_after_rel": true,
+   "ib_settled_at_rel": false,
+   "ib_steady": false,
+   "cm_ok": false,
+   "first_conv_ok": true,
+   "second_conv_ok": true
+  },
+  "nodes": {
+   "vocm_rst": {
+    "whole_trace_longest_over_1p981_ns": 0.0,
+    "peak": 1.5576,
+    "t_us": 105.395,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 1.3799
+   },
+   "o1p": {
+    "whole_trace_longest_over_1p981_ns": 8.7,
+    "peak": 2.0269,
+    "t_us": 104.388,
+    "longest_over_1p981_ns": 8.7,
+    "total_over_ns": 8.7,
+    "minv": 0.6379
+   },
+   "o1n": {
+    "whole_trace_longest_over_1p981_ns": 15.3,
+    "peak": 2.0316,
+    "t_us": 113.141,
+    "longest_over_1p981_ns": 15.3,
+    "total_over_ns": 51.3,
+    "minv": 0.6826
+   },
+   "o2p": {
+    "whole_trace_longest_over_1p981_ns": 1.3,
+    "peak": 1.9378,
+    "t_us": 104.384,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 1.0104
+   },
+   "o2n": {
+    "whole_trace_longest_over_1p981_ns": 0.7,
+    "peak": 1.9648,
+    "t_us": 113.134,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 1.0369
+   },
+   "b2p": {
+    "whole_trace_longest_over_1p981_ns": 3.4,
+    "peak": 2.17,
+    "t_us": 104.384,
+    "longest_over_1p981_ns": 3.4,
+    "total_over_ns": 5.2,
+    "minv": 0.9344
+   },
+   "b2n": {
+    "whole_trace_longest_over_1p981_ns": 0.3,
+    "peak": 2.088,
+    "t_us": 113.134,
+    "longest_over_1p981_ns": 0.3,
+    "total_over_ns": 1.8,
+    "minv": 0.9372
+   },
+   "vdd": {
+    "whole_trace_longest_over_1p981_ns": 114333.8,
+    "peak": 2.9999,
+    "t_us": 106.118,
+    "longest_over_1p981_ns": 15000.0,
+    "total_over_ns": 15000.0,
+    "minv": 2.9977
+   },
+   "vocm": {
+    "whole_trace_longest_over_1p981_ns": 0.0,
+    "peak": 1.492,
+    "t_us": 105.384,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 1.4682
+   }
+  },
+  "stress2": [
+   "== /foss/designs/tt-sd/regr-local/fcc/out/I2_ss_bdown_keeper/ga_nom_ota2-ota2_ss-40_N16_O0_boost.csv  verdict ACCEPT (0 OVER)"
+  ],
+  "stress2_rc": 0,
+  "stress2_worst": [
+   "OTA1 Xmin1 pfet_01v8   Vgs              peak  1.332 V at  101.385 us  longest>1.981     0.0 ns  total     0.0 ns  OK",
+   "OTA1 Xmin1 pfet_01v8   Vgd              peak  1.268 V at  101.385 us  longest>1.981     0.0 ns  total     0.0 ns  OK",
+   "OTA1 Xmin1 pfet_01v8   Vds              peak  1.287 V at  112.955 us  longest>1.981     0.0 ns  total     0.0 ns  OK"
+  ],
+  "solver_notes": [
+   "Note: Dynamic gmin stepping completed",
+   "Note: Starting dynamic gmin stepping"
+  ],
+  "digital": {
+   "c6_env": {
+    "min": 2.998,
+    "max": 3.0,
+    "crossings_half_vdd": [
+     0.011,
+     0.597,
+     59.89
+    ]
+   },
+   "xc6.okc": {
+    "min": 2.998,
+    "max": 3.0,
+    "crossings_half_vdd": [
+     0.011,
+     0.567,
+     58.906
+    ]
+   },
+   "xc6.dv": {
+    "min": -0.006,
+    "max": 0.014,
+    "crossings_half_vdd": [
+     0.587,
+     0.681,
+     59.88
+    ]
+   },
+   "ok": {
+    "min": 2.998,
+    "max": 3.001,
+    "crossings_half_vdd": [
+     0.026,
+     0.567,
+     59.892
+    ]
+   }
+  }
+ },
+ "fullchip_confirm_2026-12-24/raw/I2_tt_basePU_1us/summary.json": {
+  "dir": "/foss/designs/tt-sd/regr-local/fcc/out/I2_tt_basePU_1us",
+  "healthy": true,
+  "pass_gate": true,
+  "problems": [],
+  "runtime_s": 1573,
+  "t_end_us": 118.75,
+  "ok_rises_us": [
+   48.5751893
+  ],
+  "ok_drops_us": [],
+  "checks": {
+   "ok_up_at_rel": true,
+   "no_ok_drop_after_rel": true,
+   "ib_settled_at_rel": true,
+   "ib_steady": true,
+   "cm_ok": true,
+   "first_conv_ok": true,
+   "second_conv_ok": true
+  },
+  "nodes": {
+   "vocm_rst": {
+    "whole_trace_longest_over_1p981_ns": 0.0,
+    "peak": 1.7658,
+    "t_us": 48.543,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 0.4709
+   },
+   "o1p": {
+    "whole_trace_longest_over_1p981_ns": 17.1,
+    "peak": 2.0787,
+    "t_us": 108.76,
+    "longest_over_1p981_ns": 17.1,
+    "total_over_ns": 67.2,
+    "minv": 0.4566
+   },
+   "o1n": {
+    "whole_trace_longest_over_1p981_ns": 30.9,
+    "peak": 2.1608,
+    "t_us": 102.261,
+    "longest_over_1p981_ns": 30.9,
+    "total_over_ns": 51.1,
+    "minv": 0.4339
+   },
+   "o2p": {
+    "whole_trace_longest_over_1p981_ns": 0.1,
+    "peak": 1.9904,
+    "t_us": 103.257,
+    "longest_over_1p981_ns": 0.1,
+    "total_over_ns": 0.1,
+    "minv": 0.423
+   },
+   "o2n": {
+    "whole_trace_longest_over_1p981_ns": 0.6,
+    "peak": 1.9874,
+    "t_us": 102.259,
+    "longest_over_1p981_ns": 0.6,
+    "total_over_ns": 0.7,
+    "minv": 0.4168
+   },
+   "b2p": {
+    "whole_trace_longest_over_1p981_ns": 2.9,
+    "peak": 2.1972,
+    "t_us": 108.757,
+    "longest_over_1p981_ns": 2.9,
+    "total_over_ns": 4.3,
+    "minv": 0.3368
+   },
+   "b2n": {
+    "whole_trace_longest_over_1p981_ns": 0.2,
+    "peak": 2.0875,
+    "t_us": 117.757,
+    "longest_over_1p981_ns": 0.2,
+    "total_over_ns": 0.6,
+    "minv": 0.3927
+   },
+   "vdd": {
+    "whole_trace_longest_over_1p981_ns": 118138.2,
+    "peak": 3.3,
+    "t_us": 10.001,
+    "longest_over_1p981_ns": 118138.2,
+    "total_over_ns": 118138.2,
+    "minv": 0.0532
+   },
+   "vocm": {
+    "whole_trace_longest_over_1p981_ns": 0.0,
+    "peak": 1.5274,
+    "t_us": 53.26,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 0.7458
+   }
+  },
+  "stress2": [
+   "== /foss/designs/tt-sd/regr-local/fcc/out/I2_tt_basePU_1us/ga_nom_ota2-ota2_tt27_N16_O0.csv  verdict ACCEPT (0 OVER)"
+  ],
+  "stress2_rc": 0,
+  "stress2_worst": [
+   "OTA1 Xmin1 pfet_01v8   Vgs              peak  1.193 V at  106.758 us  longest>1.981     0.0 ns  total     0.0 ns  OK",
+   "OTA1 Xmin1 pfet_01v8   Vgd              peak  1.130 V at  102.261 us  longest>1.981     0.0 ns  total     0.0 ns  OK",
+   "OTA1 Xmin1 pfet_01v8   Vds              peak  1.232 V at  101.781 us  longest>1.981     0.0 ns  total     0.0 ns  OK"
+  ],
+  "solver_notes": [
+   "Note: Dynamic gmin stepping completed",
+   "Note: Starting dynamic gmin stepping"
+  ],
+  "digital": {
+   "c6_env": {
+    "min": -0.0,
+    "max": 3.3,
+    "crossings_half_vdd": [
+     0.012,
+     0.441,
+     48.573
+    ]
+   },
+   "xc6.okc": {
+    "min": -0.0,
+    "max": 3.325,
+    "crossings_half_vdd": [
+     0.014,
+     0.37,
+     0.437,
+     1.221,
+     46.85
+    ]
+   },
+   "xc6.dv": {
+    "min": -0.007,
+    "max": 3.38,
+    "crossings_half_vdd": [
+     0.416,
+     1.219,
+     48.563
+    ]
+   },
+   "ok": {
+    "min": -0.006,
+    "max": 3.301,
+    "crossings_half_vdd": [
+     0.026,
+     0.416,
+     48.578
+    ]
+   }
+  }
+ },
+ "fullchip_confirm_2026-12-24/raw/I2_tt_bdown_control/summary.json": {
+  "dir": "/foss/designs/tt-sd/regr-local/fcc/out/I2_tt_bdown_control",
+  "healthy": true,
+  "pass_gate": false,
+  "problems": [],
+  "runtime_s": 2816,
+  "t_end_us": 115.0,
+  "ok_rises_us": [
+   47.760177
+  ],
+  "ok_drops_us": [],
+  "checks": {
+   "ok_up_at_rel": true,
+   "no_ok_drop_after_rel": true,
+   "ib_settled_at_rel": false,
+   "ib_steady": false,
+   "cm_ok": false,
+   "first_conv_ok": true,
+   "second_conv_ok": true
+  },
+  "nodes": {
+   "vocm_rst": {
+    "whole_trace_longest_over_1p981_ns": 0.0,
+    "peak": 1.5639,
+    "t_us": 105.709,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 1.2501
+   },
+   "o1p": {
+    "whole_trace_longest_over_1p981_ns": 25.4,
+    "peak": 2.0524,
+    "t_us": 104.384,
+    "longest_over_1p981_ns": 8.5,
+    "total_over_ns": 15.2,
+    "minv": 0.6693
+   },
+   "o1n": {
+    "whole_trace_longest_over_1p981_ns": 25.4,
+    "peak": 2.1283,
+    "t_us": 101.136,
+    "longest_over_1p981_ns": 18.4,
+    "total_over_ns": 92.1,
+    "minv": 0.5394
+   },
+   "o2p": {
+    "whole_trace_longest_over_1p981_ns": 10.9,
+    "peak": 1.9588,
+    "t_us": 101.632,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 0.8664
+   },
+   "o2n": {
+    "whole_trace_longest_over_1p981_ns": 10.9,
+    "peak": 1.9614,
+    "t_us": 113.132,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 0.9969
+   },
+   "b2p": {
+    "whole_trace_longest_over_1p981_ns": 2.9,
+    "peak": 2.1829,
+    "t_us": 104.382,
+    "longest_over_1p981_ns": 2.9,
+    "total_over_ns": 4.2,
+    "minv": 0.7765
+   },
+   "b2n": {
+    "whole_trace_longest_over_1p981_ns": 0.5,
+    "peak": 2.0958,
+    "t_us": 113.132,
+    "longest_over_1p981_ns": 0.2,
+    "total_over_ns": 1.1,
+    "minv": 0.9666
+   },
+   "vdd": {
+    "whole_trace_longest_over_1p981_ns": 114395.1,
+    "peak": 3.2999,
+    "t_us": 107.367,
+    "longest_over_1p981_ns": 15000.0,
+    "total_over_ns": 15000.0,
+    "minv": 3.297
+   },
+   "vocm": {
+    "whole_trace_longest_over_1p981_ns": 0.0,
+    "peak": 1.4954,
+    "t_us": 100.883,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 1.4484
+   }
+  },
+  "stress2": [
+   "== /foss/designs/tt-sd/regr-local/fcc/out/I2_tt_bdown_control/ga_nom_ota2-ota2_tt27_N16_O0_boost.csv  verdict ACCEPT (0 OVER)"
+  ],
+  "stress2_rc": 0,
+  "stress2_worst": [
+   "OTA1 Xmin1 pfet_01v8   Vgs              peak  1.210 V at  101.383 us  longest>1.981     0.0 ns  total     0.0 ns  OK",
+   "OTA1 Xmin1 pfet_01v8   Vgd              peak  1.150 V at  109.642 us  longest>1.981     0.0 ns  total     0.0 ns  OK",
+   "OTA1 Xmin1 pfet_01v8   Vds              peak  1.446 V at  112.451 us  longest>1.981     0.0 ns  total     0.0 ns  OK"
+  ],
+  "solver_notes": [
+   "Note: Dynamic gmin stepping completed",
+   "Note: Starting dynamic gmin stepping"
+  ],
+  "digital": {
+   "c6_env": {
+    "min": 3.297,
+    "max": 3.3,
+    "crossings_half_vdd": [
+     0.012,
+     0.442,
+     47.758
+    ]
+   },
+   "xc6.okc": {
+    "min": 3.297,
+    "max": 3.3,
+    "crossings_half_vdd": [
+     0.014,
+     0.371,
+     0.437,
+     1.22,
+     46.83
+    ]
+   },
+   "xc6.dv": {
+    "min": -0.007,
+    "max": 0.013,
+    "crossings_half_vdd": [
+     0.413,
+     1.217,
+     47.751
+    ]
+   },
+   "ok": {
+    "min": 3.297,
+    "max": 3.301,
+    "crossings_half_vdd": [
+     0.026,
+     0.409,
+     47.761
+    ]
+   }
+  }
+ },
+ "fullchip_confirm_2026-12-24/raw/I2_tt_bdown_keeper/summary.json": {
+  "dir": "/foss/designs/tt-sd/regr-local/fcc/out/I2_tt_bdown_keeper",
+  "healthy": true,
+  "pass_gate": false,
+  "problems": [],
+  "runtime_s": 2859,
+  "t_end_us": 115.0,
+  "ok_rises_us": [
+   47.7606253
+  ],
+  "ok_drops_us": [],
+  "checks": {
+   "ok_up_at_rel": true,
+   "no_ok_drop_after_rel": true,
+   "ib_settled_at_rel": false,
+   "ib_steady": false,
+   "cm_ok": false,
+   "first_conv_ok": true,
+   "second_conv_ok": true
+  },
+  "nodes": {
+   "vocm_rst": {
+    "whole_trace_longest_over_1p981_ns": 0.0,
+    "peak": 1.5698,
+    "t_us": 105.445,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 1.3468
+   },
+   "o1p": {
+    "whole_trace_longest_over_1p981_ns": 25.4,
+    "peak": 2.0524,
+    "t_us": 104.384,
+    "longest_over_1p981_ns": 8.5,
+    "total_over_ns": 18.1,
+    "minv": 0.6693
+   },
+   "o1n": {
+    "whole_trace_longest_over_1p981_ns": 25.4,
+    "peak": 2.1283,
+    "t_us": 101.136,
+    "longest_over_1p981_ns": 16.4,
+    "total_over_ns": 100.6,
+    "minv": 0.6354
+   },
+   "o2p": {
+    "whole_trace_longest_over_1p981_ns": 10.9,
+    "peak": 1.9588,
+    "t_us": 101.632,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 0.9239
+   },
+   "o2n": {
+    "whole_trace_longest_over_1p981_ns": 10.9,
+    "peak": 1.9653,
+    "t_us": 113.132,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 0.9969
+   },
+   "b2p": {
+    "whole_trace_longest_over_1p981_ns": 2.9,
+    "peak": 2.1829,
+    "t_us": 104.382,
+    "longest_over_1p981_ns": 2.9,
+    "total_over_ns": 4.2,
+    "minv": 0.867
+   },
+   "b2n": {
+    "whole_trace_longest_over_1p981_ns": 0.5,
+    "peak": 2.1002,
+    "t_us": 113.132,
+    "longest_over_1p981_ns": 0.2,
+    "total_over_ns": 1.2,
+    "minv": 0.9666
+   },
+   "vdd": {
+    "whole_trace_longest_over_1p981_ns": 114394.2,
+    "peak": 3.2999,
+    "t_us": 106.117,
+    "longest_over_1p981_ns": 15000.0,
+    "total_over_ns": 15000.0,
+    "minv": 3.297
+   },
+   "vocm": {
+    "whole_trace_longest_over_1p981_ns": 0.0,
+    "peak": 1.4955,
+    "t_us": 107.383,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 1.4651
+   }
+  },
+  "stress2": [
+   "== /foss/designs/tt-sd/regr-local/fcc/out/I2_tt_bdown_keeper/ga_nom_ota2-ota2_tt27_N16_O0_boost.csv  verdict ACCEPT (0 OVER)"
+  ],
+  "stress2_rc": 0,
+  "stress2_worst": [
+   "OTA1 Xmin1 pfet_01v8   Vgs              peak  1.210 V at  101.383 us  longest>1.981     0.0 ns  total     0.0 ns  OK",
+   "OTA1 Xmin1 pfet_01v8   Vgd              peak  1.149 V at  101.135 us  longest>1.981     0.0 ns  total     0.0 ns  OK",
+   "OTA1 Xmin1 pfet_01v8   Vds              peak  1.347 V at  109.701 us  longest>1.981     0.0 ns  total     0.0 ns  OK"
+  ],
+  "solver_notes": [
+   "Note: Dynamic gmin stepping completed",
+   "Note: Starting dynamic gmin stepping"
+  ],
+  "digital": {
+   "c6_env": {
+    "min": 3.297,
+    "max": 3.3,
+    "crossings_half_vdd": [
+     0.012,
+     0.443,
+     47.758
+    ]
+   },
+   "xc6.okc": {
+    "min": 3.297,
+    "max": 3.3,
+    "crossings_half_vdd": [
+     0.014,
+     0.371,
+     0.437,
+     1.22,
+     46.83
+    ]
+   },
+   "xc6.dv": {
+    "min": -0.007,
+    "max": 0.013,
+    "crossings_half_vdd": [
+     0.412,
+     1.217,
+     47.751
+    ]
+   },
+   "ok": {
+    "min": 3.297,
+    "max": 3.301,
+    "crossings_half_vdd": [
+     0.026,
+     0.409,
+     47.761
+    ]
+   }
+  }
+ },
+ "fullchip_confirm_2026-12-24/raw/I3_cap_ff_probe/summary.json": {
+  "dir": "/foss/designs/tt-sd/regr-local/fcc/out/I3_cap_ff_probe",
+  "healthy": true,
+  "pass_gate": false,
+  "problems": [],
+  "runtime_s": 2744,
+  "t_end_us": 104.0,
+  "ok_rises_us": [
+   41.5091698
+  ],
+  "ok_drops_us": [],
+  "checks": {
+   "ok_up_at_rel": true,
+   "no_ok_drop_after_rel": true,
+   "ib_settled_at_rel": true,
+   "ib_steady": true,
+   "cm_ok": false,
+   "first_conv_ok": false,
+   "second_conv_ok": false
+  },
+  "nodes": {
+   "vocm_rst": {
+    "whole_trace_longest_over_1p981_ns": 72.9,
+    "peak": 1.5143,
+    "t_us": 81.382,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 1.3974
+   },
+   "o1p": {
+    "whole_trace_longest_over_1p981_ns": 76.8,
+    "peak": 1.5428,
+    "t_us": 81.382,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 1.3609
+   },
+   "o1n": {
+    "whole_trace_longest_over_1p981_ns": 76.8,
+    "peak": 1.5355,
+    "t_us": 81.507,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 1.3661
+   },
+   "o2p": {
+    "whole_trace_longest_over_1p981_ns": 55.4,
+    "peak": 1.5669,
+    "t_us": 81.378,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 1.3424
+   },
+   "o2n": {
+    "whole_trace_longest_over_1p981_ns": 55.4,
+    "peak": 1.5671,
+    "t_us": 81.378,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 1.3424
+   },
+   "b2p": {
+    "whole_trace_longest_over_1p981_ns": 44.5,
+    "peak": 1.6314,
+    "t_us": 81.382,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 1.1709
+   },
+   "b2n": {
+    "whole_trace_longest_over_1p981_ns": 44.5,
+    "peak": 1.7529,
+    "t_us": 81.507,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 1.275
+   },
+   "vdd": {
+    "whole_trace_longest_over_1p981_ns": 103442.5,
+    "peak": 3.5998,
+    "t_us": 82.385,
+    "longest_over_1p981_ns": 20000.0,
+    "total_over_ns": 20000.0,
+    "minv": 3.5961
+   },
+   "vocm": {
+    "whole_trace_longest_over_1p981_ns": 0.0,
+    "peak": 1.4993,
+    "t_us": 81.632,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 1.4759
+   }
+  },
+  "stress2": [
+   "== /foss/designs/tt-sd/regr-local/fcc/out/I3_cap_ff_probe/ga_nom_ota2-ota2_ff125_N16_O0_boost.csv  verdict ACCEPT (0 OVER)"
+  ],
+  "stress2_rc": 0,
+  "stress2_worst": [
+   "OTA1 Xmin1 pfet_01v8   Vgs              peak  1.024 V at  103.383 us  longest>1.981     0.0 ns  total     0.0 ns  OK",
+   "OTA1 Xmin1 pfet_01v8   Vgd              peak  0.999 V at  103.384 us  longest>1.981     0.0 ns  total     0.0 ns  OK",
+   "OTA1 Xmin1 pfet_01v8   Vds              peak  1.251 V at  101.643 us  longest>1.981     0.0 ns  total     0.0 ns  OK"
+  ],
+  "solver_notes": [
+   "Note: Dynamic gmin stepping completed",
+   "Note: Starting dynamic gmin stepping"
+  ],
+  "digital": {
+   "c6_env": {
+    "min": 3.596,
+    "max": 3.6,
+    "crossings_half_vdd": [
+     0.033,
+     0.23,
+     41.506
+    ]
+   },
+   "xc6.okc": {
+    "min": 3.596,
+    "max": 3.6,
+    "crossings_half_vdd": [
+     0.252,
+     1.217,
+     40.589
+    ]
+   },
+   "xc6.dv": {
+    "min": -0.001,
+    "max": 0.003,
+    "crossings_half_vdd": [
+     0.292,
+     1.215,
+     41.5
+    ]
+   },
+   "ok": {
+    "min": 3.596,
+    "max": 3.6,
+    "crossings_half_vdd": [
+     0.038,
+     0.198,
+     41.51
+    ]
+   }
+  }
+ },
+ "fullchip_confirm_2026-12-24/raw/I3_cap_ss_probe/summary.json": {
+  "dir": "/foss/designs/tt-sd/regr-local/fcc/out/I3_cap_ss_probe",
+  "healthy": true,
+  "pass_gate": false,
+  "problems": [],
+  "runtime_s": 3003,
+  "t_end_us": 104.0,
+  "ok_rises_us": [
+   59.8908154
+  ],
+  "ok_drops_us": [],
+  "checks": {
+   "ok_up_at_rel": true,
+   "no_ok_drop_after_rel": true,
+   "ib_settled_at_rel": true,
+   "ib_steady": true,
+   "cm_ok": true,
+   "first_conv_ok": false,
+   "second_conv_ok": false
+  },
+  "nodes": {
+   "vocm_rst": {
+    "whole_trace_longest_over_1p981_ns": 0.0,
+    "peak": 1.5155,
+    "t_us": 80.508,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 1.3754
+   },
+   "o1p": {
+    "whole_trace_longest_over_1p981_ns": 0.0,
+    "peak": 1.5419,
+    "t_us": 80.634,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 1.3244
+   },
+   "o1n": {
+    "whole_trace_longest_over_1p981_ns": 0.0,
+    "peak": 1.5297,
+    "t_us": 80.509,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 1.3233
+   },
+   "o2p": {
+    "whole_trace_longest_over_1p981_ns": 1.3,
+    "peak": 1.5584,
+    "t_us": 80.63,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 1.3221
+   },
+   "o2n": {
+    "whole_trace_longest_over_1p981_ns": 0.7,
+    "peak": 1.5587,
+    "t_us": 80.63,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 1.3082
+   },
+   "b2p": {
+    "whole_trace_longest_over_1p981_ns": 0.3,
+    "peak": 1.6575,
+    "t_us": 80.505,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 1.1119
+   },
+   "b2n": {
+    "whole_trace_longest_over_1p981_ns": 0.2,
+    "peak": 1.8719,
+    "t_us": 80.509,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 1.1557
+   },
+   "vdd": {
+    "whole_trace_longest_over_1p981_ns": 103333.8,
+    "peak": 2.9998,
+    "t_us": 72.876,
+    "longest_over_1p981_ns": 20000.0,
+    "total_over_ns": 20000.0,
+    "minv": 2.9978
+   },
+   "vocm": {
+    "whole_trace_longest_over_1p981_ns": 0.0,
+    "peak": 1.4912,
+    "t_us": 81.384,
+    "longest_over_1p981_ns": 0.0,
+    "total_over_ns": 0.0,
+    "minv": 1.4684
+   }
+  },
+  "stress2": [
+   "== /foss/designs/tt-sd/regr-local/fcc/out/I3_cap_ss_probe/ga_nom_ota2-ota2_ss-40_N16_O0_boost.csv  verdict ACCEPT (0 OVER)"
+  ],
+  "stress2_rc": 0,
+  "stress2_worst": [
+   "OTA1 Xmin1 pfet_01v8   Vgs              peak  1.332 V at  101.385 us  longest>1.981     0.0 ns  total     0.0 ns  OK",
+   "OTA1 Xmin1 pfet_01v8   Vgd              peak  1.268 V at  101.385 us  longest>1.981     0.0 ns  total     0.0 ns  OK",
+   "OTA1 Xmin1 pfet_01v8   Vds              peak  1.221 V at  103.148 us  longest>1.981     0.0 ns  total     0.0 ns  OK"
+  ],
+  "solver_notes": [
+   "Note: Dynamic gmin stepping completed",
+   "Note: Starting dynamic gmin stepping"
+  ],
+  "digital": {
+   "c6_env": {
+    "min": 2.998,
+    "max": 3.0,
+    "crossings_half_vdd": [
+     0.011,
+     0.597,
+     59.89
+    ]
+   },
+   "xc6.okc": {
+    "min": 2.998,
+    "max": 3.0,
+    "crossings_half_vdd": [
+     0.011,
+     0.567,
+     58.906
+    ]
+   },
+   "xc6.dv": {
+    "min": -0.001,
+    "max": 0.002,
+    "crossings_half_vdd": [
+     0.587,
+     0.681,
+     59.88
+    ]
+   },
+   "ok": {
+    "min": 2.998,
+    "max": 3.0,
+    "crossings_half_vdd": [
+     0.026,
+     0.567,
+     59.892
+    ]
+   }
+  }
+ }
+}

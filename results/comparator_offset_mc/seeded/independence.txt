@@ -1,0 +1,12 @@
+new seeded decks 14, old pid-drawn decks 32
+within+across new (all pairs): pairs 91, rms r 0.195 (null ~0.20), max |r| 0.532 (mc_tt_4 mc_tt_7)
+  within mc_brk_x6: pairs 1, max |r| 0.139
+  within mc_info_x3: pairs 1, max |r| 0.139
+  within mc_ss40: pairs 1, max |r| 0.159
+  within mc_tt: pairs 28, max |r| 0.532
+  across groups: pairs 60, max |r| 0.391 (mc_ss40_0 mc_tt_0)
+new vs old 32 pid decks: pairs 448, rms r 0.203, max |r| 0.659 (mc_tt_5 vs t2/mc_tt_7)
+new mc_tt vs old 32: pairs 256, max |r| 0.659
+C3 independence: FAIL
+
+null check (n=25, independent Gaussian): P(|r|>0.6) per pair = 0.0015; expected pairs above 0.6: new-vs-old 448 pairs -> 0.68; P(max over 448 pairs > 0.659) = 0.141

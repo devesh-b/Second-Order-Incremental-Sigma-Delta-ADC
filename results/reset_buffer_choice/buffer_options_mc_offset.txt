@@ -1,0 +1,2 @@
+sigma pair 2.12 mV, mirror 5.37 mV x gm3/gm1 0.33; total sigma 2.76 mV, 3 sigma 8.3 mV
+50 samples: mean +0.20 mV, std 2.73 mV, min -4.89 mV, max +7.87 mV, |x| > 10 mV: 0

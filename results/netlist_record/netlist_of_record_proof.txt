@@ -1,0 +1,4 @@
+gen_top_netlist.py (results/top_netlist_record_2026-12-25/scripts, the snapshot tooling), run 2026-12-26 on each tree, no simulator:
+tree (old, daed991 + patch)   base  df8a424c5819eb4a6b4a6fa4be12598ffa35a5bcef3461c754e83e12023a48e7   boost 2983a82601e5023a472353e4dc27b94747945e990a0c54b0f70f15aa498ba07d   (pre-bank chip)
+tree_v2 (53d57d0 + patch)     base  f5111e913fb48ec428526928bb1188b04a2ab21f89bf9081689144f1a2cbbf51   boost b1399052cc9a177065c65cf18523452b0a8f1d9b4123191de4dbeaf85c8985ee
+chip of record (boost_bank_apply_2026-12-26/record/*.sha256, recorded in record_package manifest): base f5111e91.. boost b1399052..  => tree_v2 MATCHES, old tree does NOT.

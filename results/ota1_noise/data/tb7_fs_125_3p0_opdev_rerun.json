@@ -1,0 +1,273 @@
+[
+ {
+  "copy": "bol",
+  "boost": false,
+  "kind": "ol",
+  "mut": null,
+  "lint": [],
+  "sink": {},
+  "vod_mV": 0.0,
+  "vocm_err_mV": 0.40799999999996395,
+  "beta1": 0.8462783646714597,
+  "Cp_vg_fF": 226.57717245657298,
+  "alpha": 2.143366720526993,
+  "gm_in_uS": 128.8518,
+  "gm_n_uS": 136.3269,
+  "G": 2.6681682342776165,
+  "gam": {
+   "min1": 0.5744663800923064,
+   "min1_id_uA": 9.447635,
+   "mn1": 1.3780998139125533,
+   "mn1_id_uA": 24.366509999999998,
+   "mpl1": 0.5899651033402427,
+   "mpl1_id_uA": 11.58926
+  },
+  "idd_uA": 62.2019,
+  "sw": {
+   "sci1": {
+    "cgg": 4.205531e-15,
+    "cdd": 2.235965e-15,
+    "vth": 1.109714
+   },
+   "sci3": {
+    "cgg": 1.901428e-15,
+    "cdd": 4.658095e-21,
+    "vth": 1.109714
+   },
+   "sisl1": {
+    "cgg": 9.445928e-16,
+    "cdd": 2.298478e-21,
+    "vth": 1.12721
+   }
+  },
+  "mn_margin": 0.13992670000000001,
+  "mn_vdsat": 0.2603009,
+  "V_fa": 0.4002276,
+  "span": 1.7120122000000002,
+  "en_hand_nV": 30.146927063717193,
+  "gen_sum_ok": true,
+  "nan_gens": [],
+  "en_white_nV": 32.09275083926526,
+  "fc_kHz": 11.887510669245236,
+  "en_1k_nV": 112.627067,
+  "en_100k_nV": 34.011753399999996,
+  "en_1M_nV": 32.025114,
+  "en_10M_nV": 32.055855099999995,
+  "fc_ok": 1.0,
+  "m8_ok": true,
+  "op_ok": true,
+  "noise_op_fallback": true,
+  "noise_op_match": true,
+  "corner": "fs/125/3.0"
+ },
+ {
+  "copy": "bint",
+  "boost": false,
+  "kind": "int",
+  "mut": null,
+  "lint": [
+   "Warning: singular matrix:  check nodes m.xbint.xmbl0.msky130_fd_pr__pfet_g5v0d10v5#drain and vdd#branch",
+   "Error: The operating point could not be simulated successfully.",
+   "Error: NOISE operating point failed -",
+   "doAnalyses: NOISE:  Timestep too small; frequency = 0: cause unrecorded.",
+   "Error: no such plot named noise1"
+  ],
+  "sink": {},
+  "vod_mV": 0.0,
+  "vocm_err_mV": 0.41000000000002146,
+  "beta1": 0.8462420921958018,
+  "Cp_vg_fF": 226.7797677387199,
+  "alpha": 2.138182829329653,
+  "gm_in_uS": 129.1062,
+  "gm_n_uS": 136.3326,
+  "G": 2.6681682342776165,
+  "gam": {
+   "min1": 0.5744663800923064,
+   "min1_id_uA": 9.447635,
+   "mn1": 1.3780998139125533,
+   "mn1_id_uA": 24.366509999999998,
+   "mpl1": 0.5899651033402427,
+   "mpl1_id_uA": 11.58926
+  },
+  "idd_uA": 62.20289999999999,
+  "sw": {
+   "sci1": {
+    "cgg": 4.219707e-15,
+    "cdd": 2.256012e-15,
+    "vth": 1.088309
+   },
+   "sci3": {
+    "cgg": 1.901405e-15,
+    "cdd": 1.417871e-20,
+    "vth": 1.088309
+   },
+   "sisl1": {
+    "cgg": 9.445803e-16,
+    "cdd": 6.000987e-23,
+    "vth": 1.105933
+   }
+  },
+  "mn_margin": 0.14004889999999998,
+  "mn_vdsat": 0.2603009,
+  "V_fa": 0.4003498,
+  "span": 1.7119610000000005,
+  "en_hand_nV": 30.146927063717193,
+  "gen_sum_ok": false,
+  "nan_gens": [],
+  "thermal_vg_uV": 0.0,
+  "flicker_vg_uV": 0.0,
+  "out_total_uV": NaN,
+  "contrib_pct": {},
+  "Ceff_fF": 735.1202948467927,
+  "thermal_hand_uV": 183.76157701105495,
+  "thermal_ok": false,
+  "thermal_info250": true,
+  "thermal_m8_uV": 0.0,
+  "m8_ok": false,
+  "op_ok": false,
+  "noise_op_fallback": true,
+  "noise_op_match": false,
+  "corner": "fs/125/3.0"
+ },
+ {
+  "copy": "fol",
+  "boost": true,
+  "kind": "ol",
+  "mut": null,
+  "lint": [
+   "noise op != op"
+  ],
+  "sink": {},
+  "vod_mV": 0.0,
+  "vocm_err_mV": 0.5450000000000177,
+  "beta1": 0.8429621612660504,
+  "Cp_vg_fF": 245.17147245657299,
+  "alpha": 1.6190210751616771,
+  "gm_in_uS": 252.1072,
+  "gm_n_uS": 197.25060000000002,
+  "G": 2.2158086997781803,
+  "gam": {
+   "min1": 0.6362809295360582,
+   "min1_id_uA": 18.839840000000002,
+   "mn1": 1.381329794860562,
+   "mn1_id_uA": 49.13516,
+   "mpl1": 0.5995889444383953,
+   "mpl1_id_uA": 23.05385
+  },
+  "idd_uA": 125.234,
+  "sw": {
+   "sci1": {
+    "cgg": 4.205531e-15,
+    "cdd": 2.235965e-15,
+    "vth": 1.109714
+   },
+   "sci3": {
+    "cgg": 1.901428e-15,
+    "cdd": 4.658095e-21,
+    "vth": 1.109714
+   },
+   "sisl1": {
+    "cgg": 9.445928e-16,
+    "cdd": 2.298478e-21,
+    "vth": 1.12721
+   }
+  },
+  "mn_margin": 0.20325289999999996,
+  "mn_vdsat": 0.3597118,
+  "V_fa": 0.5629647,
+  "span": 1.4338524,
+  "en_hand_nV": 19.64387302401471,
+  "gen_sum_ok": true,
+  "nan_gens": [],
+  "en_white_nV": 21.933672821102714,
+  "fc_kHz": 20.485003722607733,
+  "en_1k_nV": 99.3010356,
+  "en_100k_nV": 24.1838812,
+  "en_1M_nV": 21.9622524,
+  "en_10M_nV": 21.7466589,
+  "fc_ok": 1.0,
+  "m8_ok": true,
+  "op_ok": false,
+  "noise_op_fallback": true,
+  "noise_op_match": false,
+  "corner": "fs/125/3.0"
+ },
+ {
+  "copy": "fint",
+  "boost": true,
+  "kind": "int",
+  "mut": null,
+  "lint": [
+   "noise op != op"
+  ],
+  "sink": {},
+  "vod_mV": 0.0,
+  "vocm_err_mV": 0.5470000000000752,
+  "beta1": 0.8429242540881806,
+  "Cp_vg_fF": 245.3848677387199,
+  "alpha": 1.6158986588458084,
+  "gm_in_uS": 252.52130000000002,
+  "gm_n_uS": 197.2557,
+  "G": 2.2158086997781803,
+  "gam": {
+   "min1": 0.6362809295360582,
+   "min1_id_uA": 18.839840000000002,
+   "mn1": 1.381329794860562,
+   "mn1_id_uA": 49.13516,
+   "mpl1": 0.5995889444383953,
+   "mpl1_id_uA": 23.05385
+  },
+  "idd_uA": 125.23499999999999,
+  "sw": {
+   "sci1": {
+    "cgg": 4.219707e-15,
+    "cdd": 2.256012e-15,
+    "vth": 1.088309
+   },
+   "sci3": {
+    "cgg": 1.901405e-15,
+    "cdd": 1.417871e-20,
+    "vth": 1.088309
+   },
+   "sisl1": {
+    "cgg": 9.445803e-16,
+    "cdd": 6.000987e-23,
+    "vth": 1.105933
+   }
+  },
+  "mn_margin": 0.20339759999999996,
+  "mn_vdsat": 0.3597118,
+  "V_fa": 0.5631094,
+  "span": 1.4338138,
+  "en_hand_nV": 19.64387302401471,
+  "gen_sum_ok": true,
+  "nan_gens": [],
+  "thermal_vg_uV": 241.53862404514877,
+  "flicker_vg_uV": 14.06309518482717,
+  "out_total_uV": 287.0337,
+  "contrib_pct": {
+   "sinks m_n": 33.57925055226094,
+   "input pair": 18.296028000476337,
+   "switches (chopper/island)": 16.623953325908175,
+   "loads m_pl/m_plc": 15.534780074730204,
+   "NMOS cascodes": 8.851191505826126,
+   "PMOS cascodes": 6.906222379327544,
+   "prot. cascode": 0.20848822868332775,
+   "CMFB integrator/clamps": 8.593276619942275e-05,
+   "bias/other": 1.9973992539026104e-11,
+   "tail": 1.1895497929007402e-12
+  },
+  "Ceff_fF": 748.5202163872775,
+  "thermal_hand_uV": 165.62986150128208,
+  "H1k": 0.12498403751458025,
+  "loop_ok": true,
+  "thermal_ok": false,
+  "thermal_info250": true,
+  "thermal_m8_uV": 198.3119753037551,
+  "m8_ok": true,
+  "op_ok": false,
+  "noise_op_fallback": true,
+  "noise_op_match": false,
+  "corner": "fs/125/3.0"
+ }
+]

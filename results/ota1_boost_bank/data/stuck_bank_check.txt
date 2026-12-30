@@ -1,0 +1,33 @@
+rst_edge_guard: effective rst_edge=rise (parser default; default rise), RELEDGE wrapper shift off -> the deck's reset edges end on the rise fs edge
+rst_edge_guard: effective rst_edge=rise (parser default; default rise), RELEDGE wrapper shift off -> the deck's reset edges end on the rise fs edge
+BOOSTEV down edge at 104.7500 us
+STUCKBANK: Xc6 bank outputs detached, bkon = vdd, bkoff = 0 held by ideal sources
+BOOSTEV down edge at 104.7500 us
+PASS deck diff: exactly 1 line removed (the Xc6 instance) and 3 added (Xc6 with bkon_c6 bkoff_c6, Vbkon, Vbkoff) : removed ['Xc6 vdd 0 vdl boost trim0 trim1 trim2 c6_ibtp c6_ibn c6_ibp c6_ivbl0 bkon bkoff ok c6_env c6_bias'] | added ['Xc6 vdd 0 vdl boost trim0 trim1 trim2 c6_ibtp c6_ibn c6_ibp c6_ivbl0 bkon_c6 bkoff_c6 ok c6_env c6_bias', 'Vbkon bkon 0 DC 3.6', 'Vbkoff bkoff 0 DC 0']
+--- deck diff (nominal -> stuck) ---
+-Xc6 vdd 0 vdl boost trim0 trim1 trim2 c6_ibtp c6_ibn c6_ibp c6_ivbl0 bkon bkoff ok c6_env c6_bias
++Xc6 vdd 0 vdl boost trim0 trim1 trim2 c6_ibtp c6_ibn c6_ibp c6_ivbl0 bkon_c6 bkoff_c6 ok c6_env c6_bias
++Vbkon bkon 0 DC 3.6
++Vbkoff bkoff 0 DC 0
+---
+PASS Vboost is still the boost-DOWN PWL (1.8 -> 0)
+PASS Xota1 line, .save and wrdata lines unchanged
+PASS verify(): stuck deck held at boost levels
+PASS check_deck.py: nominal deck ALL OK
+PASS check_deck.py: stuck deck is flagged on the bank rules (expected, Xc6 no longer drives bkon / bkoff) : FAIL Xc6: boost_h -> bkon, boost_b -> bkoff by port name
+PASS MUST-REFUSE floating bank (both sources removed) : bkon is floating: no source on it
+PASS MUST-REFUSE floating bkoff (Vbkoff removed) : bkoff is floating: no source on it
+PASS MUST-REFUSE wrongly held: base levels (bkon 0, bkoff vdd) : bank held at the wrong levels {'bkon': 0.0, 'bkoff': 3.6} (boost levels are bkon = vdd = 3.6, bkoff 
+PASS MUST-REFUSE wrongly held: swapped (bkon 0, bkoff 3.6) = bank OFF (the base state) : bank held at the wrong levels {'bkon': 0.0, 'bkoff': 3.6} (boost levels are bkon = vdd = 3.6, bkoff 
+PASS MUST-REFUSE wrongly held: both low : bank held at the wrong levels {'bkon': 0.0, 'bkoff': 0.0} (boost levels are bkon = vdd = 3.6, bkoff 
+PASS MUST-REFUSE wrongly held: both high : bank held at the wrong levels {'bkon': 3.6, 'bkoff': 3.6} (boost levels are bkon = vdd = 3.6, bkoff 
+PASS MUST-REFUSE wrongly held: bkon at 1.8 (not the corner vdd) : bank held at the wrong levels {'bkon': 1.8, 'bkoff': 0.0} (boost levels are bkon = vdd = 3.6, bkoff 
+PASS MUST-REFUSE source is not a DC source (PWL) : bkon is not held by 'Vbkon bkon 0 DC <level>': 'Vbkon bkon 0 PWL(0 3.6 1e-6 0)'
+PASS MUST-REFUSE doubly driven bkon : bkon has 2 drivers
+PASS MUST-REFUSE Xc6 still attached to the bank (not detached) : Xc6 bank outputs are not detached onto bkon_c6 / bkoff_c6 (Xc6 may still drive the bank)
+PASS MUST-REFUSE detached nets reused elsewhere : detached nets are used elsewhere
+PASS MUST-REFUSE no Xc6 line : Xc6 bank outputs are not detached onto bkon_c6 / bkoff_c6 (Xc6 may still drive the bank)
+PASS MUST-REFUSE make_stuck on a deck with no Xc6 : expected exactly one 'Xc6 ... bkon bkoff ok c6_env c6_bias' line, found 0
+PASS MUST-REFUSE make_stuck on an already stuck deck : expected exactly one 'Xc6 ... bkon bkoff ok c6_env c6_bias' line, found 0
+PASS MUST-REFUSE make_stuck on a deck without the Vvap supply line : no 'Vvap vap 0 PWL(' supply line: cannot read the corner supply
+ALL AS EXPECTED

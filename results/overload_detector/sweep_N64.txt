@@ -1,0 +1,110 @@
+## T1 per-input (clip on): run / rail / reading / minority bits ; (clip off): run / peak x1 / peak x2
+
+N=64
+u | run(+) rail(+) read(+) min(+) | run(-) rail(-) | noclip run(+) pk x1 pk x2 read
+0.5 | 4 False 0.49901 17 | 4 False | 4 0.375 0.281 0.49901
+0.8 | 10 False 0.79762 8 | 10 False | 10 0.525 0.375 0.79762
+0.9 | 21 False 0.89683 5 | 21 False | 21 0.587 0.562 0.89683
+0.95 | 46 False 0.94742 3 | 46 False | 46 0.638 1.188 0.94742
+1.0 | 60 False 0.99802 2 | 60 False | 60 0.500 0.250 0.99802
+1.01 | 60 False 0.99802 2 | 59 False | 60 0.580 1.510 0.99802
+1.02 | 60 True 0.99802 2 | 59 True | 60 0.660 2.770 0.99802
+1.05 | 60 True 0.99802 2 | 59 True | 60 0.900 6.550 0.99802
+1.1 | 60 True 0.99802 2 | 59 True | 60 1.300 12.850 0.99802
+1.2 | 60 True 0.99802 2 | 59 True | 60 2.100 25.450 0.99802
+
+N=256
+u | run(+) rail(+) read(+) min(+) | run(-) rail(-) | noclip run(+) pk x1 pk x2 read
+0.5 | 4 False 0.49994 65 | 4 False | 4 0.375 0.281 0.49994
+0.8 | 10 False 0.79994 27 | 10 False | 10 0.525 0.375 0.79994
+0.9 | 21 False 0.89982 15 | 21 False | 21 0.587 0.562 0.89982
+0.95 | 51 False 0.94988 8 | 51 False | 51 0.638 1.188 0.94988
+1.0 | 252 False 0.99988 2 | 252 False | 252 0.500 0.250 0.99988
+1.01 | 252 True 0.99988 2 | 251 True | 252 0.820 20.650 0.99988
+1.02 | 252 True 0.99988 2 | 251 True | 252 1.140 41.050 0.99988
+1.05 | 252 True 0.99988 2 | 251 True | 252 2.100 102.250 0.99988
+1.1 | 252 True 0.99988 2 | 251 True | 252 3.700 204.250 0.99988
+1.2 | 252 True 0.99988 2 | 251 True | 252 6.900 408.250 0.99988
+
+N=1024
+u | run(+) rail(+) read(+) min(+) | run(-) rail(-) | noclip run(+) pk x1 pk x2 read
+0.5 | 4 False 0.50000 257 | 4 False | 4 0.375 0.281 0.50000
+0.8 | 10 False 0.79999 104 | 10 False | 10 0.525 0.375 0.79999
+0.9 | 21 False 0.89999 53 | 21 False | 21 0.587 0.562 0.89999
+0.95 | 51 False 0.95000 27 | 51 False | 51 0.638 1.188 0.95000
+1.0 | 1020 False 0.99999 2 | 1020 False | 1020 0.500 0.250 0.99999
+1.01 | 1020 True 0.99999 2 | 1019 True | 1020 1.780 327.610 0.99999
+1.02 | 1020 True 0.99999 2 | 1019 True | 1020 3.060 654.970 0.99999
+1.05 | 1020 True 0.99999 2 | 1019 True | 1020 6.900 1637.050 0.99999
+1.1 | 1020 True 0.99999 2 | 1019 True | 1020 13.300 3273.850 0.99999
+1.2 | 1020 True 0.99999 2 | 1019 True | 1020 26.100 6547.450 0.99999
+
+N=4096
+u | run(+) rail(+) read(+) min(+) | run(-) rail(-) | noclip run(+) pk x1 pk x2 read
+0.5 | 4 False 0.50000 1025 | 4 False | 4 0.375 0.281 0.50000
+0.8 | 10 False 0.80000 411 | 10 False | 10 0.525 0.375 0.80000
+0.9 | 21 False 0.90000 207 | 21 False | 21 0.587 0.562 0.90000
+0.95 | 51 False 0.95000 104 | 51 False | 51 0.638 1.188 0.95000
+1.0 | 4092 False 1.00000 2 | 4092 False | 4092 0.500 0.250 1.00000
+1.01 | 4092 True 1.00000 2 | 4091 True | 4092 5.620 5241.850 1.00000
+1.02 | 4092 True 1.00000 2 | 4091 True | 4092 10.740 10483.450 1.00000
+1.05 | 4092 True 1.00000 2 | 4091 True | 4092 26.100 26208.250 1.00000
+1.1 | 4092 True 1.00000 2 | 4091 True | 4092 51.700 52416.250 1.00000
+1.2 | 4092 True 1.00000 2 | 4091 True | 4092 102.900 104832.250 1.00000
+
+## T2 u_rail(N): smallest |u| at which a stage hits the rail (bisection, +/-)
+64 +1.0102 -1.0102
+256 +1.0006 -1.0006
+1024 +1.0000 -1.0000
+4096 +1.0000 -1.0000
+
+## T3 longest normal run, |u|<=0.9 (grid 0.001), offsets 0 / +6.5mV / -6.5mV, and where
+64 [(21, -0.9, False), (23, 0.9, False), (23, -0.9, False)]
+256 [(21, -0.9, False), (23, 0.9, False), (23, -0.9, False)]
+1024 [(21, -0.9, False), (23, 0.9, False), (23, -0.9, False)]
+4096 [(22, -0.899, False), (23, 0.9, False), (23, -0.9, False)]
+
+## T4 runs just above 0.9 (clip on), no-rail region: u from 0.9 to u_rail, max run in region
+64 u_rail 1.0102 run at 0.9..u_rail: min 21 max 61 run just below rail 60 no rail anywhere below: False
+256 u_rail 1.0006 run at 0.9..u_rail: min 21 max 253 run just below rail 252 no rail anywhere below: False
+1024 u_rail 1.0000 run at 0.9..u_rail: min 21 max 1021 run just below rail 1021 no rail anywhere below: False
+4096 u_rail 1.0000 run at 0.9..u_rail: min 21 max 4093 run just below rail 4093 no rail anywhere below: False
+
+## T5 run length vs overload (clip on, + side): u -> run, final |x1|,|x2| , minority bits
+64 [(0.9, 21, False, 5), (0.95, 46, False, 3), (1.0, 60, False, 2), (1.02, 60, True, 2), (1.03, 60, True, 2), (1.04, 60, True, 2), (1.05, 60, True, 2), (1.1, 60, True, 2), (1.2, 60, True, 2), (1.5, 60, True, 2)]
+256 [(0.9, 21, False, 15), (0.95, 51, False, 8), (1.0, 252, False, 2), (1.02, 252, True, 2), (1.03, 252, True, 2), (1.04, 252, True, 2), (1.05, 252, True, 2), (1.1, 252, True, 2), (1.2, 252, True, 2), (1.5, 252, True, 2)]
+1024 [(0.9, 21, False, 53), (0.95, 51, False, 27), (1.0, 1020, False, 2), (1.02, 1020, True, 2), (1.03, 1020, True, 2), (1.04, 1020, True, 2), (1.05, 1020, True, 2), (1.1, 1020, True, 2), (1.2, 1020, True, 2), (1.5, 1020, True, 2)]
+4096 [(0.9, 21, False, 207), (0.95, 51, False, 104), (1.0, 4092, False, 2), (1.02, 4092, True, 2), (1.03, 4092, True, 2), (1.04, 4092, True, 2), (1.05, 4092, True, 2), (1.1, 4092, True, 2), (1.2, 4092, True, 2), (1.5, 4092, True, 2)]
+
+## T6 fine scan u in [0.9, 1.3] step 0.0005 (both signs equal in ideal loop; + only): rail intervals and run at their edges
+64 rail intervals: [(0.9585, 0.9955), (1.0105, 1.3)]
+   run at interval start 45 min run inside 30 | peaks at start x1 0.651 x2 1.551
+   run at interval start 60 min run inside 60 | peaks at start x1 0.584 x2 1.573
+   non-railing u>0.9: min run 21 max run 61 ; lowest u with run > 25: 0.908999999999999 ; max run among non-rail u<1.0: 61
+   rail min run (all rail u): 30
+256 rail intervals: [(0.9585, 0.9995), (1.001, 1.3)]
+   run at interval start 65 min run inside 65 | peaks at start x1 0.651 x2 1.551
+   run at interval start 252 min run inside 252 | peaks at start x1 0.532 x2 1.556
+   non-railing u>0.9: min run 21 max run 253 ; lowest u with run > 25: 0.908999999999999 ; max run among non-rail u<1.0: 253
+   rail min run (all rail u): 65
+1024 rail intervals: [(0.9585, 0.9995), (1.0005, 1.3)]
+   run at interval start 65 min run inside 65 | peaks at start x1 0.651 x2 1.551
+   run at interval start 1020 min run inside 1020 | peaks at start x1 0.564 x2 1.572
+   non-railing u>0.9: min run 21 max run 1021 ; lowest u with run > 25: 0.908999999999999 ; max run among non-rail u<1.0: 1021
+   rail min run (all rail u): 65
+4096 rail intervals: [(0.9585, 0.9995), (1.0005, 1.3)]
+   run at interval start 65 min run inside 65 | peaks at start x1 0.651 x2 1.551
+   run at interval start 4092 min run inside 4092 | peaks at start x1 0.756 x2 1.668
+   non-railing u>0.9: min run 21 max run 4093 ; lowest u with run > 25: 0.908999999999999 ; max run among non-rail u<1.0: 4093
+   rail min run (all rail u): 65
+
+## T7 same fine scan in [0.8, 0.9] only for peak x2 (headroom at 0.9)
+[(0.8, 0.525, 0.375), (0.81, 0.54, 0.426), (0.82, 0.545, 0.438), (0.83, 0.549, 0.438), (0.84, 0.54, 0.375), (0.85, 0.556, 0.438), (0.86, 0.57, 0.5), (0.87, 0.574, 0.511), (0.88, 0.57, 0.48), (0.89, 0.585, 0.574), (0.9, 0.588, 0.563)]
+
+## T8 non-rail run profile below the first rail window and rail overshoot; minority bits near 1.0
+64 non-rail u in [0.9,0.9585): run min/max 21 47 | u at which run first >= 24/28/32/40/64: [0.905, 0.9175, 0.927, 0.9385, None] | window peak x2 max 1.646 x1 max 0.720
+256 non-rail u in [0.9,0.9585): run min/max 21 64 | u at which run first >= 24/28/32/40/64: [0.905, 0.9175, 0.927, 0.9385, 0.958] | window peak x2 max 1.647 x1 max 0.720
+1024 non-rail u in [0.9,0.9585): run min/max 21 64 | u at which run first >= 24/28/32/40/64: [0.905, 0.9175, 0.927, 0.9385, 0.958] | window peak x2 max 1.647 x1 max 0.720
+4096 non-rail u in [0.9,0.9585): run min/max 21 64 | u at which run first >= 24/28/32/40/64: [0.905, 0.9175, 0.927, 0.9385, 0.958] | window peak x2 max 1.647 x1 max 0.720
+256 minority bits [(0.98, 5, 125, True), (0.99, 3, 219, True), (0.995, 3, 205, True), (0.999, 3, 144, True), (1.0, 2, 252, False), (1.001, 2, 252, True), (1.01, 2, 252, True)]
+1024 minority bits [(0.98, 12, 125, True), (0.99, 7, 234, True), (0.995, 5, 449, True), (0.999, 3, 912, True), (1.0, 2, 1020, False), (1.001, 2, 1020, True), (1.01, 2, 1020, True)]

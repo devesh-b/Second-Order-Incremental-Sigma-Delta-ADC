@@ -1,0 +1,94 @@
+{
+ "dir": "/foss/designs/tt-sd/regr-local/nextsims/out_v2/pu2/bev_ff125_n4",
+ "healthy": true,
+ "pass_gate": false,
+ "problems": [],
+ "runtime_s": 3835,
+ "t_end_us": 110.375,
+ "ok_rises_us": [
+  42.236561300000005
+ ],
+ "ok_drops_us": [],
+ "checks": {
+  "ok_up_at_rel": true,
+  "no_ok_drop_after_rel": true,
+  "ib_settled_at_rel": false,
+  "ib_steady": false,
+  "cm_ok": false,
+  "first_conv_ok": true,
+  "second_conv_ok": true
+ },
+ "nodes": {
+  "vocm_rst": {
+   "whole_trace_longest_over_1p981_ns": 1662.1,
+   "peak": 2.0925,
+   "t_us": 106.251,
+   "longest_over_1p981_ns": 1662.1,
+   "total_over_ns": 1662.1,
+   "minv": 0.4979
+  },
+  "o1p": {
+   "whole_trace_longest_over_1p981_ns": 543.0,
+   "peak": 2.6336,
+   "t_us": 106.384,
+   "longest_over_1p981_ns": 543.0,
+   "total_over_ns": 664.7,
+   "minv": 0.5006
+  },
+  "o1n": {
+   "whole_trace_longest_over_1p981_ns": 288.6,
+   "peak": 2.4701,
+   "t_us": 106.633,
+   "longest_over_1p981_ns": 288.6,
+   "total_over_ns": 890.8,
+   "minv": 0.5006
+  },
+  "o2p": {
+   "whole_trace_longest_over_1p981_ns": 400.0,
+   "peak": 2.4354,
+   "t_us": 106.382,
+   "longest_over_1p981_ns": 400.0,
+   "total_over_ns": 543.2,
+   "minv": 0.5101
+  },
+  "o2n": {
+   "whole_trace_longest_over_1p981_ns": 499.8,
+   "peak": 2.455,
+   "t_us": 106.633,
+   "longest_over_1p981_ns": 499.8,
+   "total_over_ns": 816.3,
+   "minv": 0.5101
+  },
+  "vdd": {
+   "whole_trace_longest_over_1p981_ns": 109817.3,
+   "peak": 3.6,
+   "t_us": 7.001,
+   "longest_over_1p981_ns": 109817.3,
+   "total_over_ns": 109817.3,
+   "minv": 0.0577
+  },
+  "vocm": {
+   "whole_trace_longest_over_1p981_ns": 0.0,
+   "peak": 1.603,
+   "t_us": 106.384,
+   "longest_over_1p981_ns": 0.0,
+   "total_over_ns": 0.0,
+   "minv": 0.5755
+  }
+ },
+ "stress2": [],
+ "stress2_rc": 2,
+ "stress2_worst": [],
+ "solver_notes": [],
+ "digital": {
+  "ok": {
+   "min": -0.004,
+   "max": 3.601,
+   "crossings_half_vdd": [
+    0.039,
+    0.198,
+    42.24
+   ]
+  }
+ }
+}

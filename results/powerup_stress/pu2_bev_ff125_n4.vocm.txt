@@ -1,0 +1,1 @@
+vocm_rst scale 1.0: peak 2.0925 V at 106.251 us; min 0.4979 V; >1.981 V longest 1662.1 ns total 1662.1 ns; >2.5 V longest 0.0 ns total 0.0 ns; CL-85 (<=2.5 V) MET

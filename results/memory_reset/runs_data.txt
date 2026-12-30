@@ -1,0 +1,323 @@
+# 53 per-run files of results/memory_reset/data/, joined unchanged in name order; each section starts with a '===== <file name> =====' line.
+===== B04_ffm40_36_late0.final.txt =====
+run gbc_rst_late_ota2-ota2_ff-40_N2_O0_boost_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json corner ff/-40.0/3.6 boost True RST_LATE_ns 0.0 convs_with_race 8 healthy True
+problems []
+conv 0: t_isl10 0.724 t_read 5.058 margin 4.334 ns  t_il 5.327 (il - isl10 4.603)  race_ok True
+conv 1: t_isl10 0.723 t_read 5.058 margin 4.334 ns  t_il 5.327 (il - isl10 4.603)  race_ok True
+conv 2: t_isl10 0.723 t_read 5.058 margin 4.334 ns  t_il 5.327 (il - isl10 4.603)  race_ok True
+conv 3: t_isl10 0.724 t_read 5.057 margin 4.334 ns  t_il 5.327 (il - isl10 4.603)  race_ok True
+conv 4: t_isl10 0.723 t_read 5.057 margin 4.334 ns  t_il 5.326 (il - isl10 4.603)  race_ok True
+conv 5: t_isl10 0.723 t_read 5.057 margin 4.334 ns  t_il 5.326 (il - isl10 4.603)  race_ok True
+conv 6: t_isl10 0.723 t_read 5.057 margin 4.334 ns  t_il 5.326 (il - isl10 4.603)  race_ok True
+conv 7: t_isl10 0.723 t_read 5.057 margin 4.334 ns  t_il 5.327 (il - isl10 4.603)  race_ok True
+min margin ns 4.333547140396494 race_ok False in convs []
+FINAL PASS
+===== B04_ffm40_36_late0.vrss.txt =====
+Vrss rss 0 PWL(0.000000000e+00 1 1.008750000e-04 1 1.008751000e-04 0 1.013750000e-04 0 1.013751000e-04 1 1.018750000e-04 1 1.018751000e-04 0 1.023750000e-04 0 1.023751000e-04 1 1.028750000e-04 1 1.028751000e-04 0 1.033750000e-04 0 1.033751000e-04 1 1.038750000e-04 1 1.038751000e-04 0 1.043750000e-04
+===== B04_ffm40_36_late1.5.final.txt =====
+run gbc_rst_late_ota2-ota2_ff-40_N2_O0_boost_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json corner ff/-40.0/3.6 boost True RST_LATE_ns 1.5 convs_with_race 8 healthy True
+problems []
+conv 0: t_isl10 2.227 t_read 5.056 margin 2.829 ns  t_il 5.326 (il - isl10 3.099)  race_ok True
+conv 1: t_isl10 2.227 t_read 5.057 margin 2.830 ns  t_il 5.326 (il - isl10 3.100)  race_ok True
+conv 2: t_isl10 2.226 t_read 5.057 margin 2.831 ns  t_il 5.326 (il - isl10 3.100)  race_ok True
+conv 3: t_isl10 2.226 t_read 5.057 margin 2.830 ns  t_il 5.326 (il - isl10 3.100)  race_ok True
+conv 4: t_isl10 2.227 t_read 5.056 margin 2.830 ns  t_il 5.326 (il - isl10 3.099)  race_ok True
+conv 5: t_isl10 2.227 t_read 5.057 margin 2.830 ns  t_il 5.326 (il - isl10 3.099)  race_ok True
+conv 6: t_isl10 2.226 t_read 5.056 margin 2.830 ns  t_il 5.326 (il - isl10 3.100)  race_ok True
+conv 7: t_isl10 2.227 t_read 5.056 margin 2.830 ns  t_il 5.326 (il - isl10 3.099)  race_ok True
+min margin ns 2.8294945300340935 race_ok False in convs []
+FINAL PASS
+===== B04_ffm40_36_late1.5.vrss.txt =====
+Vrss rss 0 PWL(0.000000000e+00 1 1.008765000e-04 1 1.008766000e-04 0 1.013750000e-04 0 1.013751000e-04 1 1.018765000e-04 1 1.018766000e-04 0 1.023750000e-04 0 1.023751000e-04 1 1.028765000e-04 1 1.028766000e-04 0 1.033750000e-04 0 1.033751000e-04 1 1.038765000e-04 1 1.038766000e-04 0 1.043750000e-04
+===== B04_ffm40_36_late8_MF.final.txt =====
+run gbc_rst_late_ota2-ota2_ff-40_N2_O0_boost_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json corner ff/-40.0/3.6 boost True RST_LATE_ns 8.0 convs_with_race 8 healthy True
+problems []
+conv 0: t_isl10 8.724 t_read 5.058 margin -3.666 ns  t_il 5.327 (il - isl10 -3.397)  race_ok False
+conv 1: t_isl10 8.724 t_read 5.057 margin -3.666 ns  t_il 5.327 (il - isl10 -3.397)  race_ok False
+conv 2: t_isl10 8.724 t_read 5.058 margin -3.666 ns  t_il 5.327 (il - isl10 -3.397)  race_ok False
+conv 3: t_isl10 8.724 t_read 5.057 margin -3.667 ns  t_il 5.327 (il - isl10 -3.397)  race_ok False
+conv 4: t_isl10 8.724 t_read 5.057 margin -3.668 ns  t_il 5.326 (il - isl10 -3.398)  race_ok False
+conv 5: t_isl10 8.724 t_read 5.057 margin -3.667 ns  t_il 5.326 (il - isl10 -3.398)  race_ok False
+conv 6: t_isl10 8.724 t_read 5.057 margin -3.667 ns  t_il 5.326 (il - isl10 -3.398)  race_ok False
+conv 7: t_isl10 8.724 t_read 5.057 margin -3.668 ns  t_il 5.326 (il - isl10 -3.398)  race_ok False
+min margin ns -3.667811458916395 race_ok False in convs [0, 1, 2, 3, 4, 5, 6, 7]
+FINAL CAUGHT
+===== B04_ffm40_36_late8_MF.vrss.txt =====
+Vrss rss 0 PWL(0.000000000e+00 1 1.008830000e-04 1 1.008831000e-04 0 1.013750000e-04 0 1.013751000e-04 1 1.018830000e-04 1 1.018831000e-04 0 1.023750000e-04 0 1.023751000e-04 1 1.028830000e-04 1 1.028831000e-04 0 1.033750000e-04 0 1.033751000e-04 1 1.038830000e-04 1 1.038831000e-04 0 1.043750000e-04
+===== B04_ssm40_30_late1.5.final.txt =====
+run gbc_rst_late_ota2-ota2_ss-40_N2_O0_boost_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json corner ss/-40.0/3.0 boost True RST_LATE_ns 1.5 convs_with_race 8 healthy True
+problems []
+conv 0: t_isl10 2.814 t_read 8.438 margin 5.624 ns  t_il 8.768 (il - isl10 5.955)  race_ok True
+conv 1: t_isl10 2.813 t_read 8.437 margin 5.624 ns  t_il 8.768 (il - isl10 5.954)  race_ok True
+conv 2: t_isl10 2.814 t_read 8.437 margin 5.623 ns  t_il 8.767 (il - isl10 5.954)  race_ok True
+conv 3: t_isl10 2.814 t_read 8.437 margin 5.623 ns  t_il 8.767 (il - isl10 5.954)  race_ok True
+conv 4: t_isl10 2.814 t_read 8.437 margin 5.623 ns  t_il 8.768 (il - isl10 5.954)  race_ok True
+conv 5: t_isl10 2.814 t_read 8.437 margin 5.623 ns  t_il 8.768 (il - isl10 5.954)  race_ok True
+conv 6: t_isl10 2.814 t_read 8.437 margin 5.623 ns  t_il 8.767 (il - isl10 5.953)  race_ok True
+conv 7: t_isl10 2.814 t_read 8.437 margin 5.623 ns  t_il 8.768 (il - isl10 5.954)  race_ok True
+min margin ns 5.622938320349962 race_ok False in convs []
+FINAL PASS
+===== B04_ssm40_30_late1.5.vrss.txt =====
+Vrss rss 0 PWL(0.000000000e+00 1 1.008765000e-04 1 1.008766000e-04 0 1.013750000e-04 0 1.013751000e-04 1 1.018765000e-04 1 1.018766000e-04 0 1.023750000e-04 0 1.023751000e-04 1 1.028765000e-04 1 1.028766000e-04 0 1.033750000e-04 0 1.033751000e-04 1 1.038765000e-04 1 1.038766000e-04 0 1.043750000e-04
+===== B04_ssm40_30_late8_MF.final.txt =====
+run gbc_rst_late_ota2-ota2_ss-40_N2_O0_boost_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json corner ss/-40.0/3.0 boost True RST_LATE_ns 8.0 convs_with_race 8 healthy True
+problems []
+conv 0: t_isl10 9.314 t_read 8.434 margin -0.879 ns  t_il 8.766 (il - isl10 -0.548)  race_ok False
+conv 1: t_isl10 9.314 t_read 8.435 margin -0.879 ns  t_il 8.765 (il - isl10 -0.549)  race_ok False
+conv 2: t_isl10 9.314 t_read 8.435 margin -0.879 ns  t_il 8.765 (il - isl10 -0.549)  race_ok False
+conv 3: t_isl10 9.314 t_read 8.435 margin -0.880 ns  t_il 8.765 (il - isl10 -0.549)  race_ok False
+conv 4: t_isl10 9.314 t_read 8.435 margin -0.879 ns  t_il 8.765 (il - isl10 -0.549)  race_ok False
+conv 5: t_isl10 9.314 t_read 8.435 margin -0.880 ns  t_il 8.765 (il - isl10 -0.549)  race_ok False
+conv 6: t_isl10 9.314 t_read 8.434 margin -0.879 ns  t_il 8.765 (il - isl10 -0.548)  race_ok False
+conv 7: t_isl10 9.313 t_read 8.435 margin -0.879 ns  t_il 8.765 (il - isl10 -0.548)  race_ok False
+min margin ns -0.8798160277580251 race_ok False in convs [0, 1, 2, 3, 4, 5, 6, 7]
+FINAL CAUGHT
+===== B04_ssm40_30_late8_MF.vrss.txt =====
+Vrss rss 0 PWL(0.000000000e+00 1 1.008830000e-04 1 1.008831000e-04 0 1.013750000e-04 0 1.013751000e-04 1 1.018830000e-04 1 1.018831000e-04 0 1.023750000e-04 0 1.023751000e-04 1 1.028830000e-04 1 1.028831000e-04 0 1.033750000e-04 0 1.033751000e-04 1 1.038830000e-04 1 1.038831000e-04 0 1.043750000e-04
+===== B06_MF_ssB_a8off.final.txt =====
+run gbc_a8_off_ota2-ota2_ss-40_N16_O0_boost_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json nrst 2 fs 4000000.0 boost True corner ss/-40.0/3.0
+mem_pos -4.093 mem_neg +3.059 ppm (limit 1) control +0.164 ppm = +5.1 uV (limit 3)
+x1max 3.843 x2max 0.931 (units 1e-4; x1 limit 1.0; x2 reported only)
+FINAL CAUGHT memory -4.093/3.059 ppm > 1; x1 3.843 > 1.0; (control pair above 3 uV, but the x1 violation is far larger than any solver error: control pair +5.1 uV > 3 uV (unconverged))
+===== B06a_ssB_m4.8_default.final.txt =====
+run gbc_o-4.8_ota2-ota2_ss-40_N16_O0_boost_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json nrst 2 fs 4000000.0 boost True corner ss/-40.0/3.0
+mem_pos +0.721 mem_neg -0.017 ppm (limit 1) control +0.006 ppm = +0.2 uV (limit 3)
+x1max 0.0 x2max 0.868 (units 1e-4; x1 limit 1.0; x2 reported only)
+FINAL PASS 
+===== B06a_ssB_m4.8_tight.final.txt =====
+run gbc_o-4.8_ota2-ota2_ss-40_N16_O0_boost_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json nrst 2 fs 4000000.0 boost True corner ss/-40.0/3.0
+mem_pos -0.010 mem_neg -0.029 ppm (limit 1) control -0.100 ppm = -3.1 uV (limit 3)
+x1max 0.0 x2max 0.953 (units 1e-4; x1 limit 1.0; x2 reported only)
+FINAL INVALID control pair -3.1 uV > 3 uV (unconverged)
+===== B06a_ssB_m4.8_tighter.final.txt =====
+run gbc_o-4.8_ota2-ota2_ss-40_N16_O0_boost_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json nrst 2 fs 4000000.0 boost True corner ss/-40.0/3.0
+mem_pos -0.022 mem_neg -0.034 ppm (limit 1) control +0.003 ppm = +0.1 uV (limit 3)
+x1max 0.0 x2max 0.908 (units 1e-4; x1 limit 1.0; x2 reported only)
+FINAL PASS 
+===== B06a_ssB_m5.6_default.final.txt =====
+run gbc_o-5.6_ota2-ota2_ss-40_N16_O0_boost_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json nrst 2 fs 4000000.0 boost True corner ss/-40.0/3.0
+mem_pos +0.008 mem_neg -0.010 ppm (limit 1) control +0.010 ppm = +0.3 uV (limit 3)
+x1max 0.0 x2max 0.871 (units 1e-4; x1 limit 1.0; x2 reported only)
+FINAL PASS 
+===== B06a_ssB_m5.6_tight.final.txt =====
+run gbc_o-5.6_ota2-ota2_ss-40_N16_O0_boost_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json nrst 2 fs 4000000.0 boost True corner ss/-40.0/3.0
+mem_pos +0.041 mem_neg +0.087 ppm (limit 1) control -0.156 ppm = -4.8 uV (limit 3)
+x1max 0.0 x2max 0.973 (units 1e-4; x1 limit 1.0; x2 reported only)
+FINAL INVALID control pair -4.8 uV > 3 uV (unconverged)
+===== B06a_ssB_m5.6_tighter.final.txt =====
+run gbc_o-5.6_ota2-ota2_ss-40_N16_O0_boost_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json nrst 2 fs 4000000.0 boost True corner ss/-40.0/3.0
+mem_pos -0.040 mem_neg -0.006 ppm (limit 1) control +0.003 ppm = +0.1 uV (limit 3)
+x1max 0.0 x2max 0.908 (units 1e-4; x1 limit 1.0; x2 reported only)
+FINAL PASS 
+===== B06a_ssB_nom_default.final.txt =====
+run gbc_nom_ota2-ota2_ss-40_N16_O0_boost_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json nrst 2 fs 4000000.0 boost True corner ss/-40.0/3.0
+mem_pos +0.125 mem_neg +1.363 ppm (limit 1) control -0.001 ppm = -0.0 uV (limit 3)
+x1max 0.0 x2max 0.848 (units 1e-4; x1 limit 1.0; x2 reported only)
+FINAL FAIL memory 0.125/1.363 ppm > 1
+===== B06a_ssB_nom_gmin10.final.txt =====
+run gbc_nom_ota2-ota2_ss-40_N16_O0_boost_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json nrst 2 fs 4000000.0 boost True corner ss/-40.0/3.0
+mem_pos +0.477 mem_neg -0.299 ppm (limit 1) control +0.002 ppm = +0.1 uV (limit 3)
+x1max 0.0 x2max 0.847 (units 1e-4; x1 limit 1.0; x2 reported only)
+FINAL PASS 
+===== B06a_ssB_nom_rel4.final.txt =====
+run gbc_nom_ota2-ota2_ss-40_N16_O0_boost_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json nrst 2 fs 4000000.0 boost True corner ss/-40.0/3.0
+mem_pos -0.469 mem_neg +0.090 ppm (limit 1) control -0.450 ppm = -14.0 uV (limit 3)
+x1max 0.0 x2max 0.957 (units 1e-4; x1 limit 1.0; x2 reported only)
+FINAL INVALID control pair -14.0 uV > 3 uV (unconverged)
+===== B06a_ssB_nom_rel5.final.txt =====
+run gbc_nom_ota2-ota2_ss-40_N16_O0_boost_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json nrst 2 fs 4000000.0 boost True corner ss/-40.0/3.0
+mem_pos -0.030 mem_neg -0.058 ppm (limit 1) control -0.006 ppm = -0.2 uV (limit 3)
+x1max 0.0 x2max 0.894 (units 1e-4; x1 limit 1.0; x2 reported only)
+FINAL PASS 
+===== B06a_ssB_nom_tight.final.txt =====
+run gbc_nom_ota2-ota2_ss-40_N16_O0_boost_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json nrst 2 fs 4000000.0 boost True corner ss/-40.0/3.0
+mem_pos +0.103 mem_neg -0.149 ppm (limit 1) control -0.025 ppm = -0.8 uV (limit 3)
+x1max 0.0 x2max 0.953 (units 1e-4; x1 limit 1.0; x2 reported only)
+FINAL PASS 
+===== B06a_ssB_nom_tighter.final.txt =====
+run gbc_nom_ota2-ota2_ss-40_N16_O0_boost_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json nrst 2 fs 4000000.0 boost True corner ss/-40.0/3.0
+mem_pos -0.003 mem_neg -0.051 ppm (limit 1) control -0.002 ppm = -0.1 uV (limit 3)
+x1max 0.0 x2max 0.894 (units 1e-4; x1 limit 1.0; x2 reported only)
+FINAL PASS 
+===== B06b_ffB_m8.2.final.txt =====
+run gbc_o-8.2_ota2-ota2_ff125_N16_O0_boost_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json nrst 2 fs 4000000.0 boost True corner ff/125.0/3.6
+mem_pos +0.377 mem_neg -0.159 ppm (limit 1) control +0.180 ppm = +5.6 uV (limit 3)
+x1max 0.0 x2max 0.569 (units 1e-4; x1 limit 1.0; x2 reported only)
+FINAL INVALID control pair +5.6 uV > 3 uV (unconverged)
+===== B06b_ffB_m8.2_default.final.txt =====
+run gbc_o-8.2_ota2-ota2_ff125_N16_O0_boost_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json nrst 2 fs 4000000.0 boost True corner ff/125.0/3.6
+mem_pos +0.076 mem_neg -0.513 ppm (limit 1) control -0.431 ppm = -13.4 uV (limit 3)
+x1max 0.0 x2max 0.669 (units 1e-4; x1 limit 1.0; x2 reported only)
+FINAL INVALID control pair -13.4 uV > 3 uV (unconverged)
+===== B06b_ffB_m8.2_tighter.final.txt =====
+run gbc_o-8.2_ota2-ota2_ff125_N16_O0_boost_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json nrst 2 fs 4000000.0 boost True corner ff/125.0/3.6
+mem_pos +0.000 mem_neg +0.000 ppm (limit 1) control +0.000 ppm = +0.0 uV (limit 3)
+x1max None x2max None (units 1e-4; x1 limit 1.0; x2 reported only)
+FINAL INVALID unexpected problems ['log: doAnalyses: TRAN:  Timestep too small; time = 2.46732e-07, timestep = 1.25e-20: trouble with node "vvbo#branch"', 'final time 2.467317e-07 != tstop 1.363750e-04', 'conv 0: B1 reader: no ie_t rise crossing within [-5 ns, T/2] of the release edge 1.008750e-04', 'conv 1: B1 reader: no ie_t rise crossing within [-5 ns, T/2] of the release edge 1.053750e-04', 'conv 2: B1 reader: no ie_t rise crossing within [-5 ns, T/2] of the release edge 1.098750e-04', 'conv 3: B1 reader: no ie_t rise crossing within [-5 ns, T/2] of the release edge 1.143750e-04', 'conv 4: B1 reader: no ie_t rise crossing within [-5 ns, T/2] of the release edge 1.188750e-04', 'conv 5: B1 reader: no ie_t rise crossing within [-5 ns, T/2] of the release edge 1.233750e-04', 'conv 6: B1 reader: no ie_t rise crossing within [-5 ns, T/2] of the release edge 1.278750e-04', 'conv 7: B1 reader: no ie_t rise crossing within [-5 ns, T/2] of the release edge 1.323750e-04', 'run ended before the first conversion', 'rise mode: reset not released before the first integration (isl never fell or ie_t rose first) in conversion(s) [0, 1, 2, 3, 4, 5, 6, 7]']; score3 unreadable
+===== B06b_ffB_m8.2_tightgm.final.txt =====
+run gbc_o-8.2_ota2-ota2_ff125_N16_O0_boost_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json nrst 2 fs 4000000.0 boost True corner ff/125.0/3.6
+mem_pos +0.000 mem_neg +0.000 ppm (limit 1) control +0.000 ppm = +0.0 uV (limit 3)
+x1max None x2max None (units 1e-4; x1 limit 1.0; x2 reported only)
+FINAL INVALID unexpected problems ['log: doAnalyses: TRAN:  Timestep too small; time = 2.64157e-06, timestep = 1.25e-20: trouble with node "vvbo#branch"', 'final time 2.641568e-06 != tstop 1.363750e-04', 'conv 0: B1 reader: no ie_t rise crossing within [-5 ns, T/2] of the release edge 1.008750e-04', 'conv 1: B1 reader: no ie_t rise crossing within [-5 ns, T/2] of the release edge 1.053750e-04', 'conv 2: B1 reader: no ie_t rise crossing within [-5 ns, T/2] of the release edge 1.098750e-04', 'conv 3: B1 reader: no ie_t rise crossing within [-5 ns, T/2] of the release edge 1.143750e-04', 'conv 4: B1 reader: no ie_t rise crossing within [-5 ns, T/2] of the release edge 1.188750e-04', 'conv 5: B1 reader: no ie_t rise crossing within [-5 ns, T/2] of the release edge 1.233750e-04', 'conv 6: B1 reader: no ie_t rise crossing within [-5 ns, T/2] of the release edge 1.278750e-04', 'conv 7: B1 reader: no ie_t rise crossing within [-5 ns, T/2] of the release edge 1.323750e-04', 'run ended before the first conversion', 'rise mode: reset not released before the first integration (isl never fell or ie_t rose first) in conversion(s) [0, 1, 2, 3, 4, 5, 6, 7]']; score3 unreadable
+===== B06b_ffB_m8.2_tightrel.final.txt =====
+run gbc_o-8.2_ota2-ota2_ff125_N16_O0_boost_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json nrst 2 fs 4000000.0 boost True corner ff/125.0/3.6
+mem_pos +0.086 mem_neg -0.039 ppm (limit 1) control +0.032 ppm = +1.0 uV (limit 3)
+x1max 0.0 x2max 0.575 (units 1e-4; x1 limit 1.0; x2 reported only)
+FINAL PASS 
+===== B06b_ffB_nom_default.final.txt =====
+run gbc_nom_ota2-ota2_ff125_N16_O0_boost_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json nrst 2 fs 4000000.0 boost True corner ff/125.0/3.6
+mem_pos +0.078 mem_neg +0.037 ppm (limit 1) control -0.037 ppm = -1.2 uV (limit 3)
+x1max 0.0 x2max 0.657 (units 1e-4; x1 limit 1.0; x2 reported only)
+FINAL PASS 
+===== B06b_ffB_nom_tighter.final.txt =====
+run gbc_nom_ota2-ota2_ff125_N16_O0_boost_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json nrst 2 fs 4000000.0 boost True corner ff/125.0/3.6
+mem_pos +0.000 mem_neg +0.000 ppm (limit 1) control +0.000 ppm = +0.0 uV (limit 3)
+x1max None x2max None (units 1e-4; x1 limit 1.0; x2 reported only)
+FINAL INVALID unexpected problems ['log: doAnalyses: TRAN:  Timestep too small; time = 1.01077e-08, timestep = 1.25e-20: trouble with node "v.xota2.vwf2#branch"', 'final time 1.010766e-08 != tstop 1.363750e-04', 'conv 0: B1 reader: no ie_t rise crossing within [-5 ns, T/2] of the release edge 1.008750e-04', 'conv 1: B1 reader: no ie_t rise crossing within [-5 ns, T/2] of the release edge 1.053750e-04', 'conv 2: B1 reader: no ie_t rise crossing within [-5 ns, T/2] of the release edge 1.098750e-04', 'conv 3: B1 reader: no ie_t rise crossing within [-5 ns, T/2] of the release edge 1.143750e-04', 'conv 4: B1 reader: no ie_t rise crossing within [-5 ns, T/2] of the release edge 1.188750e-04', 'conv 5: B1 reader: no ie_t rise crossing within [-5 ns, T/2] of the release edge 1.233750e-04', 'conv 6: B1 reader: no ie_t rise crossing within [-5 ns, T/2] of the release edge 1.278750e-04', 'conv 7: B1 reader: no ie_t rise crossing within [-5 ns, T/2] of the release edge 1.323750e-04', 'run ended before the first conversion', 'rise mode: reset not released before the first integration (isl never fell or ie_t rose first) in conversion(s) [0, 1, 2, 3, 4, 5, 6, 7]']; score3 unreadable
+===== B06b_ffB_nom_tightrel.final.txt =====
+run gbc_nom_ota2-ota2_ff125_N16_O0_boost_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json nrst 2 fs 4000000.0 boost True corner ff/125.0/3.6
+mem_pos +0.065 mem_neg -0.009 ppm (limit 1) control +0.028 ppm = +0.9 uV (limit 3)
+x1max 0.0 x2max 0.567 (units 1e-4; x1 limit 1.0; x2 reported only)
+FINAL PASS 
+===== B06b_ffB_p8.2.final.txt =====
+run gbc_o8.2_ota2-ota2_ff125_N16_O0_boost_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json nrst 2 fs 4000000.0 boost True corner ff/125.0/3.6
+mem_pos +0.164 mem_neg -0.027 ppm (limit 1) control -0.181 ppm = -5.6 uV (limit 3)
+x1max 0.0 x2max 0.554 (units 1e-4; x1 limit 1.0; x2 reported only)
+FINAL INVALID control pair -5.6 uV > 3 uV (unconverged)
+===== B06b_ffB_p8.2_default.final.txt =====
+run gbc_o8.2_ota2-ota2_ff125_N16_O0_boost_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json nrst 2 fs 4000000.0 boost True corner ff/125.0/3.6
+mem_pos -0.493 mem_neg -0.008 ppm (limit 1) control -0.030 ppm = -0.9 uV (limit 3)
+x1max 0.0 x2max 0.648 (units 1e-4; x1 limit 1.0; x2 reported only)
+FINAL PASS 
+===== B06b_ffB_p8.2_tighter.final.txt =====
+run gbc_o8.2_ota2-ota2_ff125_N16_O0_boost_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json nrst 2 fs 4000000.0 boost True corner ff/125.0/3.6
+mem_pos -0.025 mem_neg +0.084 ppm (limit 1) control -0.033 ppm = -1.0 uV (limit 3)
+x1max 0.0 x2max 0.559 (units 1e-4; x1 limit 1.0; x2 reported only)
+FINAL PASS 
+===== B06b_ffB_p8.2_tightrel.final.txt =====
+run gbc_o8.2_ota2-ota2_ff125_N16_O0_boost_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json nrst 2 fs 4000000.0 boost True corner ff/125.0/3.6
+mem_pos +0.070 mem_neg -0.006 ppm (limit 1) control +0.002 ppm = +0.1 uV (limit 3)
+x1max 0.0 x2max 0.558 (units 1e-4; x1 limit 1.0; x2 reported only)
+FINAL PASS 
+===== B06b_ssB_m7.5.final.txt =====
+run gbc_o-7.5_ota2-ota2_ss-40_N16_O0_boost_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json nrst 2 fs 4000000.0 boost True corner ss/-40.0/3.0
+mem_pos +0.354 mem_neg +0.022 ppm (limit 1) control +0.059 ppm = +1.8 uV (limit 3)
+x1max 0.0 x2max 0.976 (units 1e-4; x1 limit 1.0; x2 reported only)
+FINAL PASS 
+===== B06b_ssB_p5.6.final.txt =====
+run gbc_o5.6_ota2-ota2_ss-40_N16_O0_boost_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json nrst 2 fs 4000000.0 boost True corner ss/-40.0/3.0
+mem_pos +0.125 mem_neg -0.170 ppm (limit 1) control +0.031 ppm = +1.0 uV (limit 3)
+x1max 0.0 x2max 0.958 (units 1e-4; x1 limit 1.0; x2 reported only)
+FINAL PASS 
+===== B06b_ssB_p7.5.final.txt =====
+run gbc_o7.5_ota2-ota2_ss-40_N16_O0_boost_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json nrst 2 fs 4000000.0 boost True corner ss/-40.0/3.0
+mem_pos -0.119 mem_neg +0.215 ppm (limit 1) control -0.003 ppm = -0.1 uV (limit 3)
+x1max 0.0 x2max 0.926 (units 1e-4; x1 limit 1.0; x2 reported only)
+FINAL PASS 
+===== B06b_ssBase_m10_MF.final.txt =====
+run gbc_o-10_ota2-ota2_ss-40_N16_O0_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json nrst 2 fs 2000000.0 boost False corner ss/-40.0/3.0
+mem_pos +0.291 mem_neg -0.118 ppm (limit 1) control +0.011 ppm = +0.3 uV (limit 3)
+x1max 0.0 x2max 0.623 (units 1e-4; x1 limit 1.0; x2 reported only)
+FINAL BLIND valid run, memory and x1 within limits: the test cannot see this broken copy
+===== B06b_ssBase_m15_MF.final.txt =====
+run gbc_o-15_ota2-ota2_ss-40_N16_O0_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json nrst 2 fs 2000000.0 boost False corner ss/-40.0/3.0
+mem_pos +0.036 mem_neg -0.091 ppm (limit 1) control +0.002 ppm = +0.1 uV (limit 3)
+x1max 0.0 x2max 0.611 (units 1e-4; x1 limit 1.0; x2 reported only)
+FINAL BLIND valid run, memory and x1 within limits: the test cannot see this broken copy
+===== B06b_ssBase_m20_MF.final.txt =====
+run gbc_o-20_ota2-ota2_ss-40_N16_O0_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json nrst 2 fs 2000000.0 boost False corner ss/-40.0/3.0
+mem_pos +0.506 mem_neg +0.428 ppm (limit 1) control +0.004 ppm = +0.1 uV (limit 3)
+x1max 0.0 x2max 0.624 (units 1e-4; x1 limit 1.0; x2 reported only)
+FINAL BLIND valid run, memory and x1 within limits: the test cannot see this broken copy
+===== B06b_ssBase_m7.5.final.txt =====
+run gbc_o-7.5_ota2-ota2_ss-40_N16_O0_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json nrst 2 fs 2000000.0 boost False corner ss/-40.0/3.0
+mem_pos +0.011 mem_neg -0.154 ppm (limit 1) control -0.002 ppm = -0.1 uV (limit 3)
+x1max 0.0 x2max 0.595 (units 1e-4; x1 limit 1.0; x2 reported only)
+FINAL PASS 
+===== B06b_ssBase_nom.final.txt =====
+run gbc_nom_ota2-ota2_ss-40_N16_O0_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json nrst 2 fs 2000000.0 boost False corner ss/-40.0/3.0
+mem_pos -0.011 mem_neg +0.396 ppm (limit 1) control +0.002 ppm = +0.0 uV (limit 3)
+x1max 0.0 x2max 0.601 (units 1e-4; x1 limit 1.0; x2 reported only)
+FINAL PASS 
+===== B06b_ssBase_p10_MF.final.txt =====
+run gbc_o10_ota2-ota2_ss-40_N16_O0_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json nrst 2 fs 2000000.0 boost False corner ss/-40.0/3.0
+mem_pos -0.019 mem_neg -0.058 ppm (limit 1) control +0.007 ppm = +0.2 uV (limit 3)
+x1max 0.0 x2max 0.557 (units 1e-4; x1 limit 1.0; x2 reported only)
+FINAL BLIND valid run, memory and x1 within limits: the test cannot see this broken copy
+===== B06b_ssBase_p15_MF.final.txt =====
+run gbc_o15_ota2-ota2_ss-40_N16_O0_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json nrst 2 fs 2000000.0 boost False corner ss/-40.0/3.0
+mem_pos +0.234 mem_neg +0.136 ppm (limit 1) control +0.043 ppm = +1.3 uV (limit 3)
+x1max 0.0 x2max 0.561 (units 1e-4; x1 limit 1.0; x2 reported only)
+FINAL BLIND valid run, memory and x1 within limits: the test cannot see this broken copy
+===== B06b_ssBase_p20_MF.final.txt =====
+run gbc_o20_ota2-ota2_ss-40_N16_O0_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json nrst 2 fs 2000000.0 boost False corner ss/-40.0/3.0
+mem_pos -0.117 mem_neg +0.014 ppm (limit 1) control -0.006 ppm = -0.2 uV (limit 3)
+x1max 0.0 x2max 0.536 (units 1e-4; x1 limit 1.0; x2 reported only)
+FINAL BLIND valid run, memory and x1 within limits: the test cannot see this broken copy
+===== B06b_ssBase_p7.5.final.txt =====
+run gbc_o7.5_ota2-ota2_ss-40_N16_O0_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json nrst 2 fs 2000000.0 boost False corner ss/-40.0/3.0
+mem_pos -0.019 mem_neg +0.016 ppm (limit 1) control +0.011 ppm = +0.3 uV (limit 3)
+x1max 0.0 x2max 0.564 (units 1e-4; x1 limit 1.0; x2 reported only)
+FINAL PASS 
+===== HOT_N256_ffB_125_36.final.txt =====
+run gbc_nom_ota2-ota2_ff125_N256_O0_boost_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json nrst 4 fs 4000000.0 boost True corner ff/125.0/3.6
+mem_pos +0.003 mem_neg -0.007 ppm (limit 1) control +0.002 ppm = +0.1 uV (limit 3)
+x1max 0.0 x2max 0.585 (units 1e-4; x1 limit 1.0; x2 reported only)
+FINAL PASS 
+===== HOT_N256_fsB_125_36.final.txt =====
+run gbc_nom_ota2-ota2_fs125_N256_O0_boost_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json nrst 4 fs 4000000.0 boost True corner fs/125.0/3.6
+mem_pos -0.000 mem_neg -0.009 ppm (limit 1) control -0.001 ppm = -0.0 uV (limit 3)
+x1max 0.0 x2max 0.536 (units 1e-4; x1 limit 1.0; x2 reported only)
+FINAL PASS 
+===== HOT_N256_ttB_125_30.final.txt =====
+run gbc_nom_ota2-ota2_tt125_N256_O0_boost_u0.5_0.9_0.9_-0.9_0.9_-0.9_-0.9.json nrst 4 fs 4000000.0 boost True corner tt/125.0/3.0
+mem_pos +0.002 mem_neg -0.024 ppm (limit 1) control -0.008 ppm = -0.3 uV (limit 3)
+x1max 0.001 x2max 0.54 (units 1e-4; x1 limit 1.0; x2 reported only)
+FINAL PASS 
+===== V2_N1024_fs125_30.judge.txt =====
+HEALTHY_EX True healthy_raw True runtime_s 91599 unexpected_problems []
+mem_pos -0.018 mem_neg -0.023 control_n4-n6 +0.002 ppm = +0.1 uV(x2 equiv)
+CONTROL OK limit 3 uV
+VERDICT PASS
+===== b04_sta_load_sweep.txt =====
+ss_100C_1v40 xload_pF 0.05 base 3.094 loaded 3.315 delta 0.221
+ss_100C_1v40 xload_pF 0.1 base 3.094 loaded 3.681 delta 0.587
+ss_100C_1v40 xload_pF 0.2 base 3.094 loaded 4.413 delta 1.319
+ss_100C_1v40 xload_pF 0.5 base 3.094 loaded 6.607 delta 3.513
+ss_100C_1v60 xload_pF 0.05 base 2.123 loaded 2.282 delta 0.159
+ss_100C_1v60 xload_pF 0.1 base 2.123 loaded 2.545 delta 0.422
+ss_100C_1v60 xload_pF 0.2 base 2.123 loaded 3.069 delta 0.946
+ss_100C_1v60 xload_pF 0.5 base 2.123 loaded 4.654 delta 2.531
+ss_n40C_1v60 xload_pF 0.05 base 2.342 loaded 2.559 delta 0.217
+ss_n40C_1v60 xload_pF 0.1 base 2.342 loaded 2.919 delta 0.576
+ss_n40C_1v60 xload_pF 0.2 base 2.342 loaded 3.637 delta 1.295
+ss_n40C_1v60 xload_pF 0.5 base 2.342 loaded 5.789 delta 3.447
+tt_025C_1v80 xload_pF 0.05 base 1.069 loaded 1.168 delta 0.099
+tt_025C_1v80 xload_pF 0.1 base 1.069 loaded 1.332 delta 0.264
+tt_025C_1v80 xload_pF 0.2 base 1.069 loaded 1.661 delta 0.593
+tt_025C_1v80 xload_pF 0.5 base 1.069 loaded 2.649 delta 1.580
+ff_n40C_1v95 xload_pF 0.05 base 0.686 loaded 0.760 delta 0.074
+ff_n40C_1v95 xload_pF 0.1 base 0.686 loaded 0.883 delta 0.197
+ff_n40C_1v95 xload_pF 0.2 base 0.686 loaded 1.129 delta 0.443
+ff_n40C_1v95 xload_pF 0.5 base 0.686 loaded 1.868 delta 1.181
+===== b04_sta_skew.txt =====
+## sta_max_ss_100C_1v40.txt
+rst_analog max _1649_ 3.4800
+rst_analog min _1649_ 2.6750
+fs_clk max _1635_ 2.9690
+fs_clk min _1635_ 2.8040
+## sta_max_ss_100C_1v60.txt
+rst_analog max _1649_ 2.3940
+rst_analog min _1649_ 1.9220
+fs_clk max _1635_ 2.1060
+fs_clk min _1635_ 2.0030
+## sta_min_ff_n40C_1v95.txt
+rst_analog max _1649_ 0.7750
+rst_analog min _1649_ 0.6650
+fs_clk max _1635_ 0.7100
+fs_clk min _1635_ 0.7000
+## sta_nom_tt_025C_1v80.txt
+rst_analog max _1649_ 1.2150
+rst_analog min _1649_ 1.0180
+fs_clk max _1635_ 1.0900
+fs_clk min _1635_ 1.0700

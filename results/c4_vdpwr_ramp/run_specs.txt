@@ -1,0 +1,62 @@
+==== c4_vdpwr_ramp_study_2026-12-28/scripts/specs_iso.txt ====
+sf_m40_ls:1.62:stair:def:none:4M
+sf_m40_ls:1.62:1e-6:def:none:4M
+
+==== c4_vdpwr_ramp_study_2026-12-28/scripts/specs_mf2.txt ====
+tt_27:1.8:1e-6:b504:nodet10k:4M
+tt_27:1.8:1e-6:b1197:nodet10k:4M
+
+==== c4_vdpwr_ramp_study_2026-12-28/scripts/specs_mf3.txt ====
+tt_27:1.8:1e-6:b1197:nodet:4M
+tt_27:1.8:1e-6:b504:nodet:4M
+
+==== c4_vdpwr_ramp_study_2026-12-28/scripts/specs_t0.txt ====
+tt_27:1.8:1e-6:def:none:4M
+tt_27:1.8:normal:def:none:4M
+
+==== c4_vdpwr_ramp_study_2026-12-28/scripts/specs_tier1.txt ====
+sf_m40_ls:1.62:1e-6:def:none:4M
+sf_m40_ls:1.62:1e-6:b1197:none:4M
+sf_m40_ls:1.62:1e-6:b504:none:4M
+sf_m40_ls:1.62:normal:def:none:4M
+sf_m40_hi:1.98:1e-6:def:none:4M
+sf_m40_hi:1.98:1e-6:b1197:none:4M
+sf_m40_hi:1.98:1e-6:b504:none:4M
+sf_m40_hi:1.98:normal:def:none:4M
+ss_m40:1.62:1e-6:def:none:4M
+ss_m40:1.62:1e-6:b1197:none:4M
+ss_m40:1.62:1e-6:b504:none:4M
+ss_m40:1.62:normal:def:none:4M
+tt_27:1.8:1e-6:def:none:4M
+tt_27:1.8:1e-6:b1197:none:4M
+tt_27:1.8:1e-6:b504:none:4M
+tt_27:1.8:normal:def:none:4M
+ff_125:1.98:1e-6:def:none:4M
+ff_125:1.98:1e-6:b1197:none:4M
+ff_125:1.98:1e-6:b504:none:4M
+ff_125:1.98:normal:def:none:4M
+tt_27:1.8:1e-6:b1197:nodet:4M
+tt_27:1.8:1e-6:b504:nodet:4M
+tt_27:1.8:1e-6:def:isopen:4M
+
+==== c4_vdpwr_ramp_study_2026-12-28/scripts/specs_tier2.txt ====
+sf_m40_ls:1.62:stair:def:none:4M
+sf_m40_hi:1.98:stair:def:none:4M
+ss_m40:1.62:stair:def:none:4M
+tt_27:1.8:stair:def:none:4M
+ff_125:1.98:stair:def:none:4M
+sf_m40_ls:1.62:stair:b1197:none:4M
+sf_m40_ls:1.62:stair:b504:none:4M
+tt_27:1.8:stair:b1197:nodet:4M
+sf_m40_ls:1.62:1e-4:def:none:4M
+sf_m40_hi:1.98:1e-4:def:none:4M
+ss_m40:1.62:1e-4:def:none:4M
+tt_27:1.8:1e-4:def:none:4M
+ff_125:1.98:1e-4:def:none:4M
+
+==== c4_vdpwr_ramp_study_2026-12-28/scripts/specs_tier3.txt ====
+tt_27:1.8:1e-4:b1197:nodet:4M
+sf_m40_ls:1.62:1e-4:b504:none:4M
+sf_m40_ls:1.62:1e-4:b1197:none:4M
+tt_27:1.8:1e-4:b504:none:4M
+

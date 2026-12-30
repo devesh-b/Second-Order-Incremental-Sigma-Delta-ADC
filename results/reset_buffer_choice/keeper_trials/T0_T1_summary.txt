@@ -1,0 +1,178 @@
+## T0 base (as built)
+base_ac_ff125_base_ab                        PM 36.24 OS 32.9 Idd 1.425 UGF 122
+base_ac_ff125_base_k                         PM 47.96 OS 22.8 Idd 2.802 UGF 236
+base_ac_ff125_boost                          PM 48.23 OS 22.6 Idd 2.845 UGF 240
+base_ac_ss125_base_ab                        PM 35.18 OS 34.3 Idd 1.423 UGF 117
+base_ac_ss125_base_k                         PM 46.45 OS 24.3 Idd 2.841 UGF 226
+base_ac_ss125_boost                          PM 46.39 OS 24.3 Idd 2.841 UGF 226
+base_ac_tt27_base_ab                         PM 42.38 OS 26.8 Idd 1.421 UGF 156
+base_ac_tt27_base_k                          PM 56.37 OS 16.5 Idd 2.841 UGF 322
+base_ac_tt27_boost                           PM 56.29 OS 16.5 Idd 2.838 UGF 321
+base_tr1ms_ff125_base_ic0                    Idd 2.802 ibk[1,10,100us]=[90, 572, 913] ibk-ibn_pre -5.2 mV OS 22.8 step 10.00 maxfwd -5
+base_tr1ms_ssm40_base_ic0                    Idd 1.418 ibk[1,10,100us]=[0, 1, 5] ibk-ibn_pre -1067.5 mV OS 21.5 step 10.00 maxfwd -1066
+base_tr1ms_tt27_base_ic0                     Idd 2.838 ibk[1,10,100us]=[3, 32, 281] ibk-ibn_pre -0.4 mV OS 16.5 step 10.00 maxfwd -0
+base_tr_ff125_base_dcop                      Idd 2.802 ibk[1,10,100us]=[913, 913, 913] ibk-ibn_pre -5.2 mV OS 22.8 step 10.00 maxfwd -5
+base_tr_ff125_base_ic0                       Idd 2.802 ibk[1,10,100us]=[90, 572, 913] ibk-ibn_pre -5.2 mV OS 22.8 step 10.00 maxfwd -5
+base_tr_ff125_base_nokeep                    Idd 1.425 ibk[1,10,100us]=[0, 0, 0] ibk-ibn_pre -917.7 mV OS 33.4 step 9.96 maxfwd -918
+base_tr_ff125_base_ramp                      Idd 2.802 ibk[1,10,100us]=[0, 912, 913] ibk-ibn_pre -5.2 mV OS 22.8 step 10.00 maxfwd 2
+base_tr_ff125_boost_dcop                     Idd 2.845 ibk[1,10,100us]=[0, 0, -1] ibk-ibn_pre -1051.0 mV OS 22.4 step 10.02 maxfwd -1051
+base_tr_ss125_base_dcop                      Idd 2.841 ibk[1,10,100us]=[1009, 1009, 1009] ibk-ibn_pre -0.4 mV OS 24.3 step 10.00 maxfwd -0
+base_tr_ss125_base_ic0                       Idd 2.841 ibk[1,10,100us]=[48, 389, 1009] ibk-ibn_pre -0.4 mV OS 24.3 step 10.00 maxfwd -0
+base_tr_ss125_base_nokeep                    Idd 1.423 ibk[1,10,100us]=[2, 2, 2] ibk-ibn_pre -1006.7 mV OS 35.3 step 9.92 maxfwd -1007
+base_tr_ss125_base_ramp                      Idd 2.841 ibk[1,10,100us]=[0, 748, 1009] ibk-ibn_pre -0.4 mV OS 24.3 step 10.00 maxfwd 2
+base_tr_ss125_boost_dcop                     Idd 2.841 ibk[1,10,100us]=[0, 0, -1] ibk-ibn_pre -1152.5 mV OS 23.9 step 10.03 maxfwd -1153
+base_tr_ssm40_base_dcop                      Idd 2.970 ibk[1,10,100us]=[1131, 1131, 1132] ibk-ibn_pre 10.4 mV OS 11.3 step 10.00 maxfwd 11
+base_tr_ssm40_base_ic0                       Idd 1.418 ibk[1,10,100us]=[0, 1, 6] ibk-ibn_pre -1116.4 mV OS 21.5 step 10.00 maxfwd -1115
+base_tr_ssm40_base_nokeep                    Idd 1.418 ibk[1,10,100us]=[3, 3, 3] ibk-ibn_pre -1118.0 mV OS 21.5 step 10.00 maxfwd -1118
+base_tr_ssm40_base_ramp                      Idd 1.418 ibk[1,10,100us]=[25, 106, 110] ibk-ibn_pre -1012.4 mV OS 21.5 step 10.00 maxfwd 16
+base_tr_ssm40_boost_dcop                     Idd 2.832 ibk[1,10,100us]=[0, 0, -1] ibk-ibn_pre -1213.2 mV OS 11.9 step 10.00 maxfwd -1213
+base_tr_tt27_base_dcop                       Idd 2.841 ibk[1,10,100us]=[1033, 1033, 1034] ibk-ibn_pre -0.1 mV OS 16.5 step 10.00 maxfwd 0
+base_tr_tt27_base_ic0                        Idd 1.421 ibk[1,10,100us]=[3, 32, 281] ibk-ibn_pre -788.7 mV OS 26.7 step 10.00 maxfwd -730
+base_tr_tt27_base_nokeep                     Idd 1.421 ibk[1,10,100us]=[3, 3, 3] ibk-ibn_pre -1030.3 mV OS 26.7 step 10.00 maxfwd -1030
+base_tr_tt27_base_ramp                       Idd 1.421 ibk[1,10,100us]=[3, 399, 533] ibk-ibn_pre -521.3 mV OS 26.7 step 10.00 maxfwd -6
+base_tr_tt27_boost_dcop                      Idd 2.838 ibk[1,10,100us]=[0, 0, -1] ibk-ibn_pre -1142.1 mV OS 16.6 step 10.00 maxfwd -1142
+
+## T1 F1 K1
+f1_ac_ff125_base_ab                          PM 36.24 OS 32.9 Idd 1.425 UGF 122
+f1_ac_ff125_base_k                           PM 48.25 OS 22.6 Idd 2.847 UGF 240
+f1_ac_ff125_boost                            PM 48.23 OS 22.6 Idd 2.845 UGF 240
+f1_ac_ss125_base_ab                          PM 35.18 OS 34.3 Idd 1.423 UGF 117
+f1_ac_ss125_base_k                           PM 46.42 OS 24.3 Idd 2.844 UGF 226
+f1_ac_ss125_boost                            PM 46.39 OS 24.3 Idd 2.841 UGF 226
+f1_ac_tt27_base_ab                           PM 42.38 OS 26.8 Idd 1.421 UGF 156
+f1_ac_tt27_base_k                            PM 56.33 OS 16.5 Idd 2.842 UGF 322
+f1_ac_tt27_boost                             PM 56.29 OS 16.5 Idd 2.838 UGF 321
+f1_bd_ff125_cl10                             dip 0.0 mV settle 2.55 us ibn_final 918.0 ibk_fin 918.0 pk(ibk-ibn) 2 out_dev 7.0
+f1_bd_ff125_cl20                             dip 0.0 mV settle 5.00 us ibn_final 918.1 ibk_fin 918.0 pk(ibk-ibn) 1 out_dev 9.7
+f1_bd_ff125_cl3                              dip 0.0 mV settle 0.77 us ibn_final 918.0 ibk_fin 918.0 pk(ibk-ibn) 2 out_dev 2.7
+f1_bd_ff125_cl5                              dip 0.0 mV settle 1.29 us ibn_final 918.0 ibk_fin 918.0 pk(ibk-ibn) 2 out_dev 3.8
+f1_bd_ff125_cl50                             dip 1.2 mV settle 10.00 us ibn_final 921.6 ibk_fin 921.5 pk(ibk-ibn) 0 out_dev 12.1
+f1_bd_ff125_cl7                              dip 0.0 mV settle 1.80 us ibn_final 918.0 ibk_fin 918.0 pk(ibk-ibn) 2 out_dev 5.4
+f1_bd_ssm40_cl10                             dip 0.0 mV settle 1.47 us ibn_final 1121.0 ibk_fin 1121.0 pk(ibk-ibn) 2 out_dev 2.9
+f1_bd_ssm40_cl20                             dip 0.0 mV settle 3.02 us ibn_final 1121.0 ibk_fin 1121.0 pk(ibk-ibn) 2 out_dev 4.2
+f1_bd_ssm40_cl3                              dip 7.3 mV settle 0.80 us ibn_final 1121.0 ibk_fin 1121.0 pk(ibk-ibn) 0 out_dev 8.5
+f1_bd_ssm40_cl5                              dip 1.3 mV settle 0.55 us ibn_final 1121.0 ibk_fin 1121.0 pk(ibk-ibn) 0 out_dev 5.9
+f1_bd_ssm40_cl50                             dip 0.2 mV settle 6.87 us ibn_final 1121.5 ibk_fin 1121.6 pk(ibk-ibn) 1 out_dev 6.3
+f1_bd_ssm40_cl7                              dip 0.0 mV settle 0.92 us ibn_final 1121.0 ibk_fin 1121.0 pk(ibk-ibn) 1 out_dev 4.2
+f1_bd_tt27_cl10                              dip 0.0 mV settle 1.91 us ibn_final 1033.5 ibk_fin 1033.5 pk(ibk-ibn) 2 out_dev 4.5
+f1_bd_tt27_cl20                              dip 0.0 mV settle 3.81 us ibn_final 1033.5 ibk_fin 1033.5 pk(ibk-ibn) 1 out_dev 6.9
+f1_bd_tt27_cl3                               dip 0.0 mV settle 0.46 us ibn_final 1033.5 ibk_fin 1033.5 pk(ibk-ibn) 1 out_dev 2.2
+f1_bd_tt27_cl5                               dip 0.0 mV settle 0.93 us ibn_final 1033.5 ibk_fin 1033.5 pk(ibk-ibn) 2 out_dev 1.8
+f1_bd_tt27_cl50                              dip 0.5 mV settle 7.70 us ibn_final 1034.9 ibk_fin 1034.9 pk(ibk-ibn) 1 out_dev 8.8
+f1_bd_tt27_cl7                               dip 0.0 mV settle 1.33 us ibn_final 1033.5 ibk_fin 1033.5 pk(ibk-ibn) 2 out_dev 3.1
+f1_bdctl_ff125_cl10                          dip 0.0 mV settle 2.57 us ibn_final 918.1 ibk_fin -2.6 pk(ibk-ibn) -920 out_dev 15.7
+f1_bdctl_ff125_cl20                          dip 0.0 mV settle 5.02 us ibn_final 918.1 ibk_fin -2.6 pk(ibk-ibn) -920 out_dev 13.0
+f1_bdctl_ff125_cl3                           dip 0.0 mV settle 0.84 us ibn_final 918.1 ibk_fin -2.6 pk(ibk-ibn) -920 out_dev 17.2
+f1_bdctl_ff125_cl5                           dip 0.0 mV settle 1.33 us ibn_final 918.1 ibk_fin -2.6 pk(ibk-ibn) -920 out_dev 16.9
+f1_bdctl_ff125_cl50                          dip 1.2 mV settle 10.00 us ibn_final 921.7 ibk_fin -2.6 pk(ibk-ibn) -923 out_dev 6.9
+f1_bdctl_ff125_cl7                           dip 0.0 mV settle 1.83 us ibn_final 918.1 ibk_fin -2.6 pk(ibk-ibn) -920 out_dev 16.5
+f1_bdctl_ssm40_cl10                          dip 0.0 mV settle 1.57 us ibn_final 1121.0 ibk_fin -5.1 pk(ibk-ibn) -1126 out_dev 9.4
+f1_bdctl_ssm40_cl20                          dip 0.0 mV settle 3.08 us ibn_final 1121.0 ibk_fin -5.1 pk(ibk-ibn) -1126 out_dev 7.3
+f1_bdctl_ssm40_cl3                           dip 0.0 mV settle 0.51 us ibn_final 1121.0 ibk_fin -5.1 pk(ibk-ibn) -1126 out_dev 10.8
+f1_bdctl_ssm40_cl5                           dip 0.0 mV settle 0.81 us ibn_final 1121.0 ibk_fin -5.1 pk(ibk-ibn) -1126 out_dev 10.5
+f1_bdctl_ssm40_cl50                          dip 0.2 mV settle 6.90 us ibn_final 1121.6 ibk_fin -5.1 pk(ibk-ibn) -1126 out_dev 4.2
+f1_bdctl_ssm40_cl7                           dip 0.0 mV settle 1.11 us ibn_final 1121.0 ibk_fin -5.1 pk(ibk-ibn) -1126 out_dev 10.1
+f1_bdctl_tt27_cl10                           dip 0.0 mV settle 1.96 us ibn_final 1033.5 ibk_fin -5.0 pk(ibk-ibn) -1039 out_dev 11.3
+f1_bdctl_tt27_cl20                           dip 0.0 mV settle 3.85 us ibn_final 1033.5 ibk_fin -5.0 pk(ibk-ibn) -1039 out_dev 9.0
+f1_bdctl_tt27_cl3                            dip 0.0 mV settle 0.64 us ibn_final 1033.5 ibk_fin -5.0 pk(ibk-ibn) -1039 out_dev 13.0
+f1_bdctl_tt27_cl5                            dip 0.0 mV settle 1.01 us ibn_final 1033.5 ibk_fin -5.0 pk(ibk-ibn) -1039 out_dev 12.6
+f1_bdctl_tt27_cl50                           dip 0.5 mV settle 7.72 us ibn_final 1034.9 ibk_fin -5.0 pk(ibk-ibn) -1039 out_dev 5.2
+f1_bdctl_tt27_cl7                            dip 0.0 mV settle 1.39 us ibn_final 1033.5 ibk_fin -5.0 pk(ibk-ibn) -1039 out_dev 12.1
+f1_bdctle100_ff125_cl7                       dip 0.0 mV settle 1.87 us ibn_final 918.1 ibk_fin -1.5 pk(ibk-ibn) -919 out_dev 16.6
+f1_bdctle100_ssm40_cl7                       dip 0.0 mV settle 1.16 us ibn_final 1121.0 ibk_fin -4.1 pk(ibk-ibn) -1125 out_dev 10.0
+f1_bdctle100_tt27_cl7                        dip 0.0 mV settle 1.44 us ibn_final 1033.5 ibk_fin -3.5 pk(ibk-ibn) -1037 out_dev 12.1
+f1_bdctle1_ff125_cl7                         dip 0.0 mV settle 1.82 us ibn_final 918.1 ibk_fin -4.2 pk(ibk-ibn) -922 out_dev 16.5
+f1_bdctle1_ssm40_cl7                         dip 0.0 mV settle 1.11 us ibn_final 1121.0 ibk_fin -7.6 pk(ibk-ibn) -1129 out_dev 10.1
+f1_bdctle1_tt27_cl7                          dip 0.0 mV settle 1.39 us ibn_final 1033.5 ibk_fin -7.8 pk(ibk-ibn) -1041 out_dev 12.1
+f1_bde100_ff125_cl7                          dip 0.0 mV settle 1.83 us ibn_final 918.0 ibk_fin 918.0 pk(ibk-ibn) 2 out_dev 4.6
+f1_bde100_ssm40_cl7                          dip 0.0 mV settle 0.81 us ibn_final 1121.0 ibk_fin 1121.0 pk(ibk-ibn) 0 out_dev 5.5
+f1_bde100_tt27_cl7                           dip 0.0 mV settle 1.36 us ibn_final 1033.5 ibk_fin 1033.5 pk(ibk-ibn) 2 out_dev 2.3
+f1_bde1_ff125_cl7                            dip 0.0 mV settle 1.80 us ibn_final 918.0 ibk_fin 918.0 pk(ibk-ibn) 2 out_dev 5.4
+f1_bde1_ssm40_cl7                            dip 0.0 mV settle 0.92 us ibn_final 1121.0 ibk_fin 1121.0 pk(ibk-ibn) 1 out_dev 4.1
+f1_bde1_tt27_cl7                             dip 0.0 mV settle 1.33 us ibn_final 1033.5 ibk_fin 1033.5 pk(ibk-ibn) 2 out_dev 3.2
+f1_tr1ms_ff125_base_ic0                      Idd 2.847 ibk[1,10,100us]=[918, 918, 918] ibk-ibn_pre -0.0 mV OS 22.6 step 10.00 maxfwd -0
+f1_tr1ms_ssm40_base_ic0                      Idd 2.836 ibk[1,10,100us]=[1121, 1121, 1121] ibk-ibn_pre -0.0 mV OS 11.9 step 10.00 maxfwd 0
+f1_tr1ms_tt27_base_ic0                       Idd 2.842 ibk[1,10,100us]=[1034, 1034, 1034] ibk-ibn_pre -0.0 mV OS 16.5 step 10.00 maxfwd 0
+f1_tr_ff125_base_dcop                        Idd 2.847 ibk[1,10,100us]=[918, 918, 918] ibk-ibn_pre -0.0 mV OS 22.6 step 10.00 maxfwd -0
+f1_tr_ff125_base_ic0                         Idd 2.847 ibk[1,10,100us]=[918, 918, 918] ibk-ibn_pre -0.0 mV OS 22.6 step 10.00 maxfwd -0
+f1_tr_ff125_base_nokeep                      Idd 1.425 ibk[1,10,100us]=[0, 0, 0] ibk-ibn_pre -918.0 mV OS 33.4 step 9.96 maxfwd -918
+f1_tr_ff125_base_ramp                        Idd 2.847 ibk[1,10,100us]=[0, 918, 918] ibk-ibn_pre -0.0 mV OS 22.6 step 10.00 maxfwd 5
+f1_tr_ff125_boost_dcop                       Idd 2.845 ibk[1,10,100us]=[0, 0, -1] ibk-ibn_pre -1051.0 mV OS 22.4 step 10.02 maxfwd -1051
+f1_tr_ss125_base_dcop                        Idd 2.844 ibk[1,10,100us]=[1009, 1009, 1009] ibk-ibn_pre -0.0 mV OS 24.3 step 10.00 maxfwd 0
+f1_tr_ss125_base_ic0                         Idd 2.844 ibk[1,10,100us]=[1009, 1009, 1009] ibk-ibn_pre -0.0 mV OS 24.3 step 10.00 maxfwd 0
+f1_tr_ss125_base_nokeep                      Idd 1.423 ibk[1,10,100us]=[1, 1, 1] ibk-ibn_pre -1008.0 mV OS 35.3 step 9.92 maxfwd -1008
+f1_tr_ss125_base_ramp                        Idd 2.844 ibk[1,10,100us]=[0, 1009, 1009] ibk-ibn_pre -0.0 mV OS 24.3 step 10.00 maxfwd 7
+f1_tr_ss125_boost_dcop                       Idd 2.841 ibk[1,10,100us]=[0, 0, -1] ibk-ibn_pre -1152.5 mV OS 23.9 step 10.03 maxfwd -1153
+f1_tr_ssm40_base_dcop                        Idd 2.836 ibk[1,10,100us]=[1121, 1121, 1121] ibk-ibn_pre -0.0 mV OS 11.9 step 10.00 maxfwd 0
+f1_tr_ssm40_base_ic0                         Idd 2.836 ibk[1,10,100us]=[1121, 1121, 1121] ibk-ibn_pre -0.0 mV OS 11.9 step 10.00 maxfwd 0
+f1_tr_ssm40_base_nokeep                      Idd 1.418 ibk[1,10,100us]=[1, 1, 1] ibk-ibn_pre -1119.9 mV OS 21.5 step 10.00 maxfwd -1120
+f1_tr_ssm40_base_ramp                        Idd 2.836 ibk[1,10,100us]=[0, 1121, 1121] ibk-ibn_pre -0.0 mV OS 11.9 step 10.00 maxfwd 0
+f1_tr_ssm40_boost_dcop                       Idd 2.832 ibk[1,10,100us]=[0, 0, -1] ibk-ibn_pre -1213.2 mV OS 11.9 step 10.00 maxfwd -1213
+f1_tr_tt27_base_dcop                         Idd 2.842 ibk[1,10,100us]=[1034, 1034, 1034] ibk-ibn_pre -0.0 mV OS 16.5 step 10.00 maxfwd 0
+f1_tr_tt27_base_ic0                          Idd 2.842 ibk[1,10,100us]=[1034, 1034, 1034] ibk-ibn_pre -0.0 mV OS 16.5 step 10.00 maxfwd 0
+f1_tr_tt27_base_nokeep                       Idd 1.421 ibk[1,10,100us]=[1, 1, 1] ibk-ibn_pre -1032.5 mV OS 26.7 step 10.00 maxfwd -1032
+f1_tr_tt27_base_ramp                         Idd 2.842 ibk[1,10,100us]=[0, 1034, 1034] ibk-ibn_pre -0.0 mV OS 16.5 step 10.00 maxfwd 5
+f1_tr_tt27_boost_dcop                        Idd 2.838 ibk[1,10,100us]=[0, 0, -1] ibk-ibn_pre -1142.1 mV OS 16.6 step 10.00 maxfwd -1142
+
+## T1 F1 K2 (L2)
+f1k2_ac_ff125_base_ab                        PM 36.24 OS 32.9 Idd 1.425 UGF 122
+f1k2_ac_ff125_base_k                         PM 48.23 OS 22.6 Idd 2.845 UGF 240
+f1k2_ac_ff125_boost                          PM 48.23 OS 22.6 Idd 2.845 UGF 240
+f1k2_ac_ss125_base_ab                        PM 35.18 OS 34.3 Idd 1.423 UGF 117
+f1k2_ac_ss125_base_k                         PM 46.42 OS 24.3 Idd 2.844 UGF 226
+f1k2_ac_ss125_boost                          PM 46.39 OS 24.3 Idd 2.841 UGF 226
+f1k2_ac_tt27_base_ab                         PM 42.38 OS 26.8 Idd 1.421 UGF 156
+f1k2_ac_tt27_base_k                          PM 56.33 OS 16.5 Idd 2.842 UGF 322
+f1k2_ac_tt27_boost                           PM 56.29 OS 16.5 Idd 2.838 UGF 321
+f1k2_bd_ff125_cl10                           dip 0.0 mV settle 2.52 us ibn_final 918.0 ibk_fin 917.7 pk(ibk-ibn) 4 out_dev 3.9
+f1k2_bd_ff125_cl20                           dip 0.0 mV settle 4.99 us ibn_final 918.1 ibk_fin 917.8 pk(ibk-ibn) 4 out_dev 7.8
+f1k2_bd_ff125_cl5                            dip 0.0 mV settle 1.15 us ibn_final 918.0 ibk_fin 917.7 pk(ibk-ibn) 1 out_dev 4.5
+f1k2_bd_ff125_cl50                           dip 1.2 mV settle 10.00 us ibn_final 921.6 ibk_fin 921.4 pk(ibk-ibn) 2 out_dev 11.2
+f1k2_bd_ssm40_cl10                           dip 0.7 mV settle 1.35 us ibn_final 1120.9 ibk_fin 1119.5 pk(ibk-ibn) -0 out_dev 11.0
+f1k2_bd_ssm40_cl20                           dip 0.7 mV settle 2.65 us ibn_final 1121.0 ibk_fin 1120.8 pk(ibk-ibn) -0 out_dev 7.8
+f1k2_bd_ssm40_cl5                            dip 0.7 mV settle 0.70 us ibn_final 1120.9 ibk_fin 1115.9 pk(ibk-ibn) -0 out_dev 13.2
+f1k2_bd_ssm40_cl50                           dip 0.2 mV settle 6.74 us ibn_final 1121.5 ibk_fin 1121.6 pk(ibk-ibn) 1 out_dev 5.0
+f1k2_bd_tt27_cl10                            dip 0.0 mV settle 1.50 us ibn_final 1033.5 ibk_fin 1033.5 pk(ibk-ibn) 0 out_dev 8.7
+f1k2_bd_tt27_cl20                            dip 0.0 mV settle 3.76 us ibn_final 1033.5 ibk_fin 1033.5 pk(ibk-ibn) 2 out_dev 4.4
+f1k2_bd_tt27_cl5                             dip 4.1 mV settle 1.74 us ibn_final 1033.5 ibk_fin 1033.5 pk(ibk-ibn) 0 out_dev 13.0
+f1k2_bd_tt27_cl50                            dip 0.5 mV settle 7.70 us ibn_final 1034.9 ibk_fin 1035.0 pk(ibk-ibn) 3 out_dev 7.1
+f1k2_tr1ms_ff125_base_ic0                    Idd 2.845 ibk[1,10,100us]=[917, 918, 918] ibk-ibn_pre -0.3 mV OS 22.6 step 10.00 maxfwd -0
+f1k2_tr1ms_ssm40_base_ic0                    Idd 2.836 ibk[1,10,100us]=[189, 1121, 1121] ibk-ibn_pre -0.0 mV OS 11.9 step 10.00 maxfwd 0
+f1k2_tr1ms_tt27_base_ic0                     Idd 2.842 ibk[1,10,100us]=[702, 1034, 1034] ibk-ibn_pre -0.0 mV OS 16.5 step 10.00 maxfwd 0
+f1k2_tr_ff125_base_dcop                      Idd 2.845 ibk[1,10,100us]=[918, 918, 918] ibk-ibn_pre -0.3 mV OS 22.6 step 10.00 maxfwd -0
+f1k2_tr_ff125_base_ic0                       Idd 2.845 ibk[1,10,100us]=[917, 918, 918] ibk-ibn_pre -0.3 mV OS 22.6 step 10.00 maxfwd -0
+f1k2_tr_ff125_base_nokeep                    Idd 1.425 ibk[1,10,100us]=[0, 0, 0] ibk-ibn_pre -918.0 mV OS 33.4 step 9.96 maxfwd -918
+f1k2_tr_ff125_base_ramp                      Idd 2.845 ibk[1,10,100us]=[0, 918, 918] ibk-ibn_pre -0.3 mV OS 22.6 step 10.00 maxfwd 1
+f1k2_tr_ff125_boost_dcop                     Idd 2.845 ibk[1,10,100us]=[0, 0, -1] ibk-ibn_pre -1051.0 mV OS 22.4 step 10.02 maxfwd -1051
+f1k2_tr_ss125_base_dcop                      Idd 2.844 ibk[1,10,100us]=[1009, 1009, 1009] ibk-ibn_pre -0.0 mV OS 24.3 step 10.00 maxfwd -0
+f1k2_tr_ss125_base_ic0                       Idd 2.844 ibk[1,10,100us]=[984, 1009, 1009] ibk-ibn_pre -0.0 mV OS 24.3 step 10.00 maxfwd -0
+f1k2_tr_ss125_base_nokeep                    Idd 1.423 ibk[1,10,100us]=[1, 1, 1] ibk-ibn_pre -1008.0 mV OS 35.3 step 9.92 maxfwd -1008
+f1k2_tr_ss125_base_ramp                      Idd 2.844 ibk[1,10,100us]=[0, 1009, 1009] ibk-ibn_pre -0.0 mV OS 24.3 step 10.00 maxfwd 1
+f1k2_tr_ss125_boost_dcop                     Idd 2.841 ibk[1,10,100us]=[0, 0, -1] ibk-ibn_pre -1152.5 mV OS 23.9 step 10.03 maxfwd -1153
+f1k2_tr_ssm40_base_dcop                      Idd 2.836 ibk[1,10,100us]=[1121, 1121, 1121] ibk-ibn_pre -0.0 mV OS 11.9 step 10.00 maxfwd 0
+f1k2_tr_ssm40_base_ic0                       Idd 2.836 ibk[1,10,100us]=[189, 1121, 1121] ibk-ibn_pre -0.0 mV OS 11.9 step 10.00 maxfwd 0
+f1k2_tr_ssm40_base_nokeep                    Idd 1.418 ibk[1,10,100us]=[1, 1, 1] ibk-ibn_pre -1119.9 mV OS 21.5 step 10.00 maxfwd -1120
+f1k2_tr_ssm40_base_ramp                      Idd 2.836 ibk[1,10,100us]=[0, 1107, 1121] ibk-ibn_pre -0.0 mV OS 11.9 step 10.00 maxfwd 1
+f1k2_tr_ssm40_boost_dcop                     Idd 2.832 ibk[1,10,100us]=[0, 0, -1] ibk-ibn_pre -1213.2 mV OS 11.9 step 10.00 maxfwd -1213
+f1k2_tr_tt27_base_dcop                       Idd 2.842 ibk[1,10,100us]=[1034, 1034, 1034] ibk-ibn_pre -0.0 mV OS 16.5 step 10.00 maxfwd 0
+f1k2_tr_tt27_base_ic0                        Idd 2.842 ibk[1,10,100us]=[702, 1034, 1034] ibk-ibn_pre -0.0 mV OS 16.5 step 10.00 maxfwd 0
+f1k2_tr_tt27_base_nokeep                     Idd 1.421 ibk[1,10,100us]=[1, 1, 1] ibk-ibn_pre -1032.5 mV OS 26.7 step 10.00 maxfwd -1032
+f1k2_tr_tt27_base_ramp                       Idd 2.842 ibk[1,10,100us]=[0, 1033, 1034] ibk-ibn_pre -0.0 mV OS 16.5 step 10.00 maxfwd 0
+f1k2_tr_tt27_boost_dcop                      Idd 2.838 ibk[1,10,100us]=[0, 0, -1] ibk-ibn_pre -1142.1 mV OS 16.6 step 10.00 maxfwd -1142
+## must-fail copies
+f1_ibkbulk_ac_ss125_base_k                   PM 46.42 OS 24.3 Idd 2.844 UGF 226
+f1_ibkbulk_ac_ss125_boost                    PM 24.44 OS 73.8 Idd 0.341 UGF 30
+f1_ibkbulk_tr_ff125_base_ic0                 Idd 2.847 ibk[1,10,100us]=[918, 918, 918] ibk-ibn_pre -0.0 mV OS 22.6 step 10.00 maxfwd -0
+f1_ibkbulk_tr_ff125_base_ramp                Idd 2.847 ibk[1,10,100us]=[0, 918, 918] ibk-ibn_pre -0.0 mV OS 22.6 step 10.00 maxfwd 5
+f1_ibkbulk_tr_ssm40_base_ic0                 Idd 2.836 ibk[1,10,100us]=[1121, 1121, 1121] ibk-ibn_pre -0.0 mV OS 11.9 step 10.00 maxfwd 0
+f1_ibkbulk_tr_ssm40_base_ramp                Idd 2.836 ibk[1,10,100us]=[0, 1121, 1121] ibk-ibn_pre -0.0 mV OS 11.9 step 10.00 maxfwd 10
+f1_ibkbulk_tr_tt27_base_ic0                  Idd 2.842 ibk[1,10,100us]=[1034, 1034, 1034] ibk-ibn_pre -0.0 mV OS 16.5 step 10.00 maxfwd 0
+f1_ibkbulk_tr_tt27_base_ramp                 Idd 2.842 ibk[1,10,100us]=[0, 1034, 1034] ibk-ibn_pre -0.0 mV OS 16.5 step 10.00 maxfwd 7
+f1_vss_ac_ss125_base_k                       PM 22.92 OS 0.5 Idd 0.200 UGF 18
+f1_vss_ac_ss125_boost                        PM 23.25 OS 7.4 Idd 0.232 UGF 21
+f1_vss_tr_ff125_base_ic0                     Idd 0.484 ibk[1,10,100us]=[688, 688, 688] ibk-ibn_pre -42.3 mV OS 55.4 step 9.30 maxfwd -42
+f1_vss_tr_ff125_base_ramp                    Idd 0.145 ibk[1,10,100us]=[0, 688, 688] ibk-ibn_pre -42.3 mV OS None step -179.54 maxfwd 1
+f1_vss_tr_ssm40_base_ic0                     Idd 0.811 ibk[1,10,100us]=[999, 999, 999] ibk-ibn_pre -26.3 mV OS 30.9 step 9.93 maxfwd -26
+f1_vss_tr_ssm40_base_ramp                    Idd 0.811 ibk[1,10,100us]=[0, 999, 999] ibk-ibn_pre -26.3 mV OS 30.9 step 9.93 maxfwd 0
+f1_vss_tr_tt27_base_ic0                      Idd 0.754 ibk[1,10,100us]=[881, 881, 881] ibk-ibn_pre -32.8 mV OS 30.3 step 10.41 maxfwd -33
+f1_vss_tr_tt27_base_ramp                     Idd 0.740 ibk[1,10,100us]=[0, 881, 881] ibk-ibn_pre -32.8 mV OS 30.9 step 9.98 maxfwd 0

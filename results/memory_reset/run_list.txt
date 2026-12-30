@@ -1,0 +1,69 @@
+# Inter-conversion memory test: cases run, 27-29 Dec 2026
+
+One line per case. Verdict of each case: data/<case>.final.txt (data/V2_N1024_fs125_30.judge.txt for the N 1024 run).
+Bench: design/top/top_bench.py bc --n N --uset=0.5,0.9,0.9,-0.9,0.9,-0.9,-0.9 --nrst NRST --fs FS --rst-edge rise [--boost]
+  --corner C --temp T --vdd V --opt O0 --t-rel 100e-6 --ota2-sub design/c2_ota2/ota2.spice --ota2-shared --c6 final
+  --vocmrst pkg --vocm string --copy COPY, with the solver set passed as DECK_OPTS; judged by design/top/judge.py.
+Tree: chip of record (design/xschem/scripts/record/) plus the buffer-offset token of scripts/patch_b06.py.
+
+Solver sets (DECK_OPTS):
+  tight     gmin=1e-10 itl4=100 reltol=1e-4 cshunt=1e-17
+  tighter   gmin=1e-11 itl4=100 reltol=1e-5 cshunt=1e-17
+  tightgm   gmin=1e-11 itl4=100 reltol=1e-4 cshunt=1e-17
+  tightrel  gmin=1e-10 itl4=100 reltol=1e-5 cshunt=1e-17
+  rel4      reltol=1e-4
+  rel5      reltol=1e-5
+  gmin10    gmin=1e-10
+  default   no .options line (simulator defaults)
+
+case                     corner         mode   fs_MHz  N    nrst  solver    offset copy          must-fail
+B06_MF_ssB_a8off         ss/-40/3.0     boost  4       16   2     tight     A8 gating removed    yes
+B06a_ssB_m4.8_default    ss/-40/3.0     boost  4       16   2     default   -4.8 mV              no
+B06a_ssB_m4.8_tight      ss/-40/3.0     boost  4       16   2     tight     -4.8 mV              no
+B06a_ssB_m4.8_tighter    ss/-40/3.0     boost  4       16   2     tighter   -4.8 mV              no
+B06a_ssB_m5.6_default    ss/-40/3.0     boost  4       16   2     default   -5.6 mV              no
+B06a_ssB_m5.6_tight      ss/-40/3.0     boost  4       16   2     tight     -5.6 mV              no
+B06a_ssB_m5.6_tighter    ss/-40/3.0     boost  4       16   2     tighter   -5.6 mV              no
+B06a_ssB_nom_default     ss/-40/3.0     boost  4       16   2     default   none                 no
+B06a_ssB_nom_gmin10      ss/-40/3.0     boost  4       16   2     gmin10    none                 no
+B06a_ssB_nom_rel4        ss/-40/3.0     boost  4       16   2     rel4      none                 no
+B06a_ssB_nom_rel5        ss/-40/3.0     boost  4       16   2     rel5      none                 no
+B06a_ssB_nom_tight       ss/-40/3.0     boost  4       16   2     tight     none                 no
+B06a_ssB_nom_tighter     ss/-40/3.0     boost  4       16   2     tighter   none                 no
+B06b_ffB_m8.2            ff/125/3.6     boost  4       16   2     tight     -8.2 mV              no
+B06b_ffB_m8.2_default    ff/125/3.6     boost  4       16   2     default   -8.2 mV              no
+B06b_ffB_m8.2_tighter    ff/125/3.6     boost  4       16   2     tighter   -8.2 mV              no
+B06b_ffB_m8.2_tightgm    ff/125/3.6     boost  4       16   2     tightgm   -8.2 mV              no
+B06b_ffB_m8.2_tightrel   ff/125/3.6     boost  4       16   2     tightrel  -8.2 mV              no
+B06b_ffB_nom             ff/125/3.6     boost  4       16   2     tight     none                 no   (no verdict file in the run folder)
+B06b_ffB_nom_default     ff/125/3.6     boost  4       16   2     default   none                 no
+B06b_ffB_nom_tighter     ff/125/3.6     boost  4       16   2     tighter   none                 no
+B06b_ffB_nom_tightrel    ff/125/3.6     boost  4       16   2     tightrel  none                 no
+B06b_ffB_p8.2            ff/125/3.6     boost  4       16   2     tight     8.2 mV               no
+B06b_ffB_p8.2_default    ff/125/3.6     boost  4       16   2     default   8.2 mV               no
+B06b_ffB_p8.2_tighter    ff/125/3.6     boost  4       16   2     tighter   8.2 mV               no
+B06b_ffB_p8.2_tightrel   ff/125/3.6     boost  4       16   2     tightrel  8.2 mV               no
+B06b_ssB_m7.5            ss/-40/3.0     boost  4       16   2     tight     -7.5 mV              no
+B06b_ssB_p5.6            ss/-40/3.0     boost  4       16   2     tight     5.6 mV               no
+B06b_ssB_p7.5            ss/-40/3.0     boost  4       16   2     tight     7.5 mV               no
+B06b_ssBase_m10_MF       ss/-40/3.0     base   2       16   2     tight     -10 mV               yes
+B06b_ssBase_m7.5         ss/-40/3.0     base   2       16   2     tight     -7.5 mV              no
+B06b_ssBase_nom          ss/-40/3.0     base   2       16   2     tight     none                 no
+B06b_ssBase_p10_MF       ss/-40/3.0     base   2       16   2     tight     10 mV                yes
+B06b_ssBase_p7.5         ss/-40/3.0     base   2       16   2     tight     7.5 mV               no
+HOT_N256_ffB_125_36      ff/125/3.6     boost  4       256  4     tightrel  none                 no
+HOT_N256_fsB_125_36      fs/125/3.6     boost  4       256  4     tightrel  none                 no
+HOT_N256_ttB_125_30      tt/125/3.0     boost  4       256  4     tightrel  none                 no
+
+Not in this list but in data/: B06b_ssBase_{p,m}{15,20}_MF (ss/-40/3.0 base, 2 MHz, N 16, nrst 2, tight, +-15 / +-20 mV offset, must-fail copies; run on a second machine).
+
+Reset-release race with the real digital timing (B04): --copy rst_late, N 2, nrst 2, solver set tight; the reset is made late by RST_LATE_NS
+(1.5 ns = digital skew 0.68 ns from OpenSTA + 0.59 ns wire allowance, rounded up; 8 ns = must-fail copy). Scripts: scripts/b04_wrap.py, scripts/b04_score.py,
+scripts/sta_race.tcl, scripts/sta_load.tcl; outputs data/<case>.final.txt, data/<case>.vrss.txt, data/b04_sta_*.txt.
+
+case                     corner         mode   fs_MHz  late_ns  must-fail
+B04_ffm40_36_late0       ff/-40/3.6     boost  4       0        no
+B04_ffm40_36_late1.5     ff/-40/3.6     boost  4       1.5      no
+B04_ffm40_36_late8_MF    ff/-40/3.6     boost  4       8        yes
+B04_ssm40_30_late1.5     ss/-40/3.0     boost  4       1.5      no
+B04_ssm40_30_late8_MF    ss/-40/3.0     boost  4       8        yes

@@ -1,0 +1,9 @@
+reset  C6 meter  12.5473  i(vm1ibn)  -6.0196  own = meter + i(vm1ibn) =   6.5277 uA
+conv   C6 meter  12.5473  i(vm1ibn)  -6.0195  own = meter + i(vm1ibn) =   6.5278 uA
+block  C6 meter  12.5473  i(vm1ibn)  -6.0195  own = meter + i(vm1ibn) =   6.5278 uA
+reset  C6 meter  12.1720  i(vm1ibn)  -6.1731  own = meter + i(vm1ibn) =   5.9989 uA
+conv   C6 meter  12.1719  i(vm1ibn)  -6.1729  own = meter + i(vm1ibn) =   5.9990 uA
+block  C6 meter  12.1719  i(vm1ibn)  -6.1729  own = meter + i(vm1ibn) =   5.9990 uA
+reset  C6 meter  11.6457  i(vm1ibn)  -6.0045  own = meter + i(vm1ibn) =   5.6412 uA
+conv   C6 meter  11.6456  i(vm1ibn)  -6.0044  own = meter + i(vm1ibn) =   5.6412 uA
+block  C6 meter  11.6456  i(vm1ibn)  -6.0044  own = meter + i(vm1ibn) =   5.6412 uA

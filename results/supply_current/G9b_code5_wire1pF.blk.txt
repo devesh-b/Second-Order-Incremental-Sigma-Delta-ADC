@@ -1,0 +1,15 @@
+run G9b_code5_wire1pF_a1  corner ff/125.0/3.6 boost True healthy True  blocks used (reset/conv/block) 7/7/7
+meter         reset uA     conv uA    block uAshare of blk
+ota1                  131.8844    119.7177    122.1510       48.5%
+ota2                   77.0097     59.1045     62.6855       24.9%
+c6                       12.9065     12.9066     12.9066        5.1%
+g                         51.7439     51.3437     51.4237       20.4%
+buf                      1.6485      2.7730      2.5481        1.0%
+swa                      0.0258      0.0048      0.0090        0.0%
+swb                      0.0353     -0.0071      0.0014        0.0%
+SUM meters    275.2541    245.8431    251.7253      100.0%
+unmetered remainder (total-sum)     -0.0000      0.0000     -0.0000       -0.0%
+-i(vvap) total    275.2541    245.8431    251.7253      100.0%
+(i(vvdl), VDL, not on vdd)      4.8576      4.2360      4.3603            
+worst per-block |remainder| 0.0000 uA; tol 1.0 uA
+sum check OK

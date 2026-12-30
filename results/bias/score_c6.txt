@@ -1,0 +1,88 @@
+corner/T/V        own@100 base/boost  best code  own@best base/boost   step max %  resid %  verdict
+ff/-40/3          5.060/5.778  [5.060/5.778]         5     5.134/5.882            5.92     0.62   ACCEPT
+ff/-40/3.6        5.466/6.184  [5.466/6.184]         5     5.540/6.289            5.93     0.66   ACCEPT
+ff/27/3           5.201/5.938  [5.201/5.938]         4     5.201/5.938            5.93     1.25   ACCEPT
+ff/27/3.6         5.643/6.380  [5.643/6.380]         4     5.643/6.380            5.93     1.22   ACCEPT
+fs/-40/3          5.021/5.702  [5.021/5.702]         5     5.093/5.803            5.98     2.18   ACCEPT
+fs/-40/3.6        5.457/6.140  [5.457/6.140]         5     5.529/6.241            5.99     2.10   ACCEPT
+fs/27/3           5.190/5.897  [5.190/5.896]         5     5.264/6.001            5.97     0.78   ACCEPT
+fs/27/3.6         5.652/6.360  [5.652/6.360]         5     5.726/6.465            5.98     0.84   ACCEPT
+sf/-40/3          5.002/5.730  [5.002/5.730]         5     5.077/5.836            5.91     2.06   ACCEPT
+sf/-40/3.6        5.166/5.896  [5.166/5.895]         4     5.166/5.895            5.91     2.02   ACCEPT
+sf/27/3           5.105/5.853  [5.105/5.853]         4     5.105/5.853            5.91     0.26   ACCEPT
+sf/27/3.6         5.321/6.070  [5.321/6.070]         4     5.321/6.070            5.91     0.29   ACCEPT
+ss/-40/3          4.949/5.640  [4.949/5.640]         5     5.022/5.743            5.97     0.89   ACCEPT
+ss/-40/3.6        5.132/5.826  [5.132/5.826]         5     5.205/5.929            5.98     0.79   ACCEPT
+ss/27/3           5.080/5.798  [5.079/5.798]         4     5.079/5.798            5.97     1.86   ACCEPT
+ss/27/3.6         5.311/6.031  [5.310/6.031]         4     5.310/6.031            5.97     1.79   ACCEPT
+ss/110/3          5.108/5.828  [5.107/5.828]         5     5.183/5.934            5.96     2.01   ACCEPT
+ss/110/3.6        5.363/6.086  [5.363/6.086]         4     5.363/6.086            5.96     2.07   ACCEPT
+tt/-40/3          5.001/5.707  [5.001/5.707]         5     5.075/5.810            5.95     0.10   REJECT
+tt/-40/3.6        5.283/5.989  [5.283/5.989]         5     5.356/6.093            5.95     0.05   REJECT
+tt/27/3           5.131/5.859  [5.130/5.859]         4     5.130/5.859            5.95     1.54   ACCEPT
+tt/27/3.3         5.270/5.998  [5.269/5.998]         4     5.269/5.998            5.95     1.51   ACCEPT
+tt/27/3.6         5.461/6.190  [5.460/6.190]         4     5.460/6.190            5.95     1.49   ACCEPT
+tt/110/3          5.171/5.895  [5.171/5.895]         5     5.246/6.001            5.94     1.76   REJECT
+tt/110/3.6        5.520/6.246  [5.520/6.246]         5     5.595/6.351            5.94     1.82   REJECT
+
+worst own current at code 4 (gate 6.5 uA): 6.380346235074628
+
+tempco p-p / mid over -40, 27, 110 C per port (gate 3.5 %, CL-48) and PSRR
+  ff 3 V ibn: MISSING temps [-40.0, 27.0]
+  ff 3 V ibp: MISSING temps [-40.0, 27.0]
+  ff 3 V ibtp: MISSING temps [-40.0, 27.0]
+  ff 3 V ivbl0: MISSING temps [-40.0, 27.0]
+  ff 3.6 V ibn: MISSING temps [-40.0, 27.0]
+  ff 3.6 V ibp: MISSING temps [-40.0, 27.0]
+  ff 3.6 V ibtp: MISSING temps [-40.0, 27.0]
+  ff 3.6 V ivbl0: MISSING temps [-40.0, 27.0]
+  fs 3 V ibn: MISSING temps [-40.0, 27.0]
+  fs 3 V ibp: MISSING temps [-40.0, 27.0]
+  fs 3 V ibtp: MISSING temps [-40.0, 27.0]
+  fs 3 V ivbl0: MISSING temps [-40.0, 27.0]
+  fs 3.6 V ibn: MISSING temps [-40.0, 27.0]
+  fs 3.6 V ibp: MISSING temps [-40.0, 27.0]
+  fs 3.6 V ibtp: MISSING temps [-40.0, 27.0]
+  fs 3.6 V ivbl0: MISSING temps [-40.0, 27.0]
+  sf 3 V ibn: MISSING temps [-40.0, 27.0]
+  sf 3 V ibp: MISSING temps [-40.0, 27.0]
+  sf 3 V ibtp: MISSING temps [-40.0, 27.0]
+  sf 3 V ivbl0: MISSING temps [-40.0, 27.0]
+  sf 3.6 V ibn: MISSING temps [-40.0, 27.0]
+  sf 3.6 V ibp: MISSING temps [-40.0, 27.0]
+  sf 3.6 V ibtp: MISSING temps [-40.0, 27.0]
+  sf 3.6 V ivbl0: MISSING temps [-40.0, 27.0]
+  ss 3 V ibn: 3.43 %
+  ss 3 V ibp: 3.05 %
+  ss 3 V ibtp: 3.18 %
+  ss 3 V ivbl0: 3.07 %
+  ss 3.6 V ibn: 3.39 %
+  ss 3.6 V ibp: 3.02 %
+  ss 3.6 V ibtp: 3.16 %
+  ss 3.6 V ivbl0: 3.04 %
+  tt 3 V ibn: 2.94 %
+  tt 3 V ibp: 2.70 %
+  tt 3 V ibtp: 2.70 %
+  tt 3 V ivbl0: 2.71 %
+  tt 3.3 V ibn: MISSING temps [27.0]
+  tt 3.3 V ibp: MISSING temps [27.0]
+  tt 3.3 V ibtp: MISSING temps [27.0]
+  tt 3.3 V ivbl0: MISSING temps [27.0]
+  tt 3.6 V ibn: 2.92 %
+  tt 3.6 V ibp: 2.69 %
+  tt 3.6 V ibtp: 2.69 %
+  tt 3.6 V ivbl0: 2.70 %
+  PSRR tt/27: 50.9 dB (gate 40)
+  PSRR tt/110: 49.2 dB (gate 40)
+  PSRR ff/-40: 51.3 dB (gate 40)
+  PSRR sf/27: 53.3 dB (gate 40)
+  PSRR ss/27: 47.0 dB (gate 40)
+  PSRR ff/27: 53.4 dB (gate 40)
+  PSRR sf/-40: 51.1 dB (gate 40)
+  PSRR ss/110: 47.5 dB (gate 40)
+  PSRR fs/-40: 43.5 dB (gate 40)
+  PSRR tt/-40: 48.3 dB (gate 40)
+  PSRR ss/-40: 43.4 dB (gate 40)
+  PSRR fs/27: 47.4 dB (gate 40)
+MUST-FAIL hog (own): REJECTS (good)
+MUST-FAIL trim_open (trim): REJECTS (good)

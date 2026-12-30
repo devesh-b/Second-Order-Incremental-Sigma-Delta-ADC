@@ -1,0 +1,52 @@
+* c5c7_ref: copied unchanged from design/top/top_record_boost.spice, lines 517-566 (netlist of record, design of 29 Dec 2026)
+* Needs the SKY130A device models and, where used, the sky130_fd_sc_hvl cell netlists from the PDK.
+.subckt c5c7_ref vref vss vocm vicm vscm
+* WO-99 C5/C7 CM string, 44 x sky130_fd_pr__res_xhigh_po_0p69 L 4.0, taps {'vscm': 22, 'vicm': 26, 'vocm': 32}
+Xr0 n1 vss vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr1 n2 n1 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr2 n3 n2 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr3 n4 n3 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr4 n5 n4 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr5 n6 n5 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr6 n7 n6 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr7 n8 n7 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr8 n9 n8 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr9 n10 n9 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr10 n11 n10 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr11 n12 n11 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr12 n13 n12 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr13 n14 n13 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr14 n15 n14 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr15 n16 n15 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr16 n17 n16 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr17 n18 n17 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr18 n19 n18 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr19 n20 n19 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr20 n21 n20 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr21 vscm n21 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr22 n23 vscm vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr23 n24 n23 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr24 n25 n24 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr25 vicm n25 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr26 n27 vicm vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr27 n28 n27 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr28 n29 n28 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr29 n30 n29 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr30 n31 n30 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr31 vocm n31 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr32 n33 vocm vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr33 n34 n33 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr34 n35 n34 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr35 n36 n35 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr36 n37 n36 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr37 n38 n37 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr38 n39 n38 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr39 n40 n39 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr40 n41 n40 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr41 n42 n41 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr42 n43 n42 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xr43 vref n43 vss sky130_fd_pr__res_xhigh_po_0p69 l=4
+Xdvscm vscm vss sky130_fd_pr__cap_mim_m3_1 W=11 L=11 MF=4 m=4
+Xdvicm vicm vss sky130_fd_pr__cap_mim_m3_1 W=11 L=11 MF=4 m=4
+Xdvocm vocm vss sky130_fd_pr__cap_mim_m3_1 W=11 L=11 MF=4 m=4
+.ends c5c7_ref

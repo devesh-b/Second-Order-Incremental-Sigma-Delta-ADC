@@ -1,0 +1,5 @@
+/foss/designs/tt-sd/regr-local/nextsims/tree_v2/work/v1-design/results/fullchip_rising_edge_tight2_2026-12-25/scripts/blkmeter_read.py:30: RuntimeWarning: Mean of empty slice
+  if not (cols["total"][t > trel + blk].mean() > 0): raise SystemExit("sign check failed: -i(vvap) mean not positive")
+/usr/local/lib/python3.12/dist-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+sign check failed: -i(vvap) mean not positive

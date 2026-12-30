@@ -1,0 +1,14 @@
+case                 total pA  Sg-only pA  n_rated  drift_rated V  x1.5 drift V   bench checks
+ff_100     none         23.41      14.78     1024       0.0477       0.0716      0.1908       0.0477   {'rating': [0.047703505089241524, True], 'leak': [1.478425055803e-11, False]}
+ff_110     noderate     49.09      27.23     4096       0.4002       0.6002      0.4002       0.1000   {'rating': [0.4001591763041, False], 'leak': [2.7226324192e-11, True]}
+ff_110     none         49.09      27.23     1024       0.1000       0.1501      0.4002       0.1000   {'rating': [0.100039794076025, True], 'leak': [2.7226324192e-11, True]}
+ff_110     sgx6         96.74      74.87     1024       0.1971       0.2957      0.7885       0.1971   {'rating': [0.19712829018982142, True], 'leak': [7.486984889628e-11, False]}
+ff_125     none        149.65      68.48      256       0.0762       0.1144      1.2198       0.3050   {'rating': [0.07623759152637961, True]}
+ff_85      none          7.83       5.88     4096       0.0639       0.0958      0.0639       0.0160   {'rating': [0.06385328136084402, True], 'leak': [5.884702399141e-12, True]}
+ff_85: measured 7.83 pA vs report 7.7 pA (prediction): ratio 1.017
+ff_110: measured 49.09 pA vs report 49.2 pA (prediction): ratio 0.998
+ff_100: measured 23.41 pA vs report 23.41 pA (control, must match +-2 %): ratio 1.000
+ff_125: measured 149.65 pA vs report 149.6 pA (control, must match +-2 %): ratio 1.000
+MUST-FAIL ff_110 noderate (N 4096 at 110 C): REJECTS (good) drift 0.400 V
+proposal 20 pA at ff/85 N 4096: drift 0.064 V (limit 0.2), with x1.5 allowance 0.096 V -> PASS
+proposal 90 pA at ff/110 N 1024: drift 0.100 V (limit 0.2), with x1.5 allowance 0.150 V -> PASS

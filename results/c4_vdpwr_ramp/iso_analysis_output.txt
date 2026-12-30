@@ -1,0 +1,15 @@
+level 0.8 V: |Q VREF+| per period 0 fC, |Q VREF-| 0 fC, peaks 0 / 0 uA
+level 0.9 V: |Q VREF+| per period 0 fC, |Q VREF-| 0 fC, peaks 2 / 0 uA
+level 1.0 V: |Q VREF+| per period 1570 fC, |Q VREF-| 1550 fC, peaks 1564 / 2492 uA
+    v(fsh) [(np.float64(12.5), 'dn'), (np.float64(122.4), 'up'), (np.float64(262.5), 'dn'), (np.float64(372.4), 'up')]
+    v(il_t) [(np.float64(15.0), 'dn'), (np.float64(127.4), 'up'), (np.float64(265.0), 'dn'), (np.float64(377.4), 'up')]
+    v(dh_t) [(np.float64(128.6), 'up'), (np.float64(265.2), 'dn'), (np.float64(377.6), 'up'), (np.float64(389.9), 'dn')]
+    v(dl_t) [(np.float64(15.2), 'dn'), (np.float64(127.6), 'up'), (np.float64(128.7), 'dn'), (np.float64(390.0), 'up')]
+    v(xg.yh) [(np.float64(128.1), 'up'), (np.float64(389.3), 'dn')]
+level 1.1 V: |Q VREF+| per period 574 fC, |Q VREF-| 598 fC, peaks 889 / 1331 uA
+    v(fsh) [(np.float64(36.2), 'up'), (np.float64(162.1), 'dn'), (np.float64(286.2), 'up'), (np.float64(412.1), 'dn')]
+    v(il_t) [(np.float64(41.2), 'up'), (np.float64(164.7), 'dn'), (np.float64(291.2), 'up'), (np.float64(414.6), 'dn')]
+    v(dh_t) [(np.float64(41.4), 'up'), (np.float64(164.8), 'dn')]
+    v(dl_t) [(np.float64(291.4), 'up'), (np.float64(414.8), 'dn')]
+    v(xg.yh) [(np.float64(36.9), 'up'), (np.float64(287.8), 'dn')]
+level 1.62 V: |Q VREF+| per period 573 fC, |Q VREF-| 597 fC, peaks 889 / 1331 uA

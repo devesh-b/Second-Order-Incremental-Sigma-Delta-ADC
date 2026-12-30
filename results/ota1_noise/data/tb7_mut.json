@@ -1,0 +1,276 @@
+[
+ {
+  "copy": "mrgol",
+  "boost": false,
+  "kind": "ol",
+  "mut": "mrg",
+  "lint": [],
+  "sink": {},
+  "vod_mV": 0.0,
+  "vocm_err_mV": 0.3089999999998927,
+  "beta1": 0.8411357881816894,
+  "Cp_vg_fF": 255.47474759923105,
+  "alpha": 2.041842861866487,
+  "gm_in_uS": 162.7078,
+  "gm_n_uS": 177.92249999999999,
+  "G": 2.5732850088083206,
+  "gam": {
+   "min1": 0.5807570750734664,
+   "min1_id_uA": 9.418146,
+   "mn1": 1.3133412443093528,
+   "mn1_id_uA": 24.09067,
+   "mpl1": 0.5869884145483624,
+   "mpl1_id_uA": 11.51289
+  },
+  "idd_uA": 61.57599999999999,
+  "sw": {
+   "sci1": {
+    "cgg": 4.199495e-15,
+    "cdd": 2.209558e-15,
+    "vth": 1.075716
+   },
+   "sci3": {
+    "cgg": 1.821634e-15,
+    "cdd": 5.316891e-23,
+    "vth": 1.075716
+   },
+   "sisl1": {
+    "cgg": 9.130515e-16,
+    "cdd": 4.606212e-23,
+    "vth": 1.082583
+   }
+  },
+  "mn_margin": 0.10145860000000001,
+  "mn_vdsat": 0.1997488,
+  "V_fa": 0.3012074,
+  "span": 2.2437524000000004,
+  "en_hand_nV": 22.896403808208095,
+  "gen_sum_ok": true,
+  "nan_gens": [
+   "m.xmrgol.xmrin.msky130_fd_pr__nfet_g5v0d10v5.id"
+  ],
+  "en_white_nV": 52.28141121373815,
+  "fc_kHz": 3.307642177519128,
+  "en_1k_nV": 107.323274,
+  "en_100k_nV": 53.0747287,
+  "en_1M_nV": 52.2169505,
+  "en_10M_nV": 57.9932261,
+  "fc_ok": 1.0,
+  "m8_ok": false,
+  "op_ok": true,
+  "noise_op_fallback": true,
+  "noise_op_match": true,
+  "corner": "tt/27/3.3"
+ },
+ {
+  "copy": "mrgint",
+  "boost": false,
+  "kind": "int",
+  "mut": "mrg",
+  "lint": [
+   "noise op != op"
+  ],
+  "sink": {},
+  "vod_mV": 0.0,
+  "vocm_err_mV": 0.3089999999998927,
+  "beta1": 0.8411335889854348,
+  "Cp_vg_fF": 255.4871810846981,
+  "alpha": 2.0415311345857226,
+  "gm_in_uS": 162.72899999999998,
+  "gm_n_uS": 177.9231,
+  "G": 2.5732850088083206,
+  "gam": {
+   "min1": 0.5807570750734664,
+   "min1_id_uA": 9.418146,
+   "mn1": 1.3133412443093528,
+   "mn1_id_uA": 24.09067,
+   "mpl1": 0.5869884145483624,
+   "mpl1_id_uA": 11.51289
+  },
+  "idd_uA": 61.576100000000004,
+  "sw": {
+   "sci1": {
+    "cgg": 4.199962e-15,
+    "cdd": 2.210394e-15,
+    "vth": 1.074778
+   },
+   "sci3": {
+    "cgg": 1.821632e-15,
+    "cdd": 5.738648e-23,
+    "vth": 1.074778
+   },
+   "sisl1": {
+    "cgg": 9.130508e-16,
+    "cdd": 2.731162e-23,
+    "vth": 1.081622
+   }
+  },
+  "mn_margin": 0.1014641,
+  "mn_vdsat": 0.1997488,
+  "V_fa": 0.3012129,
+  "span": 2.2437501,
+  "en_hand_nV": 22.896403808208092,
+  "gen_sum_ok": true,
+  "nan_gens": [
+   "m.xmrgint.xmrin.msky130_fd_pr__nfet_g5v0d10v5.id"
+  ],
+  "thermal_vg_uV": 561.2165859862291,
+  "flicker_vg_uV": 24.161648733418374,
+  "out_total_uV": 667.8326000000001,
+  "contrib_pct": {
+   "series R (broken)": 43.395674237750136,
+   "sinks m_n": 28.200189886009678,
+   "loads m_pl/m_plc": 12.173004558504479,
+   "input pair": 10.373672529204079,
+   "NMOS cascodes": 3.88531990891251,
+   "PMOS cascodes": 1.2300755693839944,
+   "switches (chopper/island)": 0.6871957378775317,
+   "prot. cascode": 0.05485591977198211,
+   "CMFB integrator/clamps": 1.165258488414491e-05,
+   "tail": 5.484422794516871e-13,
+   "bias/other": 1.9243006388222936e-13
+  },
+  "Ceff_fF": 755.5077604582609,
+  "thermal_hand_uV": 154.09295412790192,
+  "H1k": 0.12499029942339747,
+  "loop_ok": true,
+  "thermal_ok": false,
+  "thermal_info250": false,
+  "thermal_m8_uV": 399.7929347915616,
+  "m8_ok": false,
+  "op_ok": false,
+  "noise_op_fallback": true,
+  "noise_op_match": false,
+  "corner": "tt/27/3.3"
+ },
+ {
+  "copy": "msinkol",
+  "boost": false,
+  "kind": "ol",
+  "mut": "msink",
+  "lint": [],
+  "sink": {},
+  "vod_mV": 0.0,
+  "vocm_err_mV": 0.3770000000000717,
+  "beta1": 0.8462783288621075,
+  "Cp_vg_fF": 226.577372456574,
+  "alpha": 3.0184860436563556,
+  "gm_in_uS": 128.8518,
+  "gm_n_uS": 246.65290000000002,
+  "G": 3.8499060868719197,
+  "gam": {
+   "min1": 0.5744659075319954,
+   "min1_id_uA": 9.447593999999999,
+   "mn1": 1.3742905519895074,
+   "mn1_id_uA": 24.733140000000002,
+   "mpl1": 0.5902020156976263,
+   "mpl1_id_uA": 11.592
+  },
+  "idd_uA": 62.99699999999999,
+  "sw": {
+   "sci1": {
+    "cgg": 4.205531e-15,
+    "cdd": 2.235965e-15,
+    "vth": 1.109714
+   },
+   "sci3": {
+    "cgg": 1.901428e-15,
+    "cdd": 4.658095e-21,
+    "vth": 1.109714
+   },
+   "sisl1": {
+    "cgg": 9.445928e-16,
+    "cdd": 2.298479e-21,
+    "vth": 1.12721
+   }
+  },
+  "mn_margin": 0.2619251,
+  "mn_vdsat": 0.1415986,
+  "V_fa": 0.4035237,
+  "span": 1.7005577,
+  "en_hand_nV": 36.212750576056955,
+  "gen_sum_ok": true,
+  "nan_gens": [],
+  "en_white_nV": 37.86623323435427,
+  "fc_kHz": 7.8652485196295245,
+  "en_1k_nV": 110.811626,
+  "en_100k_nV": 39.3405173,
+  "en_1M_nV": 37.794327499999994,
+  "en_10M_nV": 38.1282441,
+  "fc_ok": 1.0,
+  "m8_ok": true,
+  "op_ok": true,
+  "noise_op_fallback": true,
+  "noise_op_match": true,
+  "corner": "fs/125/3.0"
+ },
+ {
+  "copy": "msinkint",
+  "boost": false,
+  "kind": "int",
+  "mut": "msink",
+  "lint": [
+   "Warning: singular matrix:  check nodes m.xmsinkint.xmbl0.msky130_fd_pr__pfet_g5v0d10v5#drain and vdd#branch",
+   "Error: The operating point could not be simulated successfully.",
+   "Error: NOISE operating point failed -",
+   "doAnalyses: NOISE:  Timestep too small; frequency = 0: cause unrecorded.",
+   "Error: no such plot named noise1"
+  ],
+  "sink": {},
+  "vod_mV": 0.0,
+  "vocm_err_mV": 0.3789999999999072,
+  "beta1": 0.8462420563895193,
+  "Cp_vg_fF": 226.77996773871988,
+  "alpha": 3.0115978938269428,
+  "gm_in_uS": 129.1062,
+  "gm_n_uS": 246.65540000000001,
+  "G": 3.8499060868719197,
+  "gam": {
+   "min1": 0.5744659075319954,
+   "min1_id_uA": 9.447593999999999,
+   "mn1": 1.3742905519895074,
+   "mn1_id_uA": 24.733140000000002,
+   "mpl1": 0.5902020156976263,
+   "mpl1_id_uA": 11.592
+  },
+  "idd_uA": 62.99739999999999,
+  "sw": {
+   "sci1": {
+    "cgg": 4.219707e-15,
+    "cdd": 2.256012e-15,
+    "vth": 1.088309
+   },
+   "sci3": {
+    "cgg": 1.901405e-15,
+    "cdd": 1.417871e-20,
+    "vth": 1.088309
+   },
+   "sisl1": {
+    "cgg": 9.445803e-16,
+    "cdd": 6.000987e-23,
+    "vth": 1.105933
+   }
+  },
+  "mn_margin": 0.2620477,
+  "mn_vdsat": 0.1415986,
+  "V_fa": 0.4036463,
+  "span": 1.7005071,
+  "en_hand_nV": 36.212750576056955,
+  "gen_sum_ok": false,
+  "nan_gens": [],
+  "thermal_vg_uV": 0.0,
+  "flicker_vg_uV": 0.0,
+  "out_total_uV": NaN,
+  "contrib_pct": {},
+  "Ceff_fF": 735.1226176919226,
+  "thermal_hand_uV": 220.73564862592227,
+  "thermal_ok": false,
+  "thermal_info250": true,
+  "thermal_m8_uV": 0.0,
+  "m8_ok": false,
+  "op_ok": false,
+  "noise_op_fallback": true,
+  "noise_op_match": false,
+  "corner": "fs/125/3.0"
+ }
+]

@@ -1,0 +1,11 @@
+C2 Monte Carlo 6 x 50 + pair3 must-fail, 2026-12-22. Seeds recorded BEFORE the run, never reused, never chosen after seeing a result.
+Bench: design/c2_ota2/c2_bench.py mc mode, HEAD (hand-Pelgrom offsets drawn in Python, numpy default_rng(1000 + SEED); independent of the ngspice process id).
+New seeds from 125000 (argument SEED); actual numpy seed = 1000 + SEED, i.e. 126000-126006. Neither range overlaps 7, 200, 81000-83000, 91000-95000, 114000-117399, 118000-123907, 1000-5000.
+(The old bench job list used SEED 0-3, 5, 6 and BROKEN used 9: numpy seeds 1000-1009, inside the committed C3 range 1000-5000. Not reused here.)
+125000 case 1 tt/27/3.3 base  (ci 0 b 0) n 50
+125001 case 2 tt/27/3.3 base  (ci 0 b 0) n 50
+125002 case 3 tt/27/3.3 base  (ci 0 b 0) n 50
+125003 case 4 tt/27/3.3 base  (ci 0 b 0) n 50
+125004 case 5 ss/125/3.0 boost (ci 2 b 1) n 50
+125005 case 6 ff/-40/3.6 base (ci 5 b 0) n 50
+125006 must-fail pair3 (tt/27 base, pair sigma x3) n 50

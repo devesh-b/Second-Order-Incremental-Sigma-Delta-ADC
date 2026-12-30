@@ -1,0 +1,4 @@
+t3_r600f1 ss_base: decks 8 n 200 nominal -9.26 mean -9.25 sigma 1.52 (V5/400k ref 1.63) sigma-of-sigma 0.08 3sig window rel nominal [-4.5,+4.6] min dev -3.7 max dev +3.6 seeds 124000-124007
+t3_r600f1 ff_boost: decks 8 n 200 nominal +44.58 mean +44.57 sigma 2.16 (V5/400k ref 2.26) sigma-of-sigma 0.11 3sig window rel nominal [-6.5,+6.5] min dev -6.0 max dev +6.3 seeds 124100-124107
+t3_base ss_base: decks 8 n 200 nominal -10.28 mean -10.15 sigma 1.78 (V5/400k ref 1.63) sigma-of-sigma 0.09 3sig window rel nominal [-5.2,+5.5] min dev -5.0 max dev +5.5 seeds 124000-124007
+t3_base ff_boost: decks 8 n 200 nominal +46.19 mean +45.72 sigma 2.37 (V5/400k ref 2.26) sigma-of-sigma 0.12 3sig window rel nominal [-7.6,+6.6] min dev -7.4 max dev +5.2 seeds 124100-124107

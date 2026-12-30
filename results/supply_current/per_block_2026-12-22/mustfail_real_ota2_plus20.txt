@@ -1,0 +1,16 @@
+run B_ffB_blk_a1  corner ff/125.0/3.6 boost True healthy True  blocks used (reset/conv/block) 7/7/7
+meter         reset uA     conv uA    block uAshare of blk
+ota1                  129.6307    114.4429    116.1305       49.4%
+ota2                   98.3468     76.1376     78.6053       33.5%
+c6                       12.5473     12.5473     12.5473        5.3%
+g                         46.0811     45.1314     45.2369       19.3%
+buf                      1.6542      2.5520      2.4522        1.0%
+swa                      0.0529      0.0144      0.0187        0.0%
+swb                      0.0676     -0.0059      0.0023        0.0%
+SUM meters    288.3805    250.8197    254.9931      108.5%
+unmetered remainder (total-sum)    -20.0000    -20.0000    -20.0000       -8.5%
+-i(vvap) total    268.3805    230.8197    234.9931      100.0%
+(i(vvdl), VDL, not on vdd)      4.9464      4.1996      4.2826            
+worst per-block |remainder| 20.0000 uA; tol 1.0 uA
+FLAG sum check: |remainder| > 1.0 uA in ['reset', 'conv', 'block']
+exit 1

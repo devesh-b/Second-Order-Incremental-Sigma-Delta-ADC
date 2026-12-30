@@ -1,0 +1,282 @@
+[
+ {
+  "case": "ff125_a1_0.61",
+  "ended_us": 1532.0,
+  "complete": true,
+  "stress_over": [],
+  "pair_peak_V": {
+   "OTA1 Xmin1 pfet_01v8 Vgs": 0.679,
+   "OTA1 Xmin1 pfet_01v8 Vgd": 0.888,
+   "OTA1 Xmin1 pfet_01v8 Vds": 1.562,
+   "OTA1 Xmin1 pfet_01v8 Vgb": 0.679
+  },
+  "max_fold_chopper_V": 0.93,
+  "max_junction_V": 2.36,
+  "vg_hold_min_max": [
+   1.2,
+   1.2
+  ],
+  "vg_drift_V_per_ms_end": 0.0,
+  "vg_at_open+5us": 1.2,
+  "outputs_at_end_of_hold": [
+   1.527,
+   1.527
+  ],
+  "vg_end_reset": 1.2,
+  "r_end_reset": 0.0,
+  "c1_stress": true,
+  "c2_drift_settled": true,
+  "c3_recovery": true,
+  "verdict": "HARMLESS",
+  "stall_vdl_V": 0.61,
+  "isl_min_in_stall_V": 3.598,
+  "isl_open_in_stall": false,
+  "pwrok_max_in_stall_V": 0.001,
+  "rsth_min_in_stall_V": -0.0
+ },
+ {
+  "case": "ff125_a1_1.05",
+  "ended_us": 1532.0,
+  "complete": true,
+  "stress_over": [],
+  "pair_peak_V": {
+   "OTA1 Xmin1 pfet_01v8 Vgs": 0.679,
+   "OTA1 Xmin1 pfet_01v8 Vgd": 0.888,
+   "OTA1 Xmin1 pfet_01v8 Vds": 1.562,
+   "OTA1 Xmin1 pfet_01v8 Vgb": 0.679
+  },
+  "max_fold_chopper_V": 0.93,
+  "max_junction_V": 2.36,
+  "vg_hold_min_max": [
+   1.2,
+   1.2
+  ],
+  "vg_drift_V_per_ms_end": 0.0,
+  "vg_at_open+5us": 1.2,
+  "outputs_at_end_of_hold": [
+   1.527,
+   1.527
+  ],
+  "vg_end_reset": 1.2,
+  "r_end_reset": 0.0,
+  "c1_stress": true,
+  "c2_drift_settled": true,
+  "c3_recovery": true,
+  "verdict": "HARMLESS",
+  "stall_vdl_V": 1.05,
+  "isl_min_in_stall_V": 3.6,
+  "isl_open_in_stall": false,
+  "pwrok_max_in_stall_V": 0.0,
+  "rsth_min_in_stall_V": 3.6
+ },
+ {
+  "case": "ff125_a1_1.11",
+  "ended_us": 1532.0,
+  "complete": true,
+  "stress_over": [],
+  "pair_peak_V": {
+   "OTA1 Xmin1 pfet_01v8 Vgs": 0.679,
+   "OTA1 Xmin1 pfet_01v8 Vgd": 0.888,
+   "OTA1 Xmin1 pfet_01v8 Vds": 1.562,
+   "OTA1 Xmin1 pfet_01v8 Vgb": 0.679
+  },
+  "max_fold_chopper_V": 0.93,
+  "max_junction_V": 2.36,
+  "vg_hold_min_max": [
+   1.2,
+   1.2
+  ],
+  "vg_drift_V_per_ms_end": 0.0,
+  "vg_at_open+5us": 1.2,
+  "outputs_at_end_of_hold": [
+   1.527,
+   1.527
+  ],
+  "vg_end_reset": 1.2,
+  "r_end_reset": 0.0,
+  "c1_stress": true,
+  "c2_drift_settled": true,
+  "c3_recovery": true,
+  "verdict": "HARMLESS",
+  "stall_vdl_V": 1.11,
+  "isl_min_in_stall_V": 3.6,
+  "isl_open_in_stall": false,
+  "pwrok_max_in_stall_V": 3.6,
+  "rsth_min_in_stall_V": 3.6
+ },
+ {
+  "case": "ff125_old_0.61",
+  "ended_us": 1532.0,
+  "complete": true,
+  "stress_over": [],
+  "pair_peak_V": {
+   "OTA1 Xmin1 pfet_01v8 Vgs": 0.696,
+   "OTA1 Xmin1 pfet_01v8 Vgd": 0.888,
+   "OTA1 Xmin1 pfet_01v8 Vds": 1.562,
+   "OTA1 Xmin1 pfet_01v8 Vgb": 0.696
+  },
+  "max_fold_chopper_V": 0.93,
+  "max_junction_V": 2.36,
+  "vg_hold_min_max": [
+   1.2,
+   1.2
+  ],
+  "vg_drift_V_per_ms_end": 0.0,
+  "vg_at_open+5us": 1.2,
+  "outputs_at_end_of_hold": [
+   1.527,
+   1.527
+  ],
+  "vg_end_reset": 1.2,
+  "r_end_reset": 0.0,
+  "c1_stress": true,
+  "c2_drift_settled": true,
+  "c3_recovery": true,
+  "verdict": "HARMLESS",
+  "stall_vdl_V": 0.61,
+  "isl_min_in_stall_V": -0.022,
+  "isl_open_in_stall": true,
+  "pwrok_max_in_stall_V": 3.606,
+  "rsth_min_in_stall_V": -0.0
+ },
+ {
+  "case": "ss-40_a1_1.01",
+  "ended_us": 1532.0,
+  "complete": true,
+  "stress_over": [],
+  "pair_peak_V": {
+   "OTA1 Xmin1 pfet_01v8 Vgs": 1.087,
+   "OTA1 Xmin1 pfet_01v8 Vgd": 0.871,
+   "OTA1 Xmin1 pfet_01v8 Vds": 0.745,
+   "OTA1 Xmin1 pfet_01v8 Vgb": 1.087
+  },
+  "max_fold_chopper_V": 0.673,
+  "max_junction_V": 1.968,
+  "vg_hold_min_max": [
+   1.2,
+   1.2
+  ],
+  "vg_drift_V_per_ms_end": 0.0,
+  "vg_at_open+5us": 1.2,
+  "outputs_at_end_of_hold": [
+   1.603,
+   1.603
+  ],
+  "vg_end_reset": 1.2,
+  "r_end_reset": 0.0,
+  "c1_stress": true,
+  "c2_drift_settled": true,
+  "c3_recovery": true,
+  "verdict": "HARMLESS",
+  "stall_vdl_V": 1.01,
+  "isl_min_in_stall_V": 2.999,
+  "isl_open_in_stall": false,
+  "pwrok_max_in_stall_V": 0.001,
+  "rsth_min_in_stall_V": -0.004
+ },
+ {
+  "case": "ss-40_a1_1.155",
+  "ended_us": 1532.0,
+  "complete": true,
+  "stress_over": [],
+  "pair_peak_V": {
+   "OTA1 Xmin1 pfet_01v8 Vgs": 1.087,
+   "OTA1 Xmin1 pfet_01v8 Vgd": 0.871,
+   "OTA1 Xmin1 pfet_01v8 Vds": 0.745,
+   "OTA1 Xmin1 pfet_01v8 Vgb": 1.087
+  },
+  "max_fold_chopper_V": 0.673,
+  "max_junction_V": 1.968,
+  "vg_hold_min_max": [
+   1.2,
+   1.2
+  ],
+  "vg_drift_V_per_ms_end": -0.0,
+  "vg_at_open+5us": 1.2,
+  "outputs_at_end_of_hold": [
+   1.603,
+   1.603
+  ],
+  "vg_end_reset": 1.2,
+  "r_end_reset": 0.0,
+  "c1_stress": true,
+  "c2_drift_settled": true,
+  "c3_recovery": true,
+  "verdict": "HARMLESS",
+  "stall_vdl_V": 1.155,
+  "isl_min_in_stall_V": 3.0,
+  "isl_open_in_stall": false,
+  "pwrok_max_in_stall_V": 0.0,
+  "rsth_min_in_stall_V": 3.0
+ },
+ {
+  "case": "ss-40_a1_1.215",
+  "ended_us": 1532.0,
+  "complete": true,
+  "stress_over": [],
+  "pair_peak_V": {
+   "OTA1 Xmin1 pfet_01v8 Vgs": 1.087,
+   "OTA1 Xmin1 pfet_01v8 Vgd": 0.871,
+   "OTA1 Xmin1 pfet_01v8 Vds": 0.745,
+   "OTA1 Xmin1 pfet_01v8 Vgb": 1.087
+  },
+  "max_fold_chopper_V": 0.673,
+  "max_junction_V": 1.968,
+  "vg_hold_min_max": [
+   1.2,
+   1.2
+  ],
+  "vg_drift_V_per_ms_end": -0.0,
+  "vg_at_open+5us": 1.2,
+  "outputs_at_end_of_hold": [
+   1.603,
+   1.603
+  ],
+  "vg_end_reset": 1.2,
+  "r_end_reset": 0.0,
+  "c1_stress": true,
+  "c2_drift_settled": true,
+  "c3_recovery": true,
+  "verdict": "HARMLESS",
+  "stall_vdl_V": 1.215,
+  "isl_min_in_stall_V": 3.0,
+  "isl_open_in_stall": false,
+  "pwrok_max_in_stall_V": 3.0,
+  "rsth_min_in_stall_V": 3.0
+ },
+ {
+  "case": "ss-40_old_1.01",
+  "ended_us": 1532.0,
+  "complete": true,
+  "stress_over": [],
+  "pair_peak_V": {
+   "OTA1 Xmin1 pfet_01v8 Vgs": 1.087,
+   "OTA1 Xmin1 pfet_01v8 Vgd": 0.698,
+   "OTA1 Xmin1 pfet_01v8 Vds": 0.757,
+   "OTA1 Xmin1 pfet_01v8 Vgb": 1.087
+  },
+  "max_fold_chopper_V": 0.797,
+  "max_junction_V": 1.98,
+  "vg_hold_min_max": [
+   1.187,
+   2.543
+  ],
+  "vg_drift_V_per_ms_end": 0.0,
+  "vg_at_open+5us": 2.543,
+  "outputs_at_end_of_hold": [
+   1.603,
+   1.603
+  ],
+  "vg_end_reset": 1.2,
+  "r_end_reset": 0.0,
+  "c1_stress": true,
+  "c2_drift_settled": true,
+  "c3_recovery": true,
+  "verdict": "HARMLESS",
+  "stall_vdl_V": 1.01,
+  "isl_min_in_stall_V": -0.037,
+  "isl_open_in_stall": true,
+  "pwrok_max_in_stall_V": 3.007,
+  "rsth_min_in_stall_V": -0.004
+ }
+]

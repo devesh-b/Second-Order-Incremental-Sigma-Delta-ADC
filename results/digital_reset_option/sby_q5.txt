@@ -1,0 +1,4 @@
+SBY bmc_rl1 rc=2 SBY  3:50:45 [c9_props_bmc_rl1] DONE (FAIL, rc=2) covers_reached=0
+SBY bmc_rl0 rc=0 SBY  3:52:22 [c9_props_bmc_rl0] DONE (PASS, rc=0) covers_reached=0
+SBY bmc rc=0 SBY  3:53:56 [c9_props_bmc] DONE (PASS, rc=0) covers_reached=0
+SBY cover_rl1 rc=124  covers_reached=4

@@ -1,0 +1,18 @@
+corner | mode | thermal_vg uV (hand) | lump uV | flick_vg uV | en_w nV (hand) | fc kHz | beta | gam in/n/p | m_n margin V, V_fa, span | ok
+ff/125/3.6 | b | 0.0 [0.0 vs hand 181.0] nfb True/True | nan | 0.0 | 29.88 (28.90) | 11.9 | 0.8453 | 0.61/1.32/0.59 | 0.111, 0.357, 2.374 | REJECT opFalse/True loopNone m8 False/True lint ['Warning: singular matrix:  check nodes m.xbint.xmbl0.msky130_fd_pr__pfet_g5v0d10v5#drain and vdd#branch']
+ff/125/3.6 | f | 211.3 [182.0 vs hand 165.1] nfb True/True | nan | 13.1 | 49.11 (19.23) | 6.1 | 0.8421 | 0.66/1.32/0.60 | 0.173, 0.510, 2.112 | REJECT opFalse/False loopTrue m8 True/False lint ['noise op != op']
+ss/-40/3.0 | b | 180.1 [148.6 vs hand 127.5] nfb True/False | nan | 12.9 | 17.88 (16.88) | 20.0 | 0.8348 | 0.63/1.31/0.57 | 0.095, 0.262, 2.071 | REJECT opFalse/True loopTrue m8 True/True lint ['noise op != op']
+ss/-40/3.0 | f | 187.6 [150.5 vs hand 117.1] nfb True/False | nan | 12.4 | 12.35 (11.21) | 33.0 | 0.8315 | 0.74/1.31/0.57 | 0.136, 0.366, 1.895 | REJECT opFalse/True loopTrue m8 True/True lint ['noise op != op']
+tt/27/3.3 | b | 196.0 [167.8 vs hand 154.1] nfb True/True | nan | 13.9 | 23.78 (22.90) | 16.3 | 0.8411 | 0.58/1.31/0.59 | 0.101, 0.301, 2.244 | REJECT opFalse/True loopTrue m8 True/True lint ['noise op != op']
+tt/27/3.3 | f | 187.1 [157.5 vs hand 139.3] nfb True/True | nan | 12.7 | 15.79 (14.94) | 29.2 | 0.8376 | 0.67/1.32/0.59 | 0.150, 0.425, 2.033 | REJECT opFalse/True loopTrue m8 True/True lint ['noise op != op']
+contributors tt/27/3.3 base (thermal power %): {"sinks m_n": 39.8, "loads m_pl/m_plc": 18.3, "NMOS cascodes": 15.4, "input pair": 15.2, "switches (chopper/island)": 5.6, "PMOS cascodes": 5.6, "prot. cascode": 0.1, "CMFB integrator/clamps": 0.0, "bias/other": 0.0, "tail": 0.0}
+worst thermal: ff/125/3.6 fint 211.3 uV; contributors {"sinks m_n": 36.5, "input pair": 20.9, "loads m_pl/m_plc": 16.8, "NMOS cascodes": 11.5, "PMOS cascodes": 7.7, "switches (chopper/island)": 6.3, "prot. cascode": 0.2, "CMFB integrator/clamps": 0.0, "tail": 0.0, "bias/other": 0.0}
+chopper hand bound: {"Qch_fC": 4.3059, "vov": 1.0252, "delta": 0.0462, "const_mV": 0.1989, "sig_uV": 0.2455, "const_ok": true, "sig_ok": true}
+chopper broken: one-sided (delta 1) const 4.306 mV ok=False; A0 41.3 dB sig 21.878 uV ok=False
+model ff/125/3.6 ACCEPT {"ktc_uV": 0.556, "th_conv_uV": 2.212, "th_direct_uV": 0.0, "exc_direct": 1.0, "fl_lf1_uV": 0.121, "fl_lf93_uV": 0.099, "joint_conv_uV": 2.25, "joint_direct_uV": 0.533, "th_conv_ok": false, "th_direct_ok": true, "fl_ok": true, "joint_ok": true, "joint_direct_ok": true}
+model ss/-40/3.0 ACCEPT {"ktc_uV": 0.556, "th_conv_uV": 1.316, "th_direct_uV": 0.574, "exc_direct": 1.979, "fl_lf1_uV": 0.129, "fl_lf93_uV": 0.117, "joint_conv_uV": 1.426, "joint_direct_uV": 0.773, "th_conv_ok": false, "th_direct_ok": true, "fl_ok": true, "joint_ok": true, "joint_direct_ok": true}
+model tt/27/3.3 ACCEPT {"ktc_uV": 0.556, "th_conv_uV": 1.76, "th_direct_uV": 0.593, "exc_direct": 2.16, "fl_lf1_uV": 0.127, "fl_lf93_uV": 0.106, "joint_conv_uV": 1.847, "joint_direct_uV": 0.812, "th_conv_ok": false, "th_direct_ok": true, "fl_ok": true, "joint_ok": true, "joint_direct_ok": true}
+broken mrg: tier-0 direct 1.67 uV (<= 1.2 ok=False); msink rise nan % vs hand nan %
+broken mrg: thermal 561.2 uV (hand 154.1) en 52.28 nV -> NOT REJECTED
+broken msink (fs/125/3.0 base, sink W x4, gm_n 246.7 uS vs nominal nan): thermal 0.0 uV vs nominal nan, sink share 0.0 % -> NOT REJECTED (op False)
+VERDICT REJECT ff/125/3.6 b; ff/125/3.6 f; ss/-40/3.0 b; ss/-40/3.0 f; tt/27/3.3 b; tt/27/3.3 f; mrg not rejected; msink not rejected (sink noise not seen)

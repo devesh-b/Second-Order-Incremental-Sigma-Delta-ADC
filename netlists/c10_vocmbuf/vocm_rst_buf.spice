@@ -1,0 +1,25 @@
+* vocm_rst_buf: copied unchanged from design/top/top_record_boost.spice, lines 569-591 (netlist of record, design of 29 Dec 2026)
+* Needs the SKY130A device models and, where used, the sky130_fd_sc_hvl cell netlists from the PDK.
+.subckt vocm_rst_buf vdd vss in out ibn hold boost
+Xh b hold vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=1 l=0.5 m=1 ad=0.29 as=0.29 pd=2.58 ps=2.58
+Xbkp ibn boost ibk ibn sky130_fd_pr__pfet_g5v0d10v5 w=1 l=0.5 m=1 ad=0.29 as=0.29 pd=2.58 ps=2.58
+Xbkn ibk boost vss vss sky130_fd_pr__nfet_g5v0d10v5 w=1 l=0.5 m=1 ad=0.29 as=0.29 pd=2.58 ps=2.58
+Xtk tl ibk vss vss sky130_fd_pr__nfet_g5v0d10v5 w=2.25 l=16 m=1 ad=0.6525 as=0.6525 pd=5.08 ps=5.08
+X7k out ibk vss vss sky130_fd_pr__nfet_g5v0d10v5 w=2.25 l=8 m=1 ad=0.6525 as=0.6525 pd=5.08 ps=5.08
+X7xk out ibk vss vss sky130_fd_pr__nfet_g5v0d10v5 w=2.25 l=24 m=1 ad=0.6525 as=0.6525 pd=5.08 ps=5.08
+X7x out ibn vss vss sky130_fd_pr__nfet_g5v0d10v5 w=2.25 l=24 m=1 ad=0.6525 as=0.6525 pd=5.08 ps=5.08
+Xt tl ibn vss vss sky130_fd_pr__nfet_g5v0d10v5 w=2.25 l=16 m=1 ad=0.6525 as=0.6525 pd=5.08 ps=5.08
+X1 a out tl vss sky130_fd_pr__nfet_g5v0d10v5 w=9.8 l=4.9 m=2 ad=2.842 as=2.842 pd=20.18 ps=20.18
+X2 b in tl vss sky130_fd_pr__nfet_g5v0d10v5 w=9.8 l=4.9 m=2 ad=2.842 as=2.842 pd=20.18 ps=20.18
+X3 a a vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=5 l=8 m=1 ad=1.45 as=1.45 pd=10.58 ps=10.58
+X4 b a vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=5 l=8 m=1 ad=1.45 as=1.45 pd=10.58 ps=10.58
+X6 out b vdd vdd sky130_fd_pr__pfet_g5v0d10v5 w=15 l=4 m=1 ad=4.35 as=4.35 pd=30.58 ps=30.58
+X7 out ibn vss vss sky130_fd_pr__nfet_g5v0d10v5 w=2.25 l=8 m=1 ad=0.6525 as=0.6525 pd=5.08 ps=5.08
+Xz1 b zn1 vss sky130_fd_pr__res_xhigh_po_0p69 L=34.5 mult=1
+Xz2 zn1 zn2 vss sky130_fd_pr__res_xhigh_po_0p69 L=34.5 mult=1
+Xz3 zn2 zn3 vss sky130_fd_pr__res_xhigh_po_0p69 L=34.5 mult=1
+Xz4 zn3 zn4 vss sky130_fd_pr__res_xhigh_po_0p69 L=34.5 mult=1
+Xz5 zn4 zn5 vss sky130_fd_pr__res_xhigh_po_0p69 L=34.5 mult=1
+Xz6 zn5 cz vss sky130_fd_pr__res_xhigh_po_0p69 L=34.5 mult=1
+Xc cz out sky130_fd_pr__cap_mim_m3_1 W=11 L=11 MF=6 m=6
+.ends vocm_rst_buf
